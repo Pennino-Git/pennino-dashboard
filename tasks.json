@@ -671,8 +671,8 @@
     "17278348": {
       "total": 5,
       "overdue": 1,
-      "due_today": 0,
-      "due_soon": 1,
+      "due_today": 1,
+      "due_soon": 0,
       "tasks": [
         {
           "task_id": 197665090,
@@ -716,8 +716,8 @@
           "due_date": "2026-11-30",
           "status": "NOT STARTED",
           "overdue": false,
-          "due_today": false,
-          "due_soon": true
+          "due_today": true,
+          "due_soon": false
         }
       ]
     },
@@ -4453,7 +4453,19 @@
       ]
     }
   },
-  "tasks_due_today": [],
+  "tasks_due_today": [
+    {
+      "task_id": 208943672,
+      "title": "Did Tristan prepare Final Plan",
+      "due_date": "2026-11-30",
+      "status": "NOT STARTED",
+      "overdue": false,
+      "due_today": true,
+      "due_soon": false,
+      "project_id": 17278348,
+      "project_name": "A1309 Fife St CD1-8"
+    }
+  ],
   "tasks_overdue": [
     {
       "task_id": 178896318,
@@ -4921,8 +4933,8 @@
   "summary": {
     "total_open": 412,
     "total_overdue": 42,
-    "total_due_today": 0,
+    "total_due_today": 1,
     "projects_with_tasks": 93
   },
-  "last_updated": "2026-11-29T23:45:31.143702+09:30"
+  "last_updated": "2026-11-30T00:00:39.887391+09:30"
 }
