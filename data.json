@@ -24,25 +24,6 @@
       "lng": 138.664237
     },
     {
-      "id": 18496189,
-      "name": "A1361 - Candover Cres Ident RePeg",
-      "tier": "T1",
-      "status": "IN PROGRESS",
-      "address": "Lot 701 Candover Crescent Hunfield Heights",
-      "client": "Ali Prior",
-      "link": "https://crm.na1.insightly.com/details/project/18496189",
-      "responsibility": "AR (Alex)",
-      "days_in_stage": 41,
-      "stage_name": "Invoice",
-      "sa_water_ref": "",
-      "stage_order": 5,
-      "tags": [],
-      "needs_fieldwork": false,
-      "is_premium": false,
-      "lat": -35.1489731,
-      "lng": 138.5082043
-    },
-    {
       "id": 18516458,
       "name": "A1363 - Wanke Rd IDENT PEG",
       "tier": "T1",
@@ -2168,6 +2149,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-11-30T16:00:45.320974+09:30",
-  "total": 99
+  "last_updated": "2026-11-30T16:15:32.277673+09:30",
+  "total": 98
 }

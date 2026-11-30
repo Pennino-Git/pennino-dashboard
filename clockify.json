@@ -201,10 +201,6 @@
       "id": "6acc4857ca85ecbe0d96c7cd",
       "name": "A1360 Lot 1343 Joseph Street - Identification survey"
     },
-    "A1361": {
-      "id": "6ad5ad77f9802513b8f19b4f",
-      "name": "A1361 Candover Cres Ident RePeg"
-    },
     "A1363": {
       "id": "6aed40469efd9cb5ef305adb",
       "name": "A1363 Wanke Rd IDENT PEG"
@@ -1830,6 +1826,6 @@
       "name": "Z1075 11 Kindale Ct - Contour and feature survey"
     }
   },
-  "total": 457,
-  "last_updated": "2026-11-30T16:00:45.320974+09:30"
+  "total": 456,
+  "last_updated": "2026-11-30T16:15:32.277673+09:30"
 }
