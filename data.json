@@ -1490,6 +1490,29 @@
       "lng": 138.4902905
     },
     {
+      "id": 18214852,
+      "name": "L1041 Kensington Rd REALIGNMENT",
+      "tier": "T2",
+      "status": "IN PROGRESS",
+      "address": "137, 139, 141 Kensington Road, Norwood SA 5067",
+      "client": "Louis Beinke",
+      "link": "https://crm.na1.insightly.com/details/project/18214852",
+      "responsibility": "DP (Damiano)",
+      "days_in_stage": 0,
+      "stage_name": "1. Concept Planning",
+      "sa_water_ref": "",
+      "stage_order": 1,
+      "tags": [
+        "tier2",
+        "realignment",
+        "leyton_property"
+      ],
+      "needs_fieldwork": false,
+      "is_premium": false,
+      "lat": -34.9262824,
+      "lng": 138.6410612
+    },
+    {
       "id": 18308881,
       "name": "L1042 Grand Junction Rd REALIGNMENT",
       "tier": "T2",
@@ -2205,6 +2228,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-11-30T09:15:30.664682+09:30",
-  "total": 101
+  "last_updated": "2026-11-30T09:30:54.234420+09:30",
+  "total": 102
 }
