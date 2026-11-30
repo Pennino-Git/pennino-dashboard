@@ -624,9 +624,9 @@
       "link": "https://crm.na1.insightly.com/details/project/17700505",
       "responsibility": "SA Water",
       "days_in_stage": 0,
-      "stage_name": "5. Certified Survey",
+      "stage_name": "4. Conditions & Compliance",
       "sa_water_ref": "H0189382",
-      "stage_order": 5,
+      "stage_order": 4,
       "tags": [
         "alete_homes",
         "community_division",
@@ -2228,6 +2228,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-11-30T12:45:30.637392+09:30",
+  "last_updated": "2026-11-30T13:00:41.291326+09:30",
   "total": 102
 }

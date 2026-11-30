@@ -5,6 +5,15 @@
       "project_id": 17700505,
       "project_name": "A1324 Euston Ave CD1-7",
       "tier": "T2",
+      "from": "5. Certified Survey",
+      "to": "4. Conditions & Compliance",
+      "timestamp": "2026-11-30T13:00:41.291326+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 17700505,
+      "project_name": "A1324 Euston Ave CD1-7",
+      "tier": "T2",
       "from": "4. Conditions & Compliance",
       "to": "5. Certified Survey",
       "timestamp": "2026-11-30T12:45:30.637392+09:30"
@@ -1790,16 +1799,7 @@
       "from": "1. Concept Planning",
       "to": "2. PlanSA Lodgement",
       "timestamp": "2026-10-13T15:15:29.004478+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18425013,
-      "project_name": "M1069 Pederick Rd CD1-5",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-10-13T15:15:29.004478+09:30"
     }
   ],
-  "last_updated": "2026-11-30T12:45:30.637392+09:30"
+  "last_updated": "2026-11-30T13:00:41.291326+09:30"
 }
