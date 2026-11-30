@@ -426,7 +426,7 @@
       "id": 18403480,
       "name": "Z1073 Hawker Rd CONTOUR",
       "tier": "T1",
-      "status": "IN PROGRESS",
+      "status": "NOT STARTED",
       "address": "Lot 109 & 110 16 Hawker Road, Burton SA 5110",
       "client": "Andrew Zummo",
       "link": "https://crm.na1.insightly.com/details/project/18403480",
@@ -652,7 +652,7 @@
       "address": "13 Rickaby St, Croydon Park SA 5008, Australia",
       "client": "Ali Prior",
       "link": "https://crm.na1.insightly.com/details/project/18475733",
-      "responsibility": "Client",
+      "responsibility": "Council/Authority",
       "days_in_stage": 18,
       "stage_name": "3. Authority Assessment",
       "sa_water_ref": "",
@@ -2127,6 +2127,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-11-30T18:30:57.850027+09:30",
+  "last_updated": "2026-11-30T18:45:33.855485+09:30",
   "total": 97
 }

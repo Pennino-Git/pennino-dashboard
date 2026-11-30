@@ -1,6 +1,15 @@
 {
   "changes": [
     {
+      "type": "responsibility_change",
+      "project_id": 18475733,
+      "project_name": "A1359 - Rickaby St TD1-4",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Council/Authority",
+      "timestamp": "2026-11-30T18:45:33.855485+09:30"
+    },
+    {
       "type": "stage_change",
       "project_id": 18529350,
       "project_name": "T1342 - Daringa Street Pot Pickup",
@@ -1790,16 +1799,7 @@
       "from": "2. PlanSA Lodgement",
       "to": "3. Authority Assessment",
       "timestamp": "2026-10-14T11:45:30.592586+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18254196,
-      "project_name": "S1145 Minorca Cres TD1-4",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-10-14T11:45:30.592586+09:30"
     }
   ],
-  "last_updated": "2026-11-30T18:30:57.850027+09:30"
+  "last_updated": "2026-11-30T18:45:33.855485+09:30"
 }
