@@ -460,9 +460,9 @@
     "stage_name": "Field Work Scheduled"
   },
   "18506998": {
-    "stage_id": 3134302,
+    "stage_id": 3134305,
     "entered": "2026-11-30",
-    "stage_name": "Plan Drawing & Check"
+    "stage_name": "Invoice & Close"
   },
   "18515088": {
     "stage_id": 3134305,
@@ -485,9 +485,9 @@
     "stage_name": "Further Work Required"
   },
   "18529350": {
-    "stage_id": 3823937,
-    "entered": "2026-11-19",
-    "stage_name": "Field Work Scheduled"
+    "stage_id": 3823938,
+    "entered": "2026-11-30",
+    "stage_name": "Prepare Plan"
   },
   "18530668": {
     "stage_id": 3823936,

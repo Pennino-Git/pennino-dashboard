@@ -2,6 +2,24 @@
   "changes": [
     {
       "type": "stage_change",
+      "project_id": 18506998,
+      "project_name": "T1340 - ANDREWS RD POTS",
+      "tier": "T3",
+      "from": "Plan Drawing & Check",
+      "to": "Invoice & Close",
+      "timestamp": "2026-11-30T15:15:30.975134+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 18529350,
+      "project_name": "T1342 - Daringa Street Pot Pickup",
+      "tier": "T1",
+      "from": "Field Work Scheduled",
+      "to": "Prepare Plan",
+      "timestamp": "2026-11-30T15:15:30.975134+09:30"
+    },
+    {
+      "type": "stage_change",
       "project_id": 17700505,
       "project_name": "A1324 Euston Ave CD1-7",
       "tier": "T2",
@@ -1781,25 +1799,7 @@
       "from": "Council/Authority",
       "to": "Field Work",
       "timestamp": "2026-10-14T10:15:30.087358+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18372992,
-      "project_name": "A1352 Gulf Pde TD1-3",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-10-14T10:00:38.446716+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18425013,
-      "project_name": "M1069 Pederick Rd CD1-5",
-      "tier": "T2",
-      "from": "1. Concept Planning",
-      "to": "2. PlanSA Lodgement",
-      "timestamp": "2026-10-13T15:15:29.004478+09:30"
     }
   ],
-  "last_updated": "2026-11-30T15:00:44.546178+09:30"
+  "last_updated": "2026-11-30T15:15:30.975134+09:30"
 }
