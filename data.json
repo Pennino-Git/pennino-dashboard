@@ -423,29 +423,6 @@
       "lng": 138.6018763
     },
     {
-      "id": 18403480,
-      "name": "Z1073 Hawker Rd CONTOUR",
-      "tier": "T1",
-      "status": "NOT STARTED",
-      "address": "Lot 109 & 110 16 Hawker Road, Burton SA 5110",
-      "client": "Andrew Zummo",
-      "link": "https://crm.na1.insightly.com/details/project/18403480",
-      "responsibility": "AR (Alex)",
-      "days_in_stage": 95,
-      "stage_name": "Invoice",
-      "sa_water_ref": "",
-      "stage_order": 5,
-      "tags": [
-        "tier1",
-        "contour",
-        "Zummo_design"
-      ],
-      "needs_fieldwork": false,
-      "is_premium": false,
-      "lat": -34.7316237,
-      "lng": 138.6003679
-    },
-    {
       "id": 18426556,
       "name": "Z1074 Orion Way CONTOUR",
       "tier": "T1",
@@ -2127,6 +2104,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-01T08:45:30.473950+09:30",
-  "total": 97
+  "last_updated": "2026-12-01T09:00:43.102993+09:30",
+  "total": 96
 }
