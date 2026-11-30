@@ -1941,28 +1941,6 @@
       "lng": 138.6272992
     },
     {
-      "id": 18021299,
-      "name": "Z1060 Collison St IDENT & CONTOUR",
-      "tier": "T2",
-      "status": "IN PROGRESS",
-      "address": "3 Collison Street, Dry Creek SA 5094",
-      "client": "Andrew Zummo",
-      "link": "https://crm.na1.insightly.com/details/project/18021299",
-      "responsibility": "DP (Damiano)",
-      "days_in_stage": 164,
-      "stage_name": "10. LTO Approval",
-      "sa_water_ref": "",
-      "stage_order": 10,
-      "tags": [
-        "tier1",
-        "zummo_design"
-      ],
-      "needs_fieldwork": false,
-      "is_premium": false,
-      "lat": -34.8360827,
-      "lng": 138.5897208
-    },
-    {
       "id": 18059610,
       "name": "Z1062 Leon St TD1-2",
       "tier": "T2",
@@ -2149,6 +2127,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-11-30T18:00:47.753910+09:30",
-  "total": 98
+  "last_updated": "2026-11-30T18:15:40.332961+09:30",
+  "total": 97
 }
