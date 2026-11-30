@@ -377,10 +377,6 @@
       "id": "69968c5cd64e2e78cd9febe3",
       "name": "C1061-Port Wakefield Road"
     },
-    "C1066": {
-      "id": "6a72e3b507d018d004f8de43",
-      "name": "C1066 Haig St IDENT & CONTOUR"
-    },
     "C1067": {
       "id": "6a8c9be17a449c9a1fd014ef",
       "name": "C1067 Edward St IDENT"
@@ -1834,6 +1830,6 @@
       "name": "Z1075 11 Kindale Ct - Contour and feature survey"
     }
   },
-  "total": 458,
-  "last_updated": "2026-11-30T15:45:30.650113+09:30"
+  "total": 457,
+  "last_updated": "2026-11-30T16:00:45.320974+09:30"
 }
