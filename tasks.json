@@ -3999,10 +3999,10 @@
       ]
     },
     "18133721": {
-      "total": 3,
+      "total": 4,
       "overdue": 0,
       "due_today": 0,
-      "due_soon": 0,
+      "due_soon": 1,
       "tasks": [
         {
           "task_id": 208894589,
@@ -4030,6 +4030,15 @@
           "overdue": "",
           "due_today": false,
           "due_soon": ""
+        },
+        {
+          "task_id": 208996480,
+          "title": "Ask Jim B. for Scheme Desc as per RFI",
+          "due_date": "2026-12-02",
+          "status": "NOT STARTED",
+          "overdue": false,
+          "due_today": false,
+          "due_soon": true
         }
       ]
     },
@@ -4876,10 +4885,10 @@
     }
   ],
   "summary": {
-    "total_open": 412,
+    "total_open": 413,
     "total_overdue": 41,
     "total_due_today": 0,
     "projects_with_tasks": 89
   },
-  "last_updated": "2026-12-01T15:15:32.804098+09:30"
+  "last_updated": "2026-12-01T15:30:56.153557+09:30"
 }
