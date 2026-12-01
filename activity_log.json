@@ -1,6 +1,24 @@
 {
   "changes": [
     {
+      "type": "stage_change",
+      "project_id": 13466164,
+      "project_name": "F1063 Araluen St TD1-2",
+      "tier": "T2",
+      "from": "6 Land Division Certificate Lodged with PlanSA",
+      "to": "7. SCAP Application",
+      "timestamp": "2026-12-01T12:30:59.686022+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 13466164,
+      "project_name": "F1063 Araluen St TD1-2",
+      "tier": "T2",
+      "from": "Kate (Drafting)",
+      "to": "SCAP/DAC",
+      "timestamp": "2026-12-01T12:30:59.686022+09:30"
+    },
+    {
       "type": "responsibility_change",
       "project_id": 18475733,
       "project_name": "A1359 - Rickaby St TD1-4",
@@ -1781,25 +1799,7 @@
       "from": "Client",
       "to": "Field Work",
       "timestamp": "2026-10-14T15:30:50.485928+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18212535,
-      "project_name": "D1069 Railway Tce TIER3",
-      "tier": "T3",
-      "from": "Further Work Required",
-      "to": "Invoice & Close",
-      "timestamp": "2026-10-14T13:45:29.353536+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18254196,
-      "project_name": "S1145 Minorca Cres TD1-4",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-10-14T11:45:30.592586+09:30"
     }
   ],
-  "last_updated": "2026-12-01T12:15:31.724150+09:30"
+  "last_updated": "2026-12-01T12:30:59.686022+09:30"
 }
