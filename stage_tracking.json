@@ -135,9 +135,9 @@
     "stage_name": "Prepare Plan"
   },
   "17900271": {
-    "stage_id": 4845736,
-    "entered": "2026-09-22",
-    "stage_name": "4. Conditions & Compliance"
+    "stage_id": 4845737,
+    "entered": "2026-12-01",
+    "stage_name": "5. Certified Survey"
   },
   "17902817": {
     "stage_id": 3823937,
@@ -155,9 +155,9 @@
     "stage_name": "3. Authority Assessment"
   },
   "17956195": {
-    "stage_id": 4845735,
-    "entered": "2026-09-10",
-    "stage_name": "3. Authority Assessment"
+    "stage_id": 4845736,
+    "entered": "2026-12-01",
+    "stage_name": "4. Conditions & Compliance"
   },
   "18039448": {
     "stage_id": 4845740,
