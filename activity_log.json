@@ -1,6 +1,42 @@
 {
   "changes": [
     {
+      "type": "responsibility_change",
+      "project_id": 18443754,
+      "project_name": "L1044 11 Marblewood Wy TD1-2",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Council/Authority",
+      "timestamp": "2026-12-02T08:45:31.597167+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18449737,
+      "project_name": "L1045 30 Redwood Dr TD1-2",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Council/Authority",
+      "timestamp": "2026-12-02T08:45:31.597167+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18449744,
+      "project_name": "L1046 9 Marblewood Wy TD1-2",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Council/Authority",
+      "timestamp": "2026-12-02T08:45:31.597167+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18451364,
+      "project_name": "L1047 3 Marblewood Wy TD1-2",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Council/Authority",
+      "timestamp": "2026-12-02T08:45:31.597167+09:30"
+    },
+    {
       "type": "stage_change",
       "project_id": 17900271,
       "project_name": "A1335 Mitchel Dr TD1-3",
@@ -1763,43 +1799,7 @@
       "from": "Field Work Scheduled",
       "to": "Prepare Plan",
       "timestamp": "2026-10-15T08:00:39.791370+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18471829,
-      "project_name": "T1338 - Nazer Reserve Water",
-      "tier": "T3",
-      "from": "Plan Drawing & Check",
-      "to": "Invoice & Close",
-      "timestamp": "2026-10-14T16:15:30.679968+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18471829,
-      "project_name": "T1338 - Nazer Reserve Water",
-      "tier": "T3",
-      "from": "DP (Damiano)",
-      "to": "AR (Alex)",
-      "timestamp": "2026-10-14T16:15:30.679968+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18398274,
-      "project_name": "Z1072 Frederick St IDENT",
-      "tier": "T1",
-      "from": "TR (Tristan)",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-10-14T16:00:40.165811+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18471829,
-      "project_name": "T1338 - Nazer Reserve Water",
-      "tier": "T3",
-      "from": "Field Work Scheduled",
-      "to": "Plan Drawing & Check",
-      "timestamp": "2026-10-14T15:45:29.487124+09:30"
     }
   ],
-  "last_updated": "2026-12-02T08:30:51.544633+09:30"
+  "last_updated": "2026-12-02T08:45:31.597167+09:30"
 }
