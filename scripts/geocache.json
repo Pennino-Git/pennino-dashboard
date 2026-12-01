@@ -3887,6 +3887,12 @@
     "lng": 138.6222484,
     "source": "map.html-seed"
   },
+  "51 langham pl, port adelaide sa 5015, australia": {
+    "cachedAt": "2026-12-01",
+    "lat": -34.8521949,
+    "lng": 138.5055389,
+    "source": "google"
+  },
   "51 pirie st, adelaide sa 5000": {
     "cachedAt": "2026-08-25",
     "lat": -34.9258598,

@@ -1962,6 +1962,25 @@
       "lng": 138.576547
     },
     {
+      "id": 18540152,
+      "name": "A1364 - Port Adelaide Reece As Constructed Survey",
+      "tier": "T3",
+      "status": "IN PROGRESS",
+      "address": "51 Langham Pl, Port Adelaide SA 5015, Australia",
+      "client": "Ashley Matthews",
+      "link": "https://crm.na1.insightly.com/details/project/18540152",
+      "responsibility": "AR (Alex)",
+      "days_in_stage": 0,
+      "stage_name": "Search & DBYD",
+      "sa_water_ref": "",
+      "stage_order": 1,
+      "tags": [],
+      "needs_fieldwork": false,
+      "is_premium": false,
+      "lat": -34.8521949,
+      "lng": 138.5055389
+    },
+    {
       "id": 18313305,
       "name": "D1066 V57 Newland Ave & Coolinga Rd TIER3",
       "tier": "T3",
@@ -2104,6 +2123,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-01T13:45:32.492221+09:30",
-  "total": 96
+  "last_updated": "2026-12-01T14:00:44.043988+09:30",
+  "total": 97
 }
