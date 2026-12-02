@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 17700505,
+      "project_name": "A1324 Euston Ave CD1-7",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Client",
+      "timestamp": "2026-12-02T14:30:49.843325+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 16772033,
       "project_name": "E1032 Henri St TD2-44",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "Send Plan to Client",
       "to": "Invoice",
       "timestamp": "2026-10-20T10:00:44.529578+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18489079,
-      "project_name": "A1360 - Joseph St IDENT",
-      "tier": "T1",
-      "from": "Field Work Scheduled",
-      "to": "Send Plan to Client",
-      "timestamp": "2026-10-20T09:15:26.396815+09:30"
     }
   ],
-  "last_updated": "2026-12-02T14:15:32.921058+09:30"
+  "last_updated": "2026-12-02T14:30:49.843325+09:30"
 }

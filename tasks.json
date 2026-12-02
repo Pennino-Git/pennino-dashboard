@@ -669,9 +669,9 @@
       ]
     },
     "17278348": {
-      "total": 5,
+      "total": 4,
       "overdue": 1,
-      "due_today": 1,
+      "due_today": 0,
       "due_soon": 0,
       "tasks": [
         {
@@ -709,15 +709,6 @@
           "overdue": "",
           "due_today": false,
           "due_soon": ""
-        },
-        {
-          "task_id": 208943672,
-          "title": "Did Tristan prepare Final Plan",
-          "due_date": "2026-12-02",
-          "status": "NOT STARTED",
-          "overdue": false,
-          "due_today": true,
-          "due_soon": false
         }
       ]
     },
@@ -1371,9 +1362,9 @@
       ]
     },
     "17700505": {
-      "total": 11,
+      "total": 6,
       "overdue": 0,
-      "due_today": 1,
+      "due_today": 0,
       "due_soon": 0,
       "tasks": [
         {
@@ -1413,15 +1404,6 @@
           "due_soon": ""
         },
         {
-          "task_id": 205430722,
-          "title": "All pre-survey conditions met",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
           "task_id": 206139091,
           "title": "REPEG - SUPERSEDED DESIGN",
           "due_date": null,
@@ -1431,44 +1413,8 @@
           "due_soon": ""
         },
         {
-          "task_id": 208654077,
-          "title": "SA Water 20 bdays for re-costing",
-          "due_date": "2026-12-02",
-          "status": "NOT STARTED",
-          "overdue": false,
-          "due_today": true,
-          "due_soon": false
-        },
-        {
           "task_id": 208971696,
           "title": "DNF sent to Client",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208971697,
-          "title": "Allotment clearance confirmed",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208971698,
-          "title": "All pre-survey conditions met",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208971699,
-          "title": "SA Water Information Sent (Requires Pegging Of Allotments)",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -4387,17 +4333,6 @@
   },
   "tasks_due_today": [
     {
-      "task_id": 208654077,
-      "title": "SA Water 20 bdays for re-costing",
-      "due_date": "2026-12-02",
-      "status": "NOT STARTED",
-      "overdue": false,
-      "due_today": true,
-      "due_soon": false,
-      "project_id": 17700505,
-      "project_name": "A1324 Euston Ave CD1-7"
-    },
-    {
       "task_id": 208696870,
       "title": "SA Water 15 bdays- check for status",
       "due_date": "2026-12-02",
@@ -4407,17 +4342,6 @@
       "due_soon": false,
       "project_id": 18393529,
       "project_name": "F1147 Norongo St TD1-3"
-    },
-    {
-      "task_id": 208943672,
-      "title": "Did Tristan prepare Final Plan",
-      "due_date": "2026-12-02",
-      "status": "NOT STARTED",
-      "overdue": false,
-      "due_today": true,
-      "due_soon": false,
-      "project_id": 17278348,
-      "project_name": "A1309 Fife St CD1-8"
     },
     {
       "task_id": 208996127,
@@ -4896,10 +4820,10 @@
     }
   ],
   "summary": {
-    "total_open": 408,
+    "total_open": 402,
     "total_overdue": 41,
-    "total_due_today": 5,
+    "total_due_today": 3,
     "projects_with_tasks": 89
   },
-  "last_updated": "2026-12-02T14:15:32.921058+09:30"
+  "last_updated": "2026-12-02T14:30:49.843325+09:30"
 }
