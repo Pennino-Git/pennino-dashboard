@@ -1,6 +1,69 @@
 {
   "changes": [
     {
+      "type": "stage_change",
+      "project_id": 17810905,
+      "project_name": "F1107 Edinburgh- Geotech Investigation",
+      "tier": "T3",
+      "from": "Field Work Scheduled",
+      "to": "Invoice & Close",
+      "timestamp": "2026-12-02T15:15:38.008373+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17810905,
+      "project_name": "F1107 Edinburgh- Geotech Investigation",
+      "tier": "T3",
+      "from": "Contractor",
+      "to": "AR (Alex)",
+      "timestamp": "2026-12-02T15:15:38.008373+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 18133721,
+      "project_name": "C1063 Innovation Dr CD1-5",
+      "tier": "T2",
+      "from": "2. PlanSA Lodgement",
+      "to": "3. Authority Assessment",
+      "timestamp": "2026-12-02T15:15:38.008373+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18133721,
+      "project_name": "C1063 Innovation Dr CD1-5",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Council/Authority",
+      "timestamp": "2026-12-02T15:15:38.008373+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 18505750,
+      "project_name": "L1049 - Womma Elec Easement",
+      "tier": "T1",
+      "from": "Field Work Scheduled",
+      "to": "Prepare Plan",
+      "timestamp": "2026-12-02T15:15:38.008373+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 18540152,
+      "project_name": "A1364 - Port Adelaide Reece As Constructed Survey",
+      "tier": "T3",
+      "from": "Search & DBYD",
+      "to": "Field Work Scheduled",
+      "timestamp": "2026-12-02T15:15:38.008373+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18540152,
+      "project_name": "A1364 - Port Adelaide Reece As Constructed Survey",
+      "tier": "T3",
+      "from": "AR (Alex)",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-02T15:15:38.008373+09:30"
+    },
+    {
       "type": "responsibility_change",
       "project_id": 17700505,
       "project_name": "A1324 Euston Ave CD1-7",
@@ -1736,70 +1799,7 @@
       "from": "DP (Damiano)",
       "to": "Field Work",
       "timestamp": "2026-10-20T13:15:27.512683+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18363697,
-      "project_name": "Z1071 Ann St LEASE",
-      "tier": "T1",
-      "from": "DP (Damiano)",
-      "to": "Field Work",
-      "timestamp": "2026-10-20T13:15:27.512683+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18398274,
-      "project_name": "Z1072 Frederick St IDENT",
-      "tier": "T1",
-      "from": "DP (Damiano)",
-      "to": "Field Work",
-      "timestamp": "2026-10-20T13:15:27.512683+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18475883,
-      "project_name": "C1069 Destroyer TD1-3",
-      "tier": "T2",
-      "from": "Kate (Drafting)",
-      "to": "Client",
-      "timestamp": "2026-10-20T10:30:52.895873+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18184868,
-      "project_name": "T1319 Grange Rd TIER3",
-      "tier": "T3",
-      "from": "Invoice & Close",
-      "to": "Plan Drawing & Check",
-      "timestamp": "2026-10-20T10:00:44.529578+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18489079,
-      "project_name": "A1360 - Joseph St IDENT",
-      "tier": "T1",
-      "from": "Send Plan to Client",
-      "to": "Invoice",
-      "timestamp": "2026-10-20T10:00:44.529578+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18489079,
-      "project_name": "A1360 - Joseph St IDENT",
-      "tier": "T1",
-      "from": "Field Work",
-      "to": "AR (Alex)",
-      "timestamp": "2026-10-20T10:00:44.529578+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18496189,
-      "project_name": "A1361 - Candover Cres Ident RePeg",
-      "tier": "T1",
-      "from": "Send Plan to Client",
-      "to": "Invoice",
-      "timestamp": "2026-10-20T10:00:44.529578+09:30"
     }
   ],
-  "last_updated": "2026-12-02T15:00:41.052832+09:30"
+  "last_updated": "2026-12-02T15:15:38.008373+09:30"
 }

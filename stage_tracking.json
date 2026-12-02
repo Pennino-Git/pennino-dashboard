@@ -120,9 +120,9 @@
     "stage_name": "2. PlanSA Lodgement"
   },
   "17810905": {
-    "stage_id": 3134301,
-    "entered": "2026-06-11",
-    "stage_name": "Field Work Scheduled"
+    "stage_id": 3134305,
+    "entered": "2026-12-02",
+    "stage_name": "Invoice & Close"
   },
   "17845187": {
     "stage_id": 4845735,
@@ -200,9 +200,9 @@
     "stage_name": "Further Work Required"
   },
   "18133721": {
-    "stage_id": 4845734,
-    "entered": "2026-11-24",
-    "stage_name": "2. PlanSA Lodgement"
+    "stage_id": 4845735,
+    "entered": "2026-12-02",
+    "stage_name": "3. Authority Assessment"
   },
   "18187249": {
     "stage_id": 4845737,
@@ -248,11 +248,6 @@
     "stage_id": 3823938,
     "entered": "2026-11-24",
     "stage_name": "Prepare Plan"
-  },
-  "18249652": {
-    "stage_id": 4845733,
-    "entered": "2026-06-11",
-    "stage_name": "1. Concept Planning"
   },
   "18250076": {
     "stage_id": 4845737,
@@ -435,9 +430,9 @@
     "stage_name": "Plan Drawing & Check"
   },
   "18505750": {
-    "stage_id": 3823937,
-    "entered": "2026-11-24",
-    "stage_name": "Field Work Scheduled"
+    "stage_id": 3823938,
+    "entered": "2026-12-02",
+    "stage_name": "Prepare Plan"
   },
   "18515088": {
     "stage_id": 3134305,
@@ -480,8 +475,8 @@
     "stage_name": "Prepare Project"
   },
   "18540152": {
-    "stage_id": 3134300,
-    "entered": "2026-12-01",
-    "stage_name": "Search & DBYD"
+    "stage_id": 3134301,
+    "entered": "2026-12-02",
+    "stage_name": "Field Work Scheduled"
   }
 }
