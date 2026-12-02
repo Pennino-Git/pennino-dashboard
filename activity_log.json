@@ -2,6 +2,42 @@
   "changes": [
     {
       "type": "stage_change",
+      "project_id": 18426556,
+      "project_name": "Z1074 Orion Way CONTOUR",
+      "tier": "T1",
+      "from": "Prepare Plan",
+      "to": "Invoice",
+      "timestamp": "2026-12-02T19:15:33.159356+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18426556,
+      "project_name": "Z1074 Orion Way CONTOUR",
+      "tier": "T1",
+      "from": "DP (Damiano)",
+      "to": "AR (Alex)",
+      "timestamp": "2026-12-02T19:15:33.159356+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 18436280,
+      "project_name": "C1067 Edward St IDENT",
+      "tier": "T1",
+      "from": "Prepare Plan",
+      "to": "Invoice",
+      "timestamp": "2026-12-02T19:15:33.159356+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18436280,
+      "project_name": "C1067 Edward St IDENT",
+      "tier": "T1",
+      "from": "TR (Tristan)",
+      "to": "AR (Alex)",
+      "timestamp": "2026-12-02T19:15:33.159356+09:30"
+    },
+    {
+      "type": "stage_change",
       "project_id": 17810905,
       "project_name": "F1107 Edinburgh- Geotech Investigation",
       "tier": "T3",
@@ -1763,43 +1799,7 @@
       "from": "Plan Drawing & Check",
       "to": "Invoice & Close",
       "timestamp": "2026-10-20T14:45:27.903947+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18184868,
-      "project_name": "T1319 Grange Rd TIER3",
-      "tier": "T3",
-      "from": "Client",
-      "to": "AR (Alex)",
-      "timestamp": "2026-10-20T14:45:27.903947+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18464665,
-      "project_name": "T1337 - Belair Rd Pots",
-      "tier": "T3",
-      "from": "Search & DBYD",
-      "to": "Field Work Scheduled",
-      "timestamp": "2026-10-20T14:45:27.903947+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18464665,
-      "project_name": "T1337 - Belair Rd Pots",
-      "tier": "T3",
-      "from": "AR (Alex)",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-10-20T14:45:27.903947+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 17902817,
-      "project_name": "Z1059 Stanbel Rd IDENT & CONTOUR",
-      "tier": "T1",
-      "from": "DP (Damiano)",
-      "to": "Field Work",
-      "timestamp": "2026-10-20T13:15:27.512683+09:30"
     }
   ],
-  "last_updated": "2026-12-02T19:00:45.337638+09:30"
+  "last_updated": "2026-12-02T19:15:33.159356+09:30"
 }

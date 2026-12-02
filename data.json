@@ -43,6 +43,28 @@
       "lng": 139.315115
     },
     {
+      "id": 18400559,
+      "name": "B1142 Knoll Crescent IDENT & CONTOUR",
+      "tier": "T1",
+      "status": "IN PROGRESS",
+      "address": "2 Knoll Crescent, Teringie SA 5072",
+      "client": "David Block",
+      "link": "https://crm.na1.insightly.com/details/project/18400559",
+      "responsibility": "AR (Alex)",
+      "days_in_stage": 0,
+      "stage_name": "Invoice",
+      "sa_water_ref": "",
+      "stage_order": 5,
+      "tags": [
+        "tier1",
+        "ident_and_contour"
+      ],
+      "needs_fieldwork": false,
+      "is_premium": false,
+      "lat": -34.911276,
+      "lng": 138.6979856
+    },
+    {
       "id": 18499118,
       "name": "B1143 - Heaslip Rd CONTOUR",
       "tier": "T1",
@@ -111,11 +133,11 @@
       "address": "12-14 Edward Street, Glynde SA 5070",
       "client": "Nick De Cicco",
       "link": "https://crm.na1.insightly.com/details/project/18436280",
-      "responsibility": "TR (Tristan)",
-      "days_in_stage": 83,
-      "stage_name": "Prepare Plan",
+      "responsibility": "AR (Alex)",
+      "days_in_stage": 0,
+      "stage_name": "Invoice",
       "sa_water_ref": "",
-      "stage_order": 3,
+      "stage_order": 5,
       "tags": [
         "ident",
         "tier1"
@@ -404,7 +426,7 @@
       "id": 18398274,
       "name": "Z1072 Frederick St IDENT",
       "tier": "T1",
-      "status": "NOT STARTED",
+      "status": "IN PROGRESS",
       "address": "1-3 Frederick Street, Cavan SA 5094",
       "client": "",
       "link": "https://crm.na1.insightly.com/details/project/18398274",
@@ -430,11 +452,11 @@
       "address": "Lot 7, 8, 9, 10 Orion Way, Edinburgh North SA 5113",
       "client": "Andrew Zummo",
       "link": "https://crm.na1.insightly.com/details/project/18426556",
-      "responsibility": "DP (Damiano)",
-      "days_in_stage": 92,
-      "stage_name": "Prepare Plan",
+      "responsibility": "AR (Alex)",
+      "days_in_stage": 0,
+      "stage_name": "Invoice",
       "sa_water_ref": "",
-      "stage_order": 3,
+      "stage_order": 5,
       "tags": [
         "contour",
         "zummo_designs"
@@ -1564,6 +1586,28 @@
       "lng": 138.7461363
     },
     {
+      "id": 17210169,
+      "name": "M1065 Pederick Rd REALIGNMENT",
+      "tier": "T2",
+      "status": "IN PROGRESS",
+      "address": "Lot 21 & 22 Pederick Road, Lewiston SA 5501",
+      "client": "Moni  Mazzeo",
+      "link": "https://crm.na1.insightly.com/details/project/17210169",
+      "responsibility": "Council/Authority",
+      "days_in_stage": 0,
+      "stage_name": "Authority Reviews Application",
+      "sa_water_ref": "",
+      "stage_order": 4,
+      "tags": [
+        "tier2",
+        "realignment"
+      ],
+      "needs_fieldwork": false,
+      "is_premium": false,
+      "lat": -34.6161909,
+      "lng": 138.5931338
+    },
+    {
       "id": 18425013,
       "name": "M1069 Pederick Rd CD1-5",
       "tier": "T2",
@@ -2100,6 +2144,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-02T19:00:45.337638+09:30",
-  "total": 96
+  "last_updated": "2026-12-02T19:15:33.159356+09:30",
+  "total": 98
 }

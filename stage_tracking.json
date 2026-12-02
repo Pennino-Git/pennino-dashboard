@@ -89,6 +89,11 @@
     "entered": "2026-06-11",
     "stage_name": "3. Authority Assessment"
   },
+  "17210169": {
+    "stage_id": 3823962,
+    "entered": "2026-12-02",
+    "stage_name": "Authority Reviews Application"
+  },
   "17278348": {
     "stage_id": 4845737,
     "entered": "2026-11-19",
@@ -324,6 +329,11 @@
     "entered": "2026-07-22",
     "stage_name": "Field Work Scheduled"
   },
+  "18400559": {
+    "stage_id": 3823940,
+    "entered": "2026-12-02",
+    "stage_name": "Invoice"
+  },
   "18415275": {
     "stage_id": 4845733,
     "entered": "2026-08-05",
@@ -340,14 +350,14 @@
     "stage_name": "3. Authority Assessment"
   },
   "18426556": {
-    "stage_id": 3823938,
-    "entered": "2026-09-01",
-    "stage_name": "Prepare Plan"
+    "stage_id": 3823940,
+    "entered": "2026-12-02",
+    "stage_name": "Invoice"
   },
   "18436280": {
-    "stage_id": 3823938,
-    "entered": "2026-09-10",
-    "stage_name": "Prepare Plan"
+    "stage_id": 3823940,
+    "entered": "2026-12-02",
+    "stage_name": "Invoice"
   },
   "18443116": {
     "stage_id": 4845736,
