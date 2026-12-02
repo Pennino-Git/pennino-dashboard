@@ -305,209 +305,13 @@
       "id": "6a9a4af0c098666b7715ed2d",
       "name": "R1038 30 Redwood Dr - Land division Torrens"
     },
-    "S1043": {
-      "id": "605ad5382ee8a33c77154008",
-      "name": "S1043 Aruma St"
-    },
-    "S1044": {
-      "id": "606d20091406722253b52a99",
-      "name": "S1044-YATALA VALE IDENT"
-    },
-    "S1045": {
-      "id": "606e5bb3d4f8d737b969a6e5",
-      "name": "S1045 Chellaston Rd"
-    },
-    "S1046": {
-      "id": "6078cbf8cf194e3f3d389660",
-      "name": "S1046-REEDY ROAD"
-    },
-    "S1047": {
-      "id": "607cfedca51f0e764a78cee6",
-      "name": "S1047 Aruma St"
-    },
-    "S1048": {
-      "id": "6087b8c2d843160ebcc1eec5",
-      "name": "S1048 Regency Park"
-    },
-    "S1049": {
-      "id": "60b483015c15936ce67ba897",
-      "name": "S1049 Scottish Ave"
-    },
-    "S1050": {
-      "id": "60b98d4c3fd0c206a5fe94d0",
-      "name": "S1050 Cnr of First"
-    },
-    "S1052": {
-      "id": "60e4f88a70dc3e5c66394a8d",
-      "name": "S1052 McNab Pl"
-    },
-    "S1055": {
-      "id": "611c88e62dd05407c8e05d0b",
-      "name": "S1055 Black Point Dr IDENT"
-    },
-    "S1056": {
-      "id": "611dc5847f78c5638e39eb6f",
-      "name": "S1056 Marilyn Ct RE-PEG"
-    },
-    "S1057": {
-      "id": "611f24a5938d7234e2ca86af",
-      "name": "S1057 Linday St CD1-3"
-    },
-    "S1058": {
-      "id": "614c05bea4668b0a3a9dd59c",
-      "name": "S1058 Chat Ct CONTOUR"
-    },
     "S1059": {
       "id": "61a69dd66086e17529ff24d8",
       "name": "S1059 The Hind Marsh Estate"
     },
-    "S1060": {
-      "id": "6181f4ea591eb043da755f3a",
-      "name": "S1060 Gladstone Rd CONTOUR"
-    },
-    "S1064": {
-      "id": "6281a7849dcd69008877f975",
-      "name": "S1064 Page Dr CONTOUR"
-    },
-    "S1066": {
-      "id": "62956d65d1db8a3f1889ad72",
-      "name": "S1066 Morphettville Racecourse"
-    },
-    "S1067": {
-      "id": "62abff558f6c0d503385daff",
-      "name": "S1067 Grand Junction Rd"
-    },
-    "S1068": {
-      "id": "62b537590b1c773ffcb4374f",
-      "name": "S1068 Pallamana Food Manufacturing Plant"
-    },
-    "S1069": {
-      "id": "62ba87ca5711b842552e8f3f",
-      "name": "S1069 Snapper Point"
-    },
-    "S1070": {
-      "id": "6351d64c6b03266bdd970a2d",
-      "name": "S1070 Hector St TD1-2"
-    },
-    "S1071": {
-      "id": "62faec8fea4dda65dcac9316",
-      "name": "S1071 Shelduck Ct TD1-2"
-    },
-    "S1072": {
-      "id": "6315478efacd6c1b217b2537",
-      "name": "S1072 Chat Ct IDENT"
-    },
-    "S1074": {
-      "id": "6344af047ee8ba4a00b806eb",
-      "name": "S1074 Greenwith Rd IDENT"
-    },
-    "S1075": {
-      "id": "637427cd2fb909184b2ee765",
-      "name": "S1075 Cork St CONTOUR"
-    },
-    "S1076": {
-      "id": "63804f1b0476b239f82bd2a0",
-      "name": "S1076 Kaurna Ave TIER3"
-    },
-    "S1077": {
-      "id": "639bc64e34621106b60cd2ee",
-      "name": "S1077 Parafield Airport TIER3"
-    },
-    "S1079": {
-      "id": "63c0db205189143e4f18da2b",
-      "name": "S1079 Semaphore Rail Bore"
-    },
-    "S1080": {
-      "id": "63c5df594ec81e4b3e49d9a9",
-      "name": "S1080 Seaford Rise"
-    },
-    "S1081": {
-      "id": "63c5df644ec81e4b3e49d9bd",
-      "name": "S1081 Belair Rd"
-    },
-    "S1084": {
-      "id": "63fe9bcd398a55361d969bf3",
-      "name": "S1084 Old Port Wakefield Rd & Nash Rd"
-    },
-    "S1086": {
-      "id": "645462291ba320738db31a16",
-      "name": "S1086 Currie St TIER3"
-    },
-    "S1087": {
-      "id": "645c8c3972ac7f68c98a6f1f",
-      "name": "S1087 Well Survey Wingfield"
-    },
-    "S1090": {
-      "id": "647edcd0a2fe384cb7f56bce",
-      "name": "S1090 Adelaide Airport TIER3"
-    },
-    "S1091": {
-      "id": "64bdbc3789afca11f07aa2ef",
-      "name": "S1091 Whites Rd CONTOUR"
-    },
-    "S1092": {
-      "id": "64daf62af0528f06d737cc9a",
-      "name": "S1092 Telford Rd TD1-3"
-    },
-    "S1093": {
-      "id": "64f17ac470d77d3906b48cea",
-      "name": "S1093 Seaford Aldinga TIER3"
-    },
-    "S1094": {
-      "id": "6513b35b5c881944f0273a2a",
-      "name": "S1094 Bogan Rd CONTOUR"
-    },
-    "S1095": {
-      "id": "651cb946aba6433a4b3ca21b",
-      "name": "S1095 Wright Road CONTOUR"
-    },
-    "S1097": {
-      "id": "65602f74e141c1156fdd6ac8",
-      "name": "S1097 Owen St CONTOUR"
-    },
-    "S1098": {
-      "id": "65a0cce48a559b0fedca28c3",
-      "name": "S1098 Whites Rd IDENT"
-    },
-    "S1100": {
-      "id": "65af4ea23c23f93cbc7f0860",
-      "name": "S1100 Chalklen Ct CONTOUR"
-    },
-    "S1101": {
-      "id": "65c2db02c642257db2921b70",
-      "name": "S1101 Ross St IDENT & CONTOUR"
-    },
-    "S1103": {
-      "id": "6645a16a557b4808e219eb12",
-      "name": "S1103 Tatachilla Rd & Maslin Beach Rd TIER3"
-    },
-    "S1111": {
-      "id": "6715bcf34cff4a413d21eef4",
-      "name": "S1111 Sprinkler Dr TIER3"
-    },
-    "S1120": {
-      "id": "67e5f8903a2dd011903d317f",
-      "name": "S1120 Allendale & Balmoral Rd TIER3"
-    },
-    "S1122": {
-      "id": "6811be309cfac044b14736e9",
-      "name": "S1122 Adelaide Airport- Monitoring Well"
-    },
     "S1126": {
       "id": "685b3aff2cd8b4058baf53f1",
       "name": "S1126 SA103 V1693 Replacement TIER3"
-    },
-    "S1128": {
-      "id": "68748e5078498c7363b67975",
-      "name": "S1128 Brenda Park Shack Rd TIER3"
-    },
-    "S1129": {
-      "id": "6880522c85df0d4d99211277",
-      "name": "S1129 SA103 V57 ISW Newland Ave TIER3"
-    },
-    "S1136": {
-      "id": "690973e00acd8e3cd7b09340",
-      "name": "S1136 Elizabeth Rd TD1-3"
     },
     "S1137": {
       "id": "697ac5b0c1eb8109db2a14e8",
@@ -529,17 +333,9 @@
       "id": "69f0ad24cf4931d08d1f8a32",
       "name": "S1145 Minorca Cres TD1-4"
     },
-    "S1147": {
-      "id": "69f33b7b8a090c7f6c3434bc",
-      "name": "S1147 Ashton Pl TIER3"
-    },
     "S1148": {
       "id": "69fa58edbbc20de024c83708",
       "name": "S1148 Eliabeth Rd TD1-3"
-    },
-    "S1151": {
-      "id": "6a164cd4e8f73ac45999fccc",
-      "name": "S1151 Morphett Rd TIER3"
     },
     "S1152": {
       "id": "6a25bbde148dd6010d9dda76",
@@ -553,345 +349,9 @@
       "id": "6afd1be533c1fb028668a165",
       "name": "S1156 M88 - Inspection Monitoring Point Setout"
     },
-    "T1002": {
-      "id": "5fb85aad49f0033420e6b9a9",
-      "name": "T1002-Casurina Rd Parafield Gardens"
-    },
-    "T1017": {
-      "id": "5fc5c16ac556d323a62b4ea4",
-      "name": "T1017-Clacton Road"
-    },
-    "T1044": {
-      "id": "601331420c6c9c29ee947a24",
-      "name": "T1044-LE HUNTE POTS"
-    },
-    "T1057": {
-      "id": "5ff524c1371d1d7703019030",
-      "name": "T1057 Main N. Rd"
-    },
-    "T1058": {
-      "id": "600899e33e207969747fd096",
-      "name": "T1058 Angaston Snowy Hydro"
-    },
-    "T1059": {
-      "id": "602a0c1c7393465a5ce10b9a",
-      "name": "T1059-ST PETERS"
-    },
-    "T1060": {
-      "id": "60623a8d6b4b1c3237d33306",
-      "name": "T1060-Bettle Hill Reserve"
-    },
-    "T1061": {
-      "id": "60af0c64660c3900ee8e1370",
-      "name": "T1061 Trinity Drainage"
-    },
-    "T1062": {
-      "id": "607e229e62eea90d09be1a86",
-      "name": "T1062 Ovingham LXRP Site 1 Torrens Road"
-    },
-    "T1063": {
-      "id": "607e22a962eea90d09be1ade",
-      "name": "T1063 Ovingham Line Cormack Road Site 2"
-    },
-    "T1064": {
-      "id": "607e61a362eea90d09c09685",
-      "name": "T1064 Angle Vale Community Sports Centre"
-    },
-    "T1065": {
-      "id": "60c1a5550deb1f668d1ce507",
-      "name": "T1065 Howard Tce IDENT"
-    },
-    "T1066": {
-      "id": "60c2d9c08747147d9acbec87",
-      "name": "T1066 Andrew St"
-    },
-    "T1068": {
-      "id": "6110c83eff32ae182a9bc62c",
-      "name": "T1068 Brown Hill Keswick Creek Stormwater"
-    },
-    "T1069": {
-      "id": "611c732b47bd7c2bb44d8de3",
-      "name": "T1069 Sturt Hwy, Barmera"
-    },
-    "T1070": {
-      "id": "61303d9dc78ce166519da6e4",
-      "name": "T1070 Magill Road"
-    },
-    "T1071": {
-      "id": "616e5a5dac1c6736e6be6c12",
-      "name": "T1071 Majors Rd"
-    },
-    "T1072": {
-      "id": "619c3e519fc1a370a8c1fa33",
-      "name": "T1072 Peachy Rd"
-    },
-    "T1073": {
-      "id": "61a5a36fde58e17f11cef43f",
-      "name": "T1073 Stewart Ave"
-    },
-    "T1082": {
-      "id": "6281c89e902c9a49f3f84b06",
-      "name": "T1082 Bedford St IDENT"
-    },
-    "T1094": {
-      "id": "6386d26645a83f37813357d3",
-      "name": "T1094 Young St TIER3"
-    },
-    "T1095": {
-      "id": "638fe90e2830c961a06a8b3f",
-      "name": "T1095 Cnr Waterloo & Heaslip Rd TIER3"
-    },
-    "T1097": {
-      "id": "63e46022e38215764b52edc3",
-      "name": "T1097 Cudmore Tce"
-    },
-    "T1098": {
-      "id": "63f309abe9de2126a72948f8",
-      "name": "T1098 Ashley St"
-    },
-    "T1099": {
-      "id": "63f6a7bd5e7f81094e85a9b7",
-      "name": "T1099 Onkaparinga Valley Rd"
-    },
-    "T1200": {
-      "id": "63f6eec675c34066388a214c",
-      "name": "T1200 Shephard Hill Rd"
-    },
-    "T1201": {
-      "id": "640026eb166cf102136f5cb9",
-      "name": "T1201 Alawoona Ave"
-    },
-    "T1203": {
-      "id": "6417b2f9e4abcb09f08cb04d",
-      "name": "T1203 McLean St"
-    },
-    "T1204": {
-      "id": "641d24906f16660070b4e560",
-      "name": "T1204 Cranbrook TIER3"
-    },
-    "T1205": {
-      "id": "641d24a56f16660070b4e62a",
-      "name": "T1205 Halsey TIER3"
-    },
-    "T1206": {
-      "id": "641d24ae6f16660070b4e6a3",
-      "name": "T1206 St. Anton TIER3"
-    },
-    "T1208": {
-      "id": "643ce2d26323b841ee88c30b",
-      "name": "T1208 Cnr of Fork Tree Rd & Reservoir Rd"
-    },
-    "T1209": {
-      "id": "644a1783fee6601fa842fa9f",
-      "name": "T1209 Strathalbyn & Eden Valley TIER3"
-    },
-    "T1210": {
-      "id": "645b0054e4d5a9532c25d53c",
-      "name": "T1210 Mt. Cone TIER3"
-    },
-    "T1211": {
-      "id": "646ee11b377f2e0598018a12",
-      "name": "T1211 Beach Rd TIER3"
-    },
-    "T1212": {
-      "id": "647ecc79a2fe384cb7f4d0d2",
-      "name": "T1212 Alisa Ave TIER3"
-    },
-    "T1213": {
-      "id": "647fdca4a2fe384cb7fb4a81",
-      "name": "T1213 Capella Dr TIER3"
-    },
-    "T1214": {
-      "id": "649295269153fb1757d151ba",
-      "name": "T1214 Acacia St TIER3"
-    },
-    "T1217": {
-      "id": "64a39f937474c42d5ee47f7f",
-      "name": "T1217 Coneybeer St TIER3"
-    },
-    "T1218": {
-      "id": "64a500434fb6a62a2f7b8685",
-      "name": "T1218 Doreen St TIER3"
-    },
-    "T1219": {
-      "id": "64ae37b2c5d03b0bfedae112",
-      "name": "T1219 St. Martins TIER3"
-    },
-    "T1220": {
-      "id": "64af7e9ef706fe14ab82da9b",
-      "name": "T1220 Hawker Rd IDENT & CONTOUR"
-    },
-    "T1221": {
-      "id": "64b0b06b0ead19403bf647d9",
-      "name": "T1221 Argent Rd, Northern Expressway TIER3"
-    },
-    "T1223": {
-      "id": "64c99702c357e9197e17865b",
-      "name": "T1223 Millswood Railway TIER3"
-    },
-    "T1224": {
-      "id": "64d471938591f71f44241baf",
-      "name": "T1224 Coast Park Grange"
-    },
-    "T1225": {
-      "id": "64e2f9cb2f3d8411bde7aa9a",
-      "name": "T1225 Katrina Ave CD1-2"
-    },
-    "T1226": {
-      "id": "64ec023a4efa75415a765846",
-      "name": "T1226 Fisher Tce TIER3"
-    },
-    "T1227": {
-      "id": "650d2b5ca8e4756c458b39cc",
-      "name": "T1227 Anderson Walk CONTOUR"
-    },
-    "T1228": {
-      "id": "65138679a91319055854ce0b",
-      "name": "T1228 Kolapore Ave TIER3"
-    },
-    "T1230": {
-      "id": "6527905324407e6642b365ec",
-      "name": "T1230 Livingston Ave TIER3"
-    },
-    "T1231": {
-      "id": "6532007560720f76a4ee091d",
-      "name": "T1231 Jamestown TIER3"
-    },
-    "T1232": {
-      "id": "6535dc657ad2b332b9b2dd1c",
-      "name": "T1232 Auto Court TIER3"
-    },
-    "T1233": {
-      "id": "65387aeb940183327c2cd45e",
-      "name": "T1233 Scotch College TIER3"
-    },
-    "T1234": {
-      "id": "656990a048b31016ffa2aeb3",
-      "name": "T1234-Jagger Rpad"
-    },
-    "T1235": {
-      "id": "6565304e8bce1247697fb025",
-      "name": "T1235 Coreega Ave TIER3"
-    },
-    "T1237": {
-      "id": "65943ff0b5a174054d2a3c0f",
-      "name": "T1237 Novar Gardens TIER3"
-    },
-    "T1242": {
-      "id": "65af56fd7c87151b9abd4265",
-      "name": "T1242 Somerton Park TIER3"
-    },
-    "T1243": {
-      "id": "65b8550cdfeae474a957c24e",
-      "name": "T1243 Sturt Valley Rd IDENT DETAIL"
-    },
-    "T1244": {
-      "id": "65b9c2ce90d4f52d47bbd355",
-      "name": "T1244 Livingston Ave TIER3"
-    },
-    "T1245": {
-      "id": "65bc66ed293b893391a8bbfe",
-      "name": "T1245 Wearing St TIER3"
-    },
-    "T1246": {
-      "id": "65ca971924ed790b05459273",
-      "name": "T1246 Heather Dr TIER3"
-    },
-    "T1247": {
-      "id": "65d6c3e1fcb20e4ae9005599",
-      "name": "T1247 McGilip Reserve TIER3"
-    },
-    "T1248": {
-      "id": "65f8ef4c5a84aa2ea9dc96e0",
-      "name": "T1248 Waymouth St & Bentham St TIER3"
-    },
-    "T1252": {
-      "id": "661f6c20d8442d244ad726e9",
-      "name": "T1252 Broster Rd TIER3"
-    },
-    "T1253": {
-      "id": "661f72c052dfde238d7785a7",
-      "name": "T1253 Giles St TIER3"
-    },
-    "T1254": {
-      "id": "662750f51d8bf00efc94c2bc",
-      "name": "T1254 Twelfth St TIER3"
-    },
-    "T1258": {
-      "id": "66454c4754fe30438261de6c",
-      "name": "T1258 Barwell Ave TIER3"
-    },
-    "T1261": {
-      "id": "66737081216ee26a27a5b72b",
-      "name": "T1261 Coromandel Pde TIER3"
-    },
-    "T1274": {
-      "id": "66f3a24dc9d9185be31ccd41",
-      "name": "T1274 North Pde TIER3"
-    },
-    "T1278": {
-      "id": "67204fc8ebcf675172d2f27c",
-      "name": "T1278 Molens Rd TIER3"
-    },
-    "T1285": {
-      "id": "677c750c0c258d0403b122d1",
-      "name": "T1285 Keswick Creek TIER3"
-    },
-    "T1290": {
-      "id": "67c4f35f6730bf39cdd6ef55",
-      "name": "T1290 Strathalbyn Rd TIER3"
-    },
     "T1296": {
       "id": "681adb07c51c464e8c42b364",
       "name": "T1296 Kinkaid Ave IDENT"
-    },
-    "T1300": {
-      "id": "685df977ed358f35963a1d91",
-      "name": "T1300 Brown Hill Stormwater TIER3"
-    },
-    "T1302": {
-      "id": "686ddb3b3aa1ec7de166250b",
-      "name": "T1302 Chambers Ave TIER3"
-    },
-    "T1303": {
-      "id": "68d0925caed50e200f4cf8dc",
-      "name": "T1303 Horricks Highway TIER3"
-    },
-    "T1304": {
-      "id": "68a41e50b968421b4c849dfd",
-      "name": "T1304 Dukes Hwy TIER3"
-    },
-    "T1305": {
-      "id": "68afac93777c8a23e0590995",
-      "name": "T1305 Nottage Rd, Meadows TIER3"
-    },
-    "T1306": {
-      "id": "68b110e7c2e4976ca83cca6e",
-      "name": "T1306 Clifton St TIER3"
-    },
-    "T1307": {
-      "id": "68b78f30ca251326c7bd256d",
-      "name": "T1307 Kurralta Park TIER3"
-    },
-    "T1308": {
-      "id": "68b793ddbd82e877b939fce1",
-      "name": "T1308 Hoylake St & Albert Ave TIER3"
-    },
-    "T1309": {
-      "id": "68c0c89922735472be1e39ab",
-      "name": "T1309 Rothesay Ave TIER3"
-    },
-    "T1310": {
-      "id": "68d48d88873799423c5a3515",
-      "name": "T1310 Encounter Bay TIER3"
-    },
-    "T1311": {
-      "id": "68d4b334873799423c5cebd6",
-      "name": "T1311 Beaconsfield St TIER3"
-    },
-    "T1312": {
-      "id": "692cf5745831f77701af561a",
-      "name": "T1312 Semaphore Rd TIER3"
     },
     "T1313": {
       "id": "692e5b4696fafb5a3e465256",
@@ -905,45 +365,17 @@
       "id": "6972f4736f9fa26892f52a49",
       "name": "T1315 Blyth Pot Holing TIER3"
     },
-    "T1316": {
-      "id": "697846ac7548991415c14560",
-      "name": "T1316 Clifton St TIER3"
-    },
     "T1318": {
       "id": "6993fd5279ebd2663deb2058",
       "name": "T1318 Innovation Dr CD1-4"
-    },
-    "T1329": {
-      "id": "6a45f2f11fee215f3ece6195",
-      "name": "T1329 Springs Rd Mt Barker TIER3"
-    },
-    "T1340": {
-      "id": "6ae2b4232355bfc87109c84f",
-      "name": "T1340 ANDREWS RD POTS"
     },
     "T1341": {
       "id": "6aec214566eae7bf7c1719a8",
       "name": "T1341 BLOCK E NORTH TCE POTS"
     },
-    "T1342": {
-      "id": "6afea0e1d62bbb15a79f4338",
-      "name": "T1342 Daringa Street Pot Pickup"
-    },
-    "V1014": {
-      "id": "684a279761bc5b2923af65eb",
-      "name": "V1014 Townsend St TIER1"
-    },
-    "V1017": {
-      "id": "68eefac8eb967b0722c88b03",
-      "name": "V1017 Townsend St TD1-2"
-    },
     "V1019": {
       "id": "6a87ecb3edaf82b700649cfa",
       "name": "V1019 60 Glenloth Dr - Identification survey"
-    },
-    "V1020": {
-      "id": "6a8ceaf10c830508caefe8a6",
-      "name": "V1020 10 Rundle St - Identification survey"
     },
     "V1021": {
       "id": "6a95c244804e685d4d82ab57",
@@ -953,57 +385,13 @@
       "id": "6a95ca3f45ff5f845d5dfcc1",
       "name": "V1022 Byre Ave CD1-2"
     },
-    "Y1003": {
-      "id": "65136155c8b8355d91859f68",
-      "name": "Y1003-RIDGEWAY RD"
-    },
-    "Z1012": {
-      "id": "5fd98dff77426e0f16eb9fe9",
-      "name": "Z1012-RICHMOND RD CP 1 - 7 T2"
-    },
     "Z1013": {
       "id": "5fa623bb5c93ad4a64bb2f39",
       "name": "Z1013 Premix GAwler"
     },
-    "Z1016": {
-      "id": "6099dbde0898a71f877b51f7",
-      "name": "Z1016 Bruce Ave TD1-3"
-    },
-    "Z1020": {
-      "id": "614175709b2ba07fe3ceb453",
-      "name": "Z1020 Dawkins Rd CONTOUR"
-    },
-    "Z1025": {
-      "id": "61a9507a620b4a41bb450b3b",
-      "name": "Z1025 Paula & Katrina Ave"
-    },
     "Z1029": {
       "id": "634754c29f0bd26c38c1e4e3",
       "name": "Z1029 Montague & Quinlivan REALIGNMENT"
-    },
-    "Z1030": {
-      "id": "634e2b842c5c5e75d2464019",
-      "name": "Z1030 Birralee Rd CONTOUR"
-    },
-    "Z1033": {
-      "id": "644a1d8dfee6601fa8432ffd",
-      "name": "Z1033 Target Hill Rd CONTOUR"
-    },
-    "Z1040": {
-      "id": "649a30e22b675f3ccd250615",
-      "name": "Z1040 Priority Ct CONTOUR"
-    },
-    "Z1041": {
-      "id": "64f5796ae5cfc506f676a2c6",
-      "name": "Z1041 Pelican Point Rd CONTOUR"
-    },
-    "Z1043": {
-      "id": "655464d793082d1c1f5e3d66",
-      "name": "Z1043-CRICKDALE"
-    },
-    "Z1048": {
-      "id": "65f1f9c0ce0cf67e10d1d5aa",
-      "name": "Z1048 Trimmer Rd IDENT & CONTOUR"
     },
     "Z1049": {
       "id": "6678d1d12723434f113f16f1",
@@ -1021,31 +409,15 @@
       "id": "691d3c91599ca949a116edac",
       "name": "Z1059 Stanbel Rd IDENT & CONTOUR"
     },
-    "Z1061": {
-      "id": "69815735447eb75ae2433cd8",
-      "name": "Z1061 Dakota Dr CONTOUR"
-    },
     "Z1062": {
       "id": "6988a9582b4755a9291ad39d",
       "name": "Z1062 Leon St TD1-2"
-    },
-    "Z1065": {
-      "id": "69b7748fa1e1bed320502d7d",
-      "name": "Z1065 Port Wakefield Rd IDENT & CONTOUR"
-    },
-    "Z1069": {
-      "id": "69d72234a94aade2f54f7706",
-      "name": "Z1069 Shipwright Rd IDENT & CONTOUR"
-    },
-    "Z1071": {
-      "id": "6a3c364bae497673cf3cd181",
-      "name": "Z1071 Ann St LEASE"
     },
     "Z1075": {
       "id": "6aa8f40f8000f1421e62d8f2",
       "name": "Z1075 11 Kindale Ct - Contour and feature survey"
     }
   },
-  "total": 261,
-  "last_updated": "2026-12-03T08:30:51.735805+09:30"
+  "total": 104,
+  "last_updated": "2026-12-03T08:45:32.143301+09:30"
 }
