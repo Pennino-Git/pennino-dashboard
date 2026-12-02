@@ -1,117 +1,17 @@
 {
   "workspace_id": "5fa34057b984156561d86892",
   "projects": {
-    "A1226": {
-      "id": "61f8bca69b164a4cb28a0d41",
-      "name": "A1226 Pix Rd TD1-4"
-    },
     "A1239": {
       "id": "68d3827efc89ca21ccafbf7f",
       "name": "A1239 Delorean Biomethane TIER3"
-    },
-    "A1240": {
-      "id": "63e1ca36b1969255921b92e6",
-      "name": "A1240 Valve 318"
-    },
-    "A1243": {
-      "id": "64094a72a5368545876ac4ad",
-      "name": "A1243 Seaford Aldinga Augmentation"
-    },
-    "A1244": {
-      "id": "6412a4cbdd13221b4beac7a3",
-      "name": "A1244 Pirie St TIER3"
-    },
-    "A1246": {
-      "id": "64335d1e1deb642d03e98011",
-      "name": "A1246 O\u2019Connell St"
-    },
-    "A1250": {
-      "id": "645ddbbf72ac7f68c991db98",
-      "name": "A1250 Hales Dr TIER3"
-    },
-    "A1251": {
-      "id": "64b744a80a5c681c9b8abdc5",
-      "name": "A1251 Main North Rd IDENT"
-    },
-    "A1253": {
-      "id": "64f967d8c6c0aa09b985b291",
-      "name": "A1253 Thistle Ave IDENT"
-    },
-    "A1254": {
-      "id": "64ffab7e2908294f7805a237",
-      "name": "A1254 Calypso Cct IDENT"
     },
     "A1255": {
       "id": "650bb951b01ba16126c53286",
       "name": "A1255 Balmoral Rd TD1-2"
     },
-    "A1256": {
-      "id": "6516199a39945e7304dc68ef",
-      "name": "A1256 Keevil St CONTOUR"
-    },
-    "A1257": {
-      "id": "6525f6741b87f66587f3592d",
-      "name": "A1257 Neagle Rd IDENT"
-    },
-    "A1258": {
-      "id": "65386d997ad2b332b901dac4",
-      "name": "A1258 Destroyer St IDENT"
-    },
-    "A1259": {
-      "id": "65543bffb51a014638f31ab2",
-      "name": "A1259 Gilles St IDENT"
-    },
-    "A1264": {
-      "id": "65a073ace0ed884b0cba879c",
-      "name": "A1264 Glandore Regulator Replacement"
-    },
-    "A1270": {
-      "id": "65d3dc7d961c52426dd0aa3d",
-      "name": "A1270 Adelaide Central Market"
-    },
-    "A1276": {
-      "id": "664cd8dc6a8fa06c78623679",
-      "name": "A1276 Gawler Outlet Alignment"
-    },
-    "A1277": {
-      "id": "6678fd85ed6701442850e66b",
-      "name": "A1277 Coglin St TIER3"
-    },
-    "A1278": {
-      "id": "6695d1f102ec3f3015ad7548",
-      "name": "A1278 Diment Rd TIER3"
-    },
-    "A1279": {
-      "id": "6699312f2dc05c0572b7990c",
-      "name": "A1279 TP Valve 57 TIER3"
-    },
-    "A1284": {
-      "id": "66b989b9ad40c41cd3f2e1ef",
-      "name": "A1284 V751 Dig Up, Grand Junction Rd TIER3"
-    },
-    "A1289": {
-      "id": "67106a6f9f4db553e6cc4cda",
-      "name": "A1289 Watson Ave TD1-2"
-    },
-    "A1290": {
-      "id": "6710a710f0acc23733f6a300",
-      "name": "A1290 Torrens Rd IDENT"
-    },
     "A1295": {
       "id": "68dcd2fc3ab7e7334429e045",
       "name": "A1295-Pinkerton Plains Coleman Road"
-    },
-    "A1298": {
-      "id": "677c9aef2622fe7a018ca697",
-      "name": "A1298 Craigmore Rd CONTOUR"
-    },
-    "A1299": {
-      "id": "678735ae96d1143955a6adc2",
-      "name": "A1299 Ridgeway Ct TIER3"
-    },
-    "A1304": {
-      "id": "67bfcd26999dbb6ea62bed6f",
-      "name": "A1304 Currie St, King William & Franklin TIER3"
     },
     "A1309": {
       "id": "67e29ef83465d608efad8488",
@@ -121,33 +21,13 @@
       "id": "67eb7551fa418131393a4d4d",
       "name": "A1310 Railway Tce TIER3"
     },
-    "A1311": {
-      "id": "68005bb85a6fed41be29e192",
-      "name": "A1311 Syphons TIER3"
-    },
-    "A1313": {
-      "id": "68218f27b505c259c8e9672f",
-      "name": "A1313 SA107 Kensington TIER3"
-    },
-    "A1314": {
-      "id": "68221d0a50899316acba02be",
-      "name": "A1314 Moorook TIER3"
-    },
     "A1315": {
       "id": "682fbed7b94f0f6c2560d149",
       "name": "A1315 SA105 Syphon TIER3"
     },
-    "A1316": {
-      "id": "6850be6d1a82d8309450c19d",
-      "name": "A1316 M83 TP Pipeline TIER3"
-    },
     "A1318": {
       "id": "6865d3aa40dbff053ccb1eb1",
       "name": "A1318 Euston Ave CD1-4"
-    },
-    "A1321": {
-      "id": "68a2c04bfc257451bd14a247",
-      "name": "A1321 Tennyson St, Kurralta Park TIER3"
     },
     "A1324": {
       "id": "68afc7c62417c61c8a8a48aa",
@@ -376,10 +256,6 @@
     "C1061": {
       "id": "69968c5cd64e2e78cd9febe3",
       "name": "C1061-Port Wakefield Road"
-    },
-    "C1067": {
-      "id": "6a8c9be17a449c9a1fd014ef",
-      "name": "C1067 Edward St IDENT"
     },
     "C1068": {
       "id": "6abc9f86030a7aa521dbea08",
@@ -1818,6 +1694,6 @@
       "name": "Z1075 11 Kindale Ct - Contour and feature survey"
     }
   },
-  "total": 454,
-  "last_updated": "2026-12-03T08:00:43.494691+09:30"
+  "total": 423,
+  "last_updated": "2026-12-03T08:15:32.195880+09:30"
 }
