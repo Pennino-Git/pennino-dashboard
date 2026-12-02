@@ -1,17 +1,9 @@
 {
   "workspace_id": "5fa34057b984156561d86892",
   "projects": {
-    "A1239": {
-      "id": "68d3827efc89ca21ccafbf7f",
-      "name": "A1239 Delorean Biomethane TIER3"
-    },
     "A1255": {
       "id": "650bb951b01ba16126c53286",
       "name": "A1255 Balmoral Rd TD1-2"
-    },
-    "A1295": {
-      "id": "68dcd2fc3ab7e7334429e045",
-      "name": "A1295-Pinkerton Plains Coleman Road"
     },
     "A1309": {
       "id": "67e29ef83465d608efad8488",
@@ -33,18 +25,6 @@
       "id": "68afc7c62417c61c8a8a48aa",
       "name": "A1324 Euston Ave CD1-7"
     },
-    "A1327": {
-      "id": "68c250e2f2557e5229aa6cd5",
-      "name": "A1327 Syphon Identification TIER3"
-    },
-    "A1330": {
-      "id": "68e31631cb6c3d1db5535f8d",
-      "name": "A1330 Dakota Dr CONTOUR"
-    },
-    "A1331": {
-      "id": "68e4a1902fa9827f95bd9a88",
-      "name": "A1331 Syphons Additional TIER3"
-    },
     "A1335": {
       "id": "691bf1cc0bbbbd46d479576e",
       "name": "A1335 Mitchel Dr TD1-3"
@@ -56,10 +36,6 @@
     "A1343": {
       "id": "69c1f9a7631935eeb67d2a7c",
       "name": "A1343 Lower North East Rd EASEMENT"
-    },
-    "A1346": {
-      "id": "69e81a33ae70658c1326b4e5",
-      "name": "A1346 Nimitz Rd IDENT"
     },
     "A1347": {
       "id": "69fbedaa0855ab036107b3bb",
@@ -77,10 +53,6 @@
       "id": "6abda53f8be331b2aa60e45f",
       "name": "A1359 13 Rickaby St - Land division Community"
     },
-    "A1360": {
-      "id": "6acc4857ca85ecbe0d96c7cd",
-      "name": "A1360 Lot 1343 Joseph Street - Identification survey"
-    },
     "A1363": {
       "id": "6aed40469efd9cb5ef305adb",
       "name": "A1363 Wanke Rd IDENT PEG"
@@ -88,90 +60,6 @@
     "A1364": {
       "id": "6b0e4b097fba7f716e7fc206",
       "name": "A1364 Port Adelaide Reece As Constructed Survey"
-    },
-    "B1039": {
-      "id": "5fae0d6970d6b27144a185ad",
-      "name": "B1039-Old Job"
-    },
-    "B1056": {
-      "id": "5fa8b8ee5c93ad4a64c0fb88",
-      "name": "B1056-Salisbury NOrth Ident"
-    },
-    "B1068": {
-      "id": "60ebad573160b67670c57b80",
-      "name": "B1068 Richmond Rd CONTOUR"
-    },
-    "B1069": {
-      "id": "613597dd1d2c6b0b4e4e2775",
-      "name": "B1069 Chester St IDENT"
-    },
-    "B1071": {
-      "id": "61e4b174a60b77256cf48a16",
-      "name": "B1071 Main North Rd CD1-2"
-    },
-    "B1077": {
-      "id": "61f9cf78a6b9915cd35df62b",
-      "name": "B1077 Mero St TD1-2"
-    },
-    "B1081": {
-      "id": "62316e19fb76603c6a67e5f4",
-      "name": "B1081 Womma Rd IDENT"
-    },
-    "B1092": {
-      "id": "6364837790b71b5b4c5a3890",
-      "name": "B1092 Morialta High School"
-    },
-    "B1096": {
-      "id": "63bb72e263f17d07a235c661",
-      "name": "B1096-LAPEROUSE"
-    },
-    "B1101": {
-      "id": "643e16673b662064de9fa682",
-      "name": "B1101 Heaslip Rd IDENT"
-    },
-    "B1102": {
-      "id": "643f4dd66323b841ee97fe39",
-      "name": "B1102 Commercial Rd IDENT"
-    },
-    "B1103": {
-      "id": "644695dbfee6601fa82da2e7",
-      "name": "B1103 Kensington Way TD1-2"
-    },
-    "B1106": {
-      "id": "64782ea7774cdc1932ee09a6",
-      "name": "B1106 Ware St REALIGNMENT"
-    },
-    "B1107": {
-      "id": "64793192a3e1f940069d38d4",
-      "name": "B1107 Playford Cres IDENT"
-    },
-    "B1110": {
-      "id": "64c86344c357e9197e0f634b",
-      "name": "B1110 Lower North East Rd LEASE"
-    },
-    "B1111": {
-      "id": "6513836cc8b8355d91876f41",
-      "name": "B1111 Sheedy Rd IDENT & CONTOUR"
-    },
-    "B1112": {
-      "id": "6567e41f34cfa45c735442c1",
-      "name": "B1112 Dee St CONTOUR"
-    },
-    "B1113": {
-      "id": "6567e43fa28e9b39ab414e9b",
-      "name": "B1113 Marks Landing Shack Rd CONTOUR"
-    },
-    "B1114": {
-      "id": "656d1d889d1b750694b4c574",
-      "name": "B1114 Graham St IDENT"
-    },
-    "B1115": {
-      "id": "659c988cdb2f972e76775eb9",
-      "name": "B1115 Priority Ct CONTOUR"
-    },
-    "B1117": {
-      "id": "65ceeffcd569cd704bf359d3",
-      "name": "B1117 Gawler Rd CONTOUR"
     },
     "B1120": {
       "id": "66692372ec171a26e0c37870",
@@ -205,46 +93,6 @@
       "id": "6b04272be066c85ba2b63b0d",
       "name": "B1144 Garden Tce TIER3"
     },
-    "C1031": {
-      "id": "6047fe6092320c7ed37effd8",
-      "name": "C1031-DIIMENT ROAD"
-    },
-    "C1033": {
-      "id": "5fab1485a7ffc64510728741",
-      "name": "C1033-Rail MOnitor"
-    },
-    "C1044": {
-      "id": "633a28c7b9bbb054451aa69d",
-      "name": "C1044 Burton Rd CD1-2"
-    },
-    "C1045": {
-      "id": "6417d434efe33f0b379b8327",
-      "name": "C1045 Strathfield Tce IDENT"
-    },
-    "C1046": {
-      "id": "64617d68bc1a5e7b7c82ff61",
-      "name": "C1046 Ridgeland Dr IDENT & CONTOUR"
-    },
-    "C1047": {
-      "id": "64acbe053ac4067fabe9f5e2",
-      "name": "C1047 Petunia Ave CONTOUR"
-    },
-    "C1048": {
-      "id": "64e6252d97f5910c716be049",
-      "name": "C1048 Old Mount Barker Rd IDENT & CONTOUR"
-    },
-    "C1050": {
-      "id": "652dd7e01f4b8d00ce7905f6",
-      "name": "C1050 Hewittson Rd CD1-2"
-    },
-    "C1051": {
-      "id": "65dbcbd1b57c50689648580d",
-      "name": "C1051 Cowper St IDENT"
-    },
-    "C1054": {
-      "id": "6694b067f37ecc4696c758e1",
-      "name": "C1054 Coomurra Dr CONTOUR"
-    },
     "C1055": {
       "id": "674e65f2bc22677fe3c30035",
       "name": "C1055 Hancock Rd IDENT"
@@ -265,49 +113,9 @@
       "id": "6abdc5d64f529de80858487e",
       "name": "C1069 14 Destroyer St - Land division Torrens"
     },
-    "D1037": {
-      "id": "5fbf36f6fa7d80496f19c4d6",
-      "name": "D1037-St Peters Engineering"
-    },
-    "D1038": {
-      "id": "5fbb222fa0a3f767e92c084a",
-      "name": "D1038-Leonard Cres"
-    },
-    "D1039": {
-      "id": "5ff66a3a1c64bc3e8c59d351",
-      "name": "D1039 Cnr of Grand Junction Rd & Rail Line"
-    },
-    "D1042": {
-      "id": "60417cb79f52ca290ef1cb59",
-      "name": "D1042 Moyes Ct TD1-2"
-    },
-    "D1048": {
-      "id": "61fa1a0fb49b665abbe3404f",
-      "name": "D1048 Dyson Road M188"
-    },
-    "D1051": {
-      "id": "6335288054bd2d5e2382e09d",
-      "name": "D1051 Bolivar Treatment Plant"
-    },
-    "D1053": {
-      "id": "63f7ebb57549872f6a2ab95e",
-      "name": "D1053 Hargraves St"
-    },
-    "D1056": {
-      "id": "64f9ceb23a7c924dae07b04d",
-      "name": "D1056 Main North Rd CD1-2"
-    },
     "D1057": {
       "id": "67f3123330556a37a104a801",
       "name": "D1057 Cnr Mill Rd & Diment Rd TIER3"
-    },
-    "D1060": {
-      "id": "689aca747baf7007e47337f6",
-      "name": "D1060 Gilbert St TD1-2"
-    },
-    "D1064": {
-      "id": "68fabc43d5f3ea1a43a1bfe5",
-      "name": "D1064 Columbia Cres TIER3"
     },
     "D1066": {
       "id": "69156d38d1f86a3cfc1025e6",
@@ -329,117 +137,21 @@
       "id": "69d5928be8df737c13eaba31",
       "name": "D1071 Deeds Rd CD1-10"
     },
-    "E1022": {
-      "id": "5fd02e63b54ab12970c4a859",
-      "name": "E1022-T2 Acacia Drive Torrens Div"
-    },
-    "E1026": {
-      "id": "634780e43285203ca272d835",
-      "name": "E1026 Magill Rd SURVEY"
-    },
-    "E1027": {
-      "id": "6542686ae0b89f257fa9222c",
-      "name": "E1027 Fortrose Ave IDENT"
-    },
     "E1028": {
       "id": "659b56ff83e8651e8cf3760c",
       "name": "E1028 Eastern Pde TD1-2"
-    },
-    "E1029": {
-      "id": "65b070e4cd397c495401f2ab",
-      "name": "E1029 Frisby Rd CONTOUR"
-    },
-    "E1030": {
-      "id": "6600fec5555a603587b28456",
-      "name": "E1030 Gawler Gate TIER3"
     },
     "E1032": {
       "id": "66fa40a7f787917fac148460",
       "name": "E1032 Henri St TD1-45"
     },
-    "E1036": {
-      "id": "68e6657cd82ece1ac774d3c4",
-      "name": "E1036 Tod St IDENT"
-    },
     "E1037": {
       "id": "6a72c6df0bdb011bf97f34b9",
       "name": "E1037 Eastern Pde CD1-7"
     },
-    "F1009": {
-      "id": "5fd2b64e183f8171496d22fa",
-      "name": "F1009-Clovelly Park"
-    },
-    "F1053": {
-      "id": "601a26a871ff1636b10041d2",
-      "name": "F1053 Somerset Ave"
-    },
-    "F1055": {
-      "id": "602c596d7393465a5cf00691",
-      "name": "F1055 Heathersett Dr TD1-2"
-    },
-    "F1057": {
-      "id": "6098a4037cb07c6d4f235e6c",
-      "name": "F1057 Ellemsea Cct LEASE"
-    },
-    "F1059": {
-      "id": "614bffa0a4668b0a3a9da0fd",
-      "name": "F1059 Churchill Road"
-    },
-    "F1060": {
-      "id": "614c0139716d197bc76d35e2",
-      "name": "F1060 Melton South IDENT"
-    },
     "F1063": {
       "id": "6aacd9e8b16f4254c71b83a9",
       "name": "F1063 Araluen St TD1-2"
-    },
-    "F1066": {
-      "id": "622fda2cfb76603c6a5d4fb1",
-      "name": "F1066 Valley Rd IDENT"
-    },
-    "F1070": {
-      "id": "62f9de99713f9433fcd8b875",
-      "name": "F1070 Hallet St & Craig St REALIGNMENT"
-    },
-    "F1071": {
-      "id": "64e747f73e2c1102eeb2e4ce",
-      "name": "F1071 Welland St CONTOUR"
-    },
-    "F1073": {
-      "id": "63605b5d90b71b5b4c453fb1",
-      "name": "F1073 Hill Rd TD1-2"
-    },
-    "F1077": {
-      "id": "63e316e9cdcee917782362cf",
-      "name": "F1077 Blackburn Ave CONTOUR"
-    },
-    "F1078": {
-      "id": "63e316f8cdcee91778236407",
-      "name": "F1078 Blackburn Ave TD1-2"
-    },
-    "F1079": {
-      "id": "6458872828cb6f38a15436ba",
-      "name": "F1079 Pelican Pde IDENT & CONTOUR"
-    },
-    "F1082": {
-      "id": "64ed41eab7f8f101611b8b1a",
-      "name": "F1082 Yapinga St CONTOUR"
-    },
-    "F1086": {
-      "id": "653f126b9aa6dc598e30f49b",
-      "name": "F1086 Phillip St REALIGNMENT"
-    },
-    "F1087": {
-      "id": "65540fe5c7d5882517a11b5c",
-      "name": "F1087 Glasgow St IDENT"
-    },
-    "F1088": {
-      "id": "656d42080c81d27682d326a8",
-      "name": "F1088 Dukas Dr IDENT"
-    },
-    "F1097": {
-      "id": "682a9a94560c2445c907a22e",
-      "name": "F1097 EST35918- 4 Sites TIER3"
     },
     "F1105": {
       "id": "68b13fec28824776eb8bee43",
@@ -473,133 +185,21 @@
       "id": "6a59c23fcb5dfed8d3a161a7",
       "name": "F1147 Norongo St TD1-3"
     },
-    "F1148": {
-      "id": "6a86a86c2bd9dbaf7463024e",
-      "name": "F1148 Stately Way IDENT"
-    },
     "F1152": {
       "id": "6ae126429798ef4ecadb74c3",
       "name": "F1152 HANISCH ST EASEMENT"
-    },
-    "F1153": {
-      "id": "6aec0589be23d524fabb7cb9",
-      "name": "F1153 VIC PARK BH"
-    },
-    "G1010": {
-      "id": "5fd04f8eb54ab12970c5a114",
-      "name": "G1010-Angle Vale Frisby Div"
-    },
-    "G1020": {
-      "id": "5fa4c0c7e7712f7f43bfa8dd",
-      "name": "G1020 Walkers Flat"
-    },
-    "G1023": {
-      "id": "614821b9b1d42a2f40409400",
-      "name": "G1023 Saints Rd SURVEY"
-    },
-    "G1030": {
-      "id": "6359cbf7cf65205c44a37570",
-      "name": "G1030 Dublin Mineral Claim"
-    },
-    "G1032": {
-      "id": "6450801b1ba320738d9bcd9e",
-      "name": "G1032 Sturt Lane Hackham TIER3"
-    },
-    "G1033": {
-      "id": "64630a43d864e44b19ea0e8f",
-      "name": "G1033 Flinders Dr TIER3"
-    },
-    "G1034": {
-      "id": "65e51bb842978103a39be8da",
-      "name": "G1034 John St & Johnson St MULTI-LOT"
-    },
-    "G1036": {
-      "id": "6724428d9f2917620aec0a44",
-      "name": "G1036 Murray St TD1-4"
-    },
-    "G1037": {
-      "id": "6752823248434f71b1880dcf",
-      "name": "G1037 Woodforde St TD1-3"
-    },
-    "G1038": {
-      "id": "68903510fd7280617afaacfa",
-      "name": "G1038 Stuckey Ave IDENT"
     },
     "G1042": {
       "id": "6b04dfcf43e0a43f8445a1e2",
       "name": "G1042 GLOBE DERBY CD 1-9"
     },
-    "H1013": {
-      "id": "64e747b797f5910c71862773",
-      "name": "H1013 Beaumont Rd IDENT"
-    },
-    "H1016": {
-      "id": "5fc6c75cc556d323a632728a",
-      "name": "H1016-Sheidow Park Ident"
-    },
-    "H1017": {
-      "id": "5fdd439877426e0f16003bb0",
-      "name": "H1017-VIRGINIA IDENT DETAIL"
-    },
-    "H1018": {
-      "id": "5fd023b1b9189912e84d1124",
-      "name": "H1018-T2 Dulkara Rd Ingle Farm"
-    },
-    "H1020": {
-      "id": "613eab199b2ba07fe3bbf3fd",
-      "name": "H1020 Cormack Rd (Hourly)"
-    },
-    "H1021": {
-      "id": "616378ce75924830a874af6a",
-      "name": "H1021 South Tce IDENT"
-    },
-    "H1024": {
-      "id": "61e4b57ba60b77256cf49a17",
-      "name": "H1024 Summer Rd TD1-2"
-    },
-    "H1025": {
-      "id": "61f9e29080d6387b22450fe6",
-      "name": "H1025 Gloucester Ave TD1-2"
-    },
-    "H1026": {
-      "id": "61fb380a3a2ee12064900146",
-      "name": "H1026 Enford St TD1-2"
-    },
-    "H1028": {
-      "id": "6344f55ce032e6217a54621f",
-      "name": "H1028 Ruskin Rd TD1-2"
-    },
-    "H1029": {
-      "id": "651b73ea950a424a40d501e2",
-      "name": "H1029 Keith Motor Inn IDENT & SETOUT"
-    },
-    "H1031": {
-      "id": "6577ba94b3999e66913333f9",
-      "name": "H1031-River Drive Pasley"
-    },
     "H1034": {
       "id": "681afd4aebbed845317bb6d3",
       "name": "H1034 Ross Rd IDENT"
     },
-    "I1003": {
-      "id": "638d487b8506fb46c88f8b35",
-      "name": "I1003 Lipson St IDENT & CONTOUR"
-    },
     "J1015": {
       "id": "64ef4fbe5647295561663db1",
       "name": "J1015 Eudunda Land"
-    },
-    "J1016": {
-      "id": "652df791746a84416594a9b0",
-      "name": "J1016 Pine Ave REALIGNMENT"
-    },
-    "J1022": {
-      "id": "68a2cdbf14ffea27c2e4f77a",
-      "name": "J1022 Lot 27 Innovation Dr TIER3"
-    },
-    "J1023": {
-      "id": "68a2cdcbb968421b4c647efc",
-      "name": "J1023 Lot 28 Innovation Dr TIER3"
     },
     "J1024": {
       "id": "69310fa180f4db303335f68c",
@@ -609,38 +209,6 @@
       "id": "6afb94b95b12856b82d74d41",
       "name": "J1026 Bruce St CD1-17"
     },
-    "K1018": {
-      "id": "5fa4c6e85c93ad4a64b4828f",
-      "name": "K1018-Yatala Vale"
-    },
-    "K1019": {
-      "id": "6080d430fed07d4d699d7f6f",
-      "name": "K1019 Donnington Rd CD1-2"
-    },
-    "K1020": {
-      "id": "60cc08b797bf0b1b001a7d32",
-      "name": "K1020 Memorial Ave IDENT"
-    },
-    "K1023": {
-      "id": "61420ed89b2ba07fe3d44523",
-      "name": "K1023 Tilshead Rd CD1-3"
-    },
-    "K1025": {
-      "id": "622acbe824195a505a23222d",
-      "name": "K1025 Alderbury Ave CD1-2"
-    },
-    "K1027": {
-      "id": "636b2b2ccbbf20127fbe7188",
-      "name": "K1027 Cemetery Rd & Vigars Rd"
-    },
-    "K1028": {
-      "id": "6376f546f2e8d442841e94c8",
-      "name": "K1028 Piccadilly Rd IDENT"
-    },
-    "K1029": {
-      "id": "65f9daac403273630f648002",
-      "name": "K1029 Down Ct IDENT"
-    },
     "K1030": {
       "id": "681843fc9408c155c2f08ce4",
       "name": "K1030 Wilsden St CD1-3"
@@ -648,14 +216,6 @@
     "K1036": {
       "id": "6abe09fd9cc0668a01745c73",
       "name": "K1036 6 Buckley Cres - Land division Torrens"
-    },
-    "L1014": {
-      "id": "5ffd3041cbca50222fe5fb27",
-      "name": "L1014-Coomurra Drive"
-    },
-    "L1016": {
-      "id": "60d9265db7620e6cff35df17",
-      "name": "L1016 Main N. Rd CONTOUR"
     },
     "L1025": {
       "id": "664c0ea8a17be2283ac21b9c",
@@ -701,45 +261,9 @@
       "id": "6ae193e5be67e10015875631",
       "name": "L1049 Womma Elec Easement"
     },
-    "M1042": {
-      "id": "5fdeb71141e17856a6ee7444",
-      "name": "M1042-DERNANCOURT IDENT"
-    },
-    "M1048": {
-      "id": "62e9c73623bdf3574f4f7548",
-      "name": "M1048 Blackfellows Creek CONTOURS"
-    },
-    "M1049": {
-      "id": "6317f4a41d31aa22c6da6721",
-      "name": "M1049 Blewitt Springs Rd IDENT"
-    },
-    "M1051": {
-      "id": "638544b245a83f37812b76ff",
-      "name": "M1051 Ireland St IDENT"
-    },
-    "M1055": {
-      "id": "644a0a5826cf6e4d3c4cd313",
-      "name": "M1055 Coleman Pde TD1-2"
-    },
-    "M1058": {
-      "id": "64cb25e465035b68c4b5fd37",
-      "name": "M1058 Hayman Rd TD1-2"
-    },
-    "M1059": {
-      "id": "64f950dfc6c0aa09b9843787",
-      "name": "M1059 McInnes Ave IDENT"
-    },
-    "M1061": {
-      "id": "66f3aeb2ad2fd83106506c9b",
-      "name": "M1061 First St IDENT"
-    },
     "M1063": {
       "id": "6711b5949f4db553e6ebbe7f",
       "name": "M1063 Adelaide Rd CD1-2"
-    },
-    "M1066": {
-      "id": "6a25000a7b8dfc6725dc039f",
-      "name": "M1066 Cleland Ct TD1-2"
     },
     "M1069": {
       "id": "6a7d401b0d7de1e019ab4cfe",
@@ -749,18 +273,6 @@
       "id": "6ac8390d67ffb3fe0fd2a14d",
       "name": "M1071 46 Paxton St - Land division Torrens"
     },
-    "N1015": {
-      "id": "5fbb28b7a0a3f767e92c4069",
-      "name": "N1015-WINCEHSTER CRES IDENT"
-    },
-    "N1018": {
-      "id": "60779e8a4e7e237b2a21d268",
-      "name": "N1018 Hope Christian College"
-    },
-    "N1026": {
-      "id": "67c7c879f348c920963ea563",
-      "name": "N1026 Holder Ave CONTOUR"
-    },
     "N1027": {
       "id": "6a6aeb575e5bb14ab2b9e44a",
       "name": "N1027 Holder Ave CD2-2"
@@ -769,105 +281,9 @@
       "id": "699529dc99f8e2f52da9f220",
       "name": "N1028 Lyndoch Rd TD1-2"
     },
-    "O1005": {
-      "id": "5fac845770d6b271449871b8",
-      "name": "O1005-Craigmore Ident"
-    },
-    "O1007": {
-      "id": "617f45084b35ad3015de9cbf",
-      "name": "O1007 Borrow St IDENT"
-    },
-    "O1011": {
-      "id": "6323e6475b826f652ef42a39",
-      "name": "O1011 55 Kettering Rd DETAIL SURVEY"
-    },
     "O1012": {
       "id": "637c00500cb7e77460ffb903",
       "name": "O1012-HINDMARSH 2 EASTERN STAGE"
-    },
-    "O1013": {
-      "id": "642f91c50941bd5925acd926",
-      "name": "O1013-GWY TERRACE"
-    },
-    "O1014": {
-      "id": "653742c95d9d2c4d9e5f2669",
-      "name": "O1014 Barker Ave CONTOUR"
-    },
-    "P1027": {
-      "id": "640951a78302dd339fa0a60d",
-      "name": "P1027 Olympia St IDENT & CONTOUR"
-    },
-    "P1031": {
-      "id": "5fbc5ebe065571309c97cd05",
-      "name": "P1031-BARDIOOTA ROAD"
-    },
-    "P1033": {
-      "id": "62f2ff89b231d8663504ec8a",
-      "name": "P1033-Main North Road"
-    },
-    "P1038": {
-      "id": "61984065c3e1354fa83ac505",
-      "name": "P1038-MOTORWELL"
-    },
-    "P1040": {
-      "id": "5fc019a9a9fd093d261d9e50",
-      "name": "P1040-Penrice Easement"
-    },
-    "P1041": {
-      "id": "5fa35ee640213a6ab090ef28",
-      "name": "P1041-Morgan"
-    },
-    "P1042": {
-      "id": "5faccee770d6b271449a935c",
-      "name": "P1042-Goodwood Detail"
-    },
-    "P1052": {
-      "id": "613964ab3d08b23aec15d935",
-      "name": "P1052 Livingstone St TD1-2"
-    },
-    "P1053": {
-      "id": "6139656932570b7d054209f9",
-      "name": "P1053 Findon Rd & Adelle Ave"
-    },
-    "P1059": {
-      "id": "628c69a1499eb92a04b9dd6e",
-      "name": "P1059 Bevington Rd TD1-2"
-    },
-    "P1065": {
-      "id": "643600b2f7a2235d9fc1ce20",
-      "name": "P1065 Mersey St IDENT"
-    },
-    "P1066": {
-      "id": "643600daefbb4f34828ac12d",
-      "name": "P1066 Goodall Ave IDENT"
-    },
-    "P1068": {
-      "id": "6475801ed315260e2450be8b",
-      "name": "P1068 Portrush Rd LEASE"
-    },
-    "P1069": {
-      "id": "649140a763bf4673361565eb",
-      "name": "P1069 Janine Dr IDENT"
-    },
-    "P1070": {
-      "id": "64b0b19963815d203eb81516",
-      "name": "P1070 West Thebarton IDENT"
-    },
-    "P1072": {
-      "id": "6554674a72a2d00b15af960b",
-      "name": "P1072-WANDANA"
-    },
-    "P1075": {
-      "id": "665e8693dc2d1e234b5b0c16",
-      "name": "P1075 Jenkins St TD1-2"
-    },
-    "P1077": {
-      "id": "66a2f2cd45a99139484ab5a6",
-      "name": "P1077 Goodwood Rd TIER3"
-    },
-    "P1079": {
-      "id": "674e07ecbc22677fe3bab03e",
-      "name": "P1079 Gawler Plant TIER3"
     },
     "P1088": {
       "id": "6a73dfbed377fd7266267ebf",
@@ -876,42 +292,6 @@
     "Q1003": {
       "id": "6b0914de5bccf088b4320ab2",
       "name": "Q1003 Cygnet Ct Marina Wall Monitoring"
-    },
-    "R1015": {
-      "id": "6077b00e4e7e237b2a226110",
-      "name": "R1015 Regency Rd"
-    },
-    "R1022": {
-      "id": "618c6af571b87f15b718b24e",
-      "name": "R1022 Main N Rd IDENT & CONTOUR"
-    },
-    "R1026": {
-      "id": "62df64bdb5d29e787b443671",
-      "name": "R1026 The Esplanade IDENT"
-    },
-    "R1027": {
-      "id": "62f9d2ec0b76d26eefa50c9c",
-      "name": "R1027 John St LEASE"
-    },
-    "R1028": {
-      "id": "6362ee48c38ae3779b89c7be",
-      "name": "R1028 Belmore Tce IDENT"
-    },
-    "R1029": {
-      "id": "64631894fc315a4307f3669c",
-      "name": "R1029 Diment Rd IDENT"
-    },
-    "R1030": {
-      "id": "6510dafcc8b8355d913796c7",
-      "name": "R1030 Hancock Rd IDENT"
-    },
-    "R1031": {
-      "id": "6552beeb93082d1c1f331da1",
-      "name": "R1031 Annette Rd IDENT"
-    },
-    "R1032": {
-      "id": "65b00c6763e714323c4a062b",
-      "name": "R1032 Gawler Rd IDENT"
     },
     "R1035": {
       "id": "696d86cf09eafe4199a01c8b",
@@ -924,34 +304,6 @@
     "R1038": {
       "id": "6a9a4af0c098666b7715ed2d",
       "name": "R1038 30 Redwood Dr - Land division Torrens"
-    },
-    "S1032": {
-      "id": "611a05cb99176e0562bc45a6",
-      "name": "S1032-STANBEL ROAD"
-    },
-    "S1034": {
-      "id": "5ff6588d1c64bc3e8c59650e",
-      "name": "S1034 Britten Ave CD1-5 & CONTOUR"
-    },
-    "S1035": {
-      "id": "5fbdc16b6aa6f63167669e64",
-      "name": "S1035-Sunnyview Cres Div"
-    },
-    "S1039": {
-      "id": "5fadc03870d6b271449f8c2d",
-      "name": "S1039-Duncan Street Wells"
-    },
-    "S1040": {
-      "id": "5fd2a4381cddbc09a1232179",
-      "name": "S1040 East Avenue Rail Survey"
-    },
-    "S1041": {
-      "id": "5fd03ee4b54ab12970c518a6",
-      "name": "S1041-T1 CedarAve Campbelltown"
-    },
-    "S1042": {
-      "id": "603db1b15289035b46873a35",
-      "name": "S1042-CHURCH STREET TTG"
     },
     "S1043": {
       "id": "605ad5382ee8a33c77154008",
@@ -1694,6 +1046,6 @@
       "name": "Z1075 11 Kindale Ct - Contour and feature survey"
     }
   },
-  "total": 423,
-  "last_updated": "2026-12-03T08:15:32.195880+09:30"
+  "total": 261,
+  "last_updated": "2026-12-03T08:30:51.735805+09:30"
 }
