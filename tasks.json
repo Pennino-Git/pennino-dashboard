@@ -2866,7 +2866,7 @@
       ]
     },
     "18443754": {
-      "total": 4,
+      "total": 3,
       "overdue": 0,
       "due_today": 0,
       "due_soon": 0,
@@ -2874,15 +2874,6 @@
         {
           "task_id": 207357076,
           "title": "Physical Docket Created",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208498606,
-          "title": "Lodgement invoice paid",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -2910,7 +2901,7 @@
       ]
     },
     "18449737": {
-      "total": 4,
+      "total": 3,
       "overdue": 0,
       "due_today": 0,
       "due_soon": 0,
@@ -2918,15 +2909,6 @@
         {
           "task_id": 207434516,
           "title": "Physical Docket Created",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208498758,
-          "title": "Lodgement invoice paid",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -2954,7 +2936,7 @@
       ]
     },
     "18449744": {
-      "total": 4,
+      "total": 3,
       "overdue": 0,
       "due_today": 0,
       "due_soon": 0,
@@ -2962,15 +2944,6 @@
         {
           "task_id": 207434619,
           "title": "Physical Docket Created",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208498635,
-          "title": "Lodgement invoice paid",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -2998,7 +2971,7 @@
       ]
     },
     "18451364": {
-      "total": 5,
+      "total": 3,
       "overdue": 0,
       "due_today": 0,
       "due_soon": 0,
@@ -3006,24 +2979,6 @@
         {
           "task_id": 207467485,
           "title": "Physical Docket Created",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208498579,
-          "title": "Lodgement invoice received",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208498580,
-          "title": "Lodgement invoice paid",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -4941,10 +4896,10 @@
     }
   ],
   "summary": {
-    "total_open": 413,
+    "total_open": 408,
     "total_overdue": 41,
     "total_due_today": 5,
     "projects_with_tasks": 89
   },
-  "last_updated": "2026-12-02T10:30:55.867087+09:30"
+  "last_updated": "2026-12-02T10:45:30.829364+09:30"
 }
