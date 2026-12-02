@@ -331,6 +331,28 @@ function clockifyUrl(ref) {
   return "https://app.clockify.me/projects/" + CLOCKIFY_WORKSPACE + "/edit/" + pid;
 }
 
+// Verified application links are kept separate from the 15-minute CRM data feed.
+let PLANSA_LINKS = {};
+async function loadPlanSA() {
+  try {
+    const response = await fetch('plansa_links.json?' + Date.now());
+    if (!response.ok) throw new Error('PlanSA links unavailable');
+    PLANSA_LINKS = (await response.json()).projects || {};
+  } catch (e) { PLANSA_LINKS = {}; }
+}
+function plansaUrl(p) {
+  if (!/\b(?:TD\s*\d|CD\s*\d|REALIGNMENT)/i.test(p.name || '')) return null;
+  const entry = PLANSA_LINKS[String(p.id)];
+  if (!entry || entry.ref !== extractRef(p.name)) return null;
+  // Never build a URL from an application or SCAP number.
+  return /^https:\/\/app\.plan\.sa\.gov\.au\/suite\/sites\/dap\/page\/your-applications\/record\/[A-Za-z0-9_-]+\/view\/summary$/.test(entry.url || '') ? entry.url : null;
+}
+function plansaLinkHtml(p, compact = false) {
+  const url = plansaUrl(p);
+  if (!url) return '';
+  return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="${compact ? 'list-clockify' : 'badge-clockify'} badge-plansa" title="Open PlanSA application ${PLANSA_LINKS[String(p.id)].application_id}" aria-label="Open in PlanSA" onclick="event.stopPropagation()">&#x1F3DB;&#xFE0F;</a>`;
+}
+
 // ---- Field Work (responsibility-based, replaces FIELD tag) ----
 let FW_BOOKINGS = {};
 async function loadBookings() {
@@ -412,6 +434,7 @@ function makeCard(p) {
 
   let badgeHtml = "";
   if (cUrl) badgeHtml += clockifyHtml;
+  badgeHtml += plansaLinkHtml(p);
   if (td && td.total > 0) badgeHtml += taskBadgeHtml;
   if (isStale(p)) badgeHtml += `<span class="badge-stale">\u{23F0}</span>`;
   if (p.is_premium) badgeHtml += `<span class="badge-premium">\u{1F48E}</span>`;
@@ -605,7 +628,7 @@ function renderListView(fp) {
 
       return `<tr>
         <td><a class="link" href="${INSIGHTLY_BASE}${p.id}" target="_blank">${p.name}</a></td>
-        <td>${(() => { const r = extractRef(p.name); const u = r ? clockifyUrl(r) : null; return u ? '<a href="'+u+'" target="_blank" class="list-clockify" title="Clockify">&#x23F1;&#xFE0F;</a>' : ''; })()}</td>
+        <td>${(() => { const r = extractRef(p.name); const u = r ? clockifyUrl(r) : null; return u ? '<a href="'+u+'" target="_blank" class="list-clockify" title="Clockify">&#x23F1;&#xFE0F;</a>' : ''; })()}${plansaLinkHtml(p, true)}</td>
         <td><span class="card-tier ${p.tier}" style="font-size:11px">${p.tier}</span></td>
         <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${p.address||''}">${p.address || "-"}</td>
         <td>${p.stage_name}</td>
@@ -980,12 +1003,12 @@ document.getElementById("workloadToggle").addEventListener("click", () => {
 });
 
 // Initial load
-Promise.all([loadTasks(), loadClockify(), loadBookings()]).then(() => loadData());
+Promise.all([loadTasks(), loadClockify(), loadBookings(), loadPlanSA()]).then(() => loadData());
 loadRFIs();
 loadActivity();
 
 // Auto-refresh
-setInterval(() => { Promise.all([loadTasks(), loadClockify(), loadBookings()]).then(() => loadData()); loadRFIs(); loadActivity(); }, 15 * 60 * 1000);
+setInterval(() => { Promise.all([loadTasks(), loadClockify(), loadBookings(), loadPlanSA()]).then(() => loadData()); loadRFIs(); loadActivity(); }, 15 * 60 * 1000);
 </script>
 </body>
 </html>
