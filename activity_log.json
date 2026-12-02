@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 17278348,
+      "project_name": "A1309 Fife St CD1-8",
+      "tier": "T2",
+      "from": "Field Work",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-02T12:15:29.961293+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18443754,
       "project_name": "L1044 11 Marblewood Wy TD1-2",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "Client",
       "to": "Field Work",
       "timestamp": "2026-10-19T15:30:52.212831+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18489026,
-      "project_name": "L1048 - Holmes Ave IDENT",
-      "tier": "T1",
-      "from": "AR (Alex)",
-      "to": "Field Work",
-      "timestamp": "2026-10-19T15:15:28.703104+09:30"
     }
   ],
-  "last_updated": "2026-12-02T12:00:40.530020+09:30"
+  "last_updated": "2026-12-02T12:15:29.961293+09:30"
 }

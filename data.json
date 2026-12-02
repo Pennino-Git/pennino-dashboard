@@ -493,7 +493,7 @@
       "address": "28 Fife Street, Klemzig SA 5087",
       "client": "Teegan  Bowley",
       "link": "https://crm.na1.insightly.com/details/project/17278348",
-      "responsibility": "Field Work",
+      "responsibility": "DP (Damiano)",
       "days_in_stage": 13,
       "stage_name": "5. Certified Survey",
       "sa_water_ref": "H0177652; H0177653",
@@ -503,7 +503,7 @@
         "tier2",
         "1into8"
       ],
-      "needs_fieldwork": true,
+      "needs_fieldwork": false,
       "is_premium": false,
       "lat": -34.8810316,
       "lng": 138.6292872
@@ -2123,6 +2123,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-02T12:00:40.530020+09:30",
+  "last_updated": "2026-12-02T12:15:29.961293+09:30",
   "total": 97
 }
