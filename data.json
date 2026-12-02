@@ -833,7 +833,7 @@
       "address": "Lot 27 31 Innovation Drive, Totness SA 5250",
       "client": "Chris  Georgiou",
       "link": "https://crm.na1.insightly.com/details/project/18133721",
-      "responsibility": "Council/Authority",
+      "responsibility": "Client",
       "days_in_stage": 8,
       "stage_name": "2. PlanSA Lodgement",
       "sa_water_ref": "",
@@ -967,7 +967,7 @@
       "address": "Lot 2193 Henri Street, Coober Pedy SA 5723",
       "client": "Vanessa Jarvis",
       "link": "https://crm.na1.insightly.com/details/project/16772033",
-      "responsibility": "Council/Authority",
+      "responsibility": "Client",
       "days_in_stage": 174,
       "stage_name": "2. PlanSA Lodgement",
       "sa_water_ref": "",
@@ -2123,6 +2123,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-02T13:45:30.965666+09:30",
+  "last_updated": "2026-12-02T14:00:44.249107+09:30",
   "total": 97
 }
