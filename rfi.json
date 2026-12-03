@@ -139,11 +139,11 @@
       "authority": "Mount Barker District Council",
       "due_date": null,
       "status": "responded_pending_authority",
-      "type": "RFI",
+      "type": "Mandatory Docs",
       "description": "1Dec mandatory scheme description request answered2Dec; portal Responded / In Verification. CRM already records upload.",
       "due_date_iso": null
     }
   ],
-  "last_updated": "2026-12-03T19:47:31.242Z",
+  "last_updated": "2026-12-03T19:48:59.444Z",
   "total": 11
 }
