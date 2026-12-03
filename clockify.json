@@ -293,10 +293,6 @@
       "id": "6a73dfbed377fd7266267ebf",
       "name": "P1088 Penong Ave CD1-6"
     },
-    "P1089": {
-      "id": "6abc920673948f48363c1acd",
-      "name": "P1089 160-168 Beach Rd - Land division Torrens"
-    },
     "Q1003": {
       "id": "6b0914de5bccf088b4320ab2",
       "name": "Q1003 Cygnet Ct Marina Wall Monitoring"
@@ -430,6 +426,6 @@
       "name": "Z1075 11 Kindale Ct - Contour and feature survey"
     }
   },
-  "total": 107,
-  "last_updated": "2026-12-03T10:00:41.789136+09:30"
+  "total": 106,
+  "last_updated": "2026-12-03T10:15:32.100619+09:30"
 }

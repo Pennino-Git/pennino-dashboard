@@ -1,6 +1,15 @@
 {
   "changes": [
     {
+      "type": "stage_change",
+      "project_id": 18530668,
+      "project_name": "R1038 - Mooringe Ave CONTOUR",
+      "tier": "T1",
+      "from": "Prepare Project",
+      "to": "Field Work Scheduled",
+      "timestamp": "2026-12-03T10:15:32.100619+09:30"
+    },
+    {
       "type": "responsibility_change",
       "project_id": 18530668,
       "project_name": "R1038 - Mooringe Ave CONTOUR",
@@ -1790,16 +1799,7 @@
       "from": "Search & DBYD",
       "to": "Field Work Scheduled",
       "timestamp": "2026-10-20T16:00:38.508581+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 17732479,
-      "project_name": "S1130 Strawson Rd TD1-2 ",
-      "tier": "T2",
-      "from": "5. Certified Survey",
-      "to": "9. LTO Lodgement",
-      "timestamp": "2026-10-20T15:15:28.413229+09:30"
     }
   ],
-  "last_updated": "2026-12-03T10:00:41.789136+09:30"
+  "last_updated": "2026-12-03T10:15:32.100619+09:30"
 }

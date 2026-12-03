@@ -3574,50 +3574,6 @@
         }
       ]
     },
-    "18530668": {
-      "total": 4,
-      "overdue": 0,
-      "due_today": 0,
-      "due_soon": 0,
-      "tasks": [
-        {
-          "task_id": 208837771,
-          "title": "Job folder created in Dropbox/Clockify",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208837772,
-          "title": "Title search completed",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208837773,
-          "title": "Existing plan / survey research done",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208837774,
-          "title": "Physical Docket Prepared",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        }
-      ]
-    },
     "18515088": {
       "total": 2,
       "overdue": 0,
@@ -4178,6 +4134,23 @@
           "due_soon": ""
         }
       ]
+    },
+    "18530668": {
+      "total": 1,
+      "overdue": 0,
+      "due_today": 0,
+      "due_soon": 0,
+      "tasks": [
+        {
+          "task_id": 209052260,
+          "title": "Field work completed",
+          "due_date": null,
+          "status": "NOT STARTED",
+          "overdue": "",
+          "due_today": false,
+          "due_soon": ""
+        }
+      ]
     }
   },
   "tasks_due_today": [
@@ -4658,10 +4631,10 @@
     }
   ],
   "summary": {
-    "total_open": 387,
+    "total_open": 384,
     "total_overdue": 42,
     "total_due_today": 1,
     "projects_with_tasks": 87
   },
-  "last_updated": "2026-12-03T10:00:41.789136+09:30"
+  "last_updated": "2026-12-03T10:15:32.100619+09:30"
 }
