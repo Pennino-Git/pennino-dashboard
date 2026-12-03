@@ -1,6 +1,15 @@
 {
   "changes": [
     {
+      "type": "responsibility_change",
+      "project_id": 18530668,
+      "project_name": "R1038 - Mooringe Ave CONTOUR",
+      "tier": "T1",
+      "from": "AR (Alex)",
+      "to": "TR (Tristan)",
+      "timestamp": "2026-12-03T09:45:31.170829+09:30"
+    },
+    {
       "type": "stage_change",
       "project_id": 18426556,
       "project_name": "Z1074 Orion Way CONTOUR",
@@ -1790,16 +1799,7 @@
       "from": "5. Certified Survey",
       "to": "9. LTO Lodgement",
       "timestamp": "2026-10-20T15:15:28.413229+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18184868,
-      "project_name": "T1319 Grange Rd TIER3",
-      "tier": "T3",
-      "from": "Plan Drawing & Check",
-      "to": "Invoice & Close",
-      "timestamp": "2026-10-20T14:45:27.903947+09:30"
     }
   ],
-  "last_updated": "2026-12-03T09:30:53.476024+09:30"
+  "last_updated": "2026-12-03T09:45:31.170829+09:30"
 }
