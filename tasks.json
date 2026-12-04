@@ -1641,8 +1641,8 @@
     },
     "17928270": {
       "total": 7,
-      "overdue": 0,
-      "due_today": 1,
+      "overdue": 1,
+      "due_today": 0,
       "due_soon": 0,
       "tasks": [
         {
@@ -1704,8 +1704,8 @@
           "title": "RFI extended until 23/12- remind client",
           "due_date": "2026-12-04",
           "status": "NOT STARTED",
-          "overdue": false,
-          "due_today": true,
+          "overdue": true,
+          "due_today": false,
           "due_soon": false
         }
       ]
@@ -2925,8 +2925,8 @@
     },
     "18475733": {
       "total": 5,
-      "overdue": 0,
-      "due_today": 1,
+      "overdue": 1,
+      "due_today": 0,
       "due_soon": 0,
       "tasks": [
         {
@@ -2970,8 +2970,8 @@
           "title": "Check if Council reviewed RFI",
           "due_date": "2026-12-04",
           "status": "NOT STARTED",
-          "overdue": false,
-          "due_today": true,
+          "overdue": true,
+          "due_today": false,
           "due_soon": false
         }
       ]
@@ -4162,30 +4162,7 @@
       ]
     }
   },
-  "tasks_due_today": [
-    {
-      "task_id": 207940490,
-      "title": "RFI extended until 23/12- remind client",
-      "due_date": "2026-12-04",
-      "status": "NOT STARTED",
-      "overdue": false,
-      "due_today": true,
-      "due_soon": false,
-      "project_id": 17928270,
-      "project_name": "J1024 Pine Ave TD1-4"
-    },
-    {
-      "task_id": 208973865,
-      "title": "Check if Council reviewed RFI",
-      "due_date": "2026-12-04",
-      "status": "NOT STARTED",
-      "overdue": false,
-      "due_today": true,
-      "due_soon": false,
-      "project_id": 18475733,
-      "project_name": "A1359 - Rickaby St TD1-4"
-    }
-  ],
+  "tasks_due_today": [],
   "tasks_overdue": [
     {
       "task_id": 178896318,
@@ -4507,6 +4484,17 @@
       "project_name": "T1318 South Eastern Fwy CD1-4"
     },
     {
+      "task_id": 207940490,
+      "title": "RFI extended until 23/12- remind client",
+      "due_date": "2026-12-04",
+      "status": "NOT STARTED",
+      "overdue": true,
+      "due_today": false,
+      "due_soon": false,
+      "project_id": 17928270,
+      "project_name": "J1024 Pine Ave TD1-4"
+    },
+    {
       "task_id": 207996069,
       "title": "Ask DP if the info he's waiting on was provided",
       "due_date": "2026-10-16",
@@ -4650,6 +4638,17 @@
       "project_name": "A1310 Railway Tce TIER3"
     },
     {
+      "task_id": 208973865,
+      "title": "Check if Council reviewed RFI",
+      "due_date": "2026-12-04",
+      "status": "NOT STARTED",
+      "overdue": true,
+      "due_today": false,
+      "due_soon": false,
+      "project_id": 18475733,
+      "project_name": "A1359 - Rickaby St TD1-4"
+    },
+    {
       "task_id": 208996127,
       "title": "Review SA Water and respond to the rest of the RFI",
       "due_date": "2026-12-02",
@@ -4663,9 +4662,9 @@
   ],
   "summary": {
     "total_open": 385,
-    "total_overdue": 43,
-    "total_due_today": 2,
+    "total_overdue": 45,
+    "total_due_today": 0,
     "projects_with_tasks": 87
   },
-  "last_updated": "2026-12-04T23:45:31.879303+09:30"
+  "last_updated": "2026-12-05T00:00:41.826328+09:30"
 }
