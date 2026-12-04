@@ -669,7 +669,7 @@
       ]
     },
     "17278348": {
-      "total": 2,
+      "total": 4,
       "overdue": 1,
       "due_today": 0,
       "due_soon": 0,
@@ -684,8 +684,26 @@
           "due_soon": false
         },
         {
-          "task_id": 208811982,
-          "title": "Surveyor assigned and field survey scheduled",
+          "task_id": 209073821,
+          "title": "Open Space invoice received & Sent to Client",
+          "due_date": null,
+          "status": "NOT STARTED",
+          "overdue": "",
+          "due_today": false,
+          "due_soon": ""
+        },
+        {
+          "task_id": 209073822,
+          "title": "Open Space invoice paid",
+          "due_date": null,
+          "status": "NOT STARTED",
+          "overdue": "",
+          "due_today": false,
+          "due_soon": ""
+        },
+        {
+          "task_id": 209073823,
+          "title": "Issue Final PAA Invoice",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -3608,32 +3626,6 @@
         }
       ]
     },
-    "18393529": {
-      "total": 2,
-      "overdue": 0,
-      "due_today": 0,
-      "due_soon": 0,
-      "tasks": [
-        {
-          "task_id": 208854837,
-          "title": "Certified plan drafted (Kate)",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208854838,
-          "title": "SCAP Certificate Applied For",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        }
-      ]
-    },
     "18533079": {
       "total": 4,
       "overdue": 0,
@@ -4126,6 +4118,41 @@
         {
           "task_id": 209052260,
           "title": "Field work completed",
+          "due_date": null,
+          "status": "NOT STARTED",
+          "overdue": "",
+          "due_today": false,
+          "due_soon": ""
+        }
+      ]
+    },
+    "18393529": {
+      "total": 3,
+      "overdue": 0,
+      "due_today": 0,
+      "due_soon": 0,
+      "tasks": [
+        {
+          "task_id": 209073815,
+          "title": "Open Space invoice received & Sent to Client",
+          "due_date": null,
+          "status": "NOT STARTED",
+          "overdue": "",
+          "due_today": false,
+          "due_soon": ""
+        },
+        {
+          "task_id": 209073816,
+          "title": "Open Space invoice paid",
+          "due_date": null,
+          "status": "NOT STARTED",
+          "overdue": "",
+          "due_today": false,
+          "due_soon": ""
+        },
+        {
+          "task_id": 209073817,
+          "title": "Issue Final PAA Invoice",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -4635,10 +4662,10 @@
     }
   ],
   "summary": {
-    "total_open": 382,
+    "total_open": 385,
     "total_overdue": 43,
     "total_due_today": 2,
     "projects_with_tasks": 87
   },
-  "last_updated": "2026-12-04T15:45:34.789308+09:30"
+  "last_updated": "2026-12-04T16:00:41.745861+09:30"
 }

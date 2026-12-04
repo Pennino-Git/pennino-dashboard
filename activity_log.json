@@ -1,6 +1,33 @@
 {
   "changes": [
     {
+      "type": "stage_change",
+      "project_id": 17278348,
+      "project_name": "A1309 Fife St CD1-8",
+      "tier": "T2",
+      "from": "5. Certified Survey",
+      "to": "7. SCAP Application",
+      "timestamp": "2026-12-04T16:00:41.745861+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 18393529,
+      "project_name": "F1147 Norongo St TD1-3",
+      "tier": "T2",
+      "from": "5. Certified Survey",
+      "to": "7. SCAP Application",
+      "timestamp": "2026-12-04T16:00:41.745861+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18393529,
+      "project_name": "F1147 Norongo St TD1-3",
+      "tier": "T2",
+      "from": "Kate (Drafting)",
+      "to": "SCAP/DAC",
+      "timestamp": "2026-12-04T16:00:41.745861+09:30"
+    },
+    {
       "type": "responsibility_change",
       "project_id": 18372992,
       "project_name": "A1352 Gulf Pde TD1-3",
@@ -1772,34 +1799,7 @@
       "from": "9. LTO Lodgement",
       "to": "10. LTO Approval",
       "timestamp": "2026-10-21T15:00:38.264481+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 17732479,
-      "project_name": "S1130 Strawson Rd TD1-2 ",
-      "tier": "T2",
-      "from": "SCAP/DAC",
-      "to": "LTO",
-      "timestamp": "2026-10-21T15:00:38.264481+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18454639,
-      "project_name": "G1041 Main South Rd IDENT",
-      "tier": "T1",
-      "from": "Prepare Plan",
-      "to": "Invoice",
-      "timestamp": "2026-10-21T12:45:28.201260+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18454639,
-      "project_name": "G1041 Main South Rd IDENT",
-      "tier": "T1",
-      "from": "TR (Tristan)",
-      "to": "AR (Alex)",
-      "timestamp": "2026-10-21T12:45:28.201260+09:30"
     }
   ],
-  "last_updated": "2026-12-04T15:45:34.789308+09:30"
+  "last_updated": "2026-12-04T16:00:41.745861+09:30"
 }
