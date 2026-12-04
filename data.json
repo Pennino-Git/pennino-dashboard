@@ -449,7 +449,7 @@
       "address": "28 Fife Street, Klemzig SA 5087",
       "client": "Teegan  Bowley",
       "link": "https://crm.na1.insightly.com/details/project/17278348",
-      "responsibility": "DP (Damiano)",
+      "responsibility": "SCAP/DAC",
       "days_in_stage": 15,
       "stage_name": "5. Certified Survey",
       "sa_water_ref": "H0177652; H0177653",
@@ -2078,6 +2078,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-04T12:45:30.539799+09:30",
+  "last_updated": "2026-12-04T13:00:41.411100+09:30",
   "total": 95
 }
