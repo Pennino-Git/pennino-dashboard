@@ -100,7 +100,7 @@
       "authority": "City of Onkaparinga",
       "due_date": null,
       "status": "responded_pending_authority",
-      "type": "RFI",
+      "type": "Mandatory Docs",
       "description": "Mandatory request Responded / In Verification. Civil drainage/plumbing drawings uploaded4Dec16:12; CRM already records upload/Council notification.",
       "due_date_iso": null
     },
@@ -113,7 +113,7 @@
       "authority": "Town of Gawler",
       "due_date": null,
       "status": "responded_pending_authority",
-      "type": "RFI",
+      "type": "Mandatory Docs",
       "description": "Mandatory request Responded / In Verification. Rev1 division and dwelling-floorplan uploaded4Dec17:37; CRM note196511332 records Council email and task closure.",
       "due_date_iso": null
     },
@@ -144,6 +144,6 @@
       "due_date_iso": null
     }
   ],
-  "last_updated": "2026-12-06T19:49:23.724Z",
+  "last_updated": "2026-12-06T19:50:10.133Z",
   "total": 11
 }
