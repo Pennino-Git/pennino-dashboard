@@ -10,7 +10,7 @@
       "due_date": "2026-11-23",
       "status": "pending",
       "type": "RFI",
-      "description": "Highways 23 Nov and City of Unley 25 Aug both still Pending Applicant Response. Highways 11 calendar days overdue; hold not extension.",
+      "description": "Highways23Nov now14calendar days overdue; Unley25Aug also Pending Applicant Response. Hold not extension.",
       "due_date_iso": "2026-11-23"
     },
     {
@@ -49,7 +49,7 @@
       "due_date": "2026-11-30",
       "status": "expired_no_response",
       "type": "RFI",
-      "description": "SPC RFI expired 30 Nov. Live Information Requests now says No Response, not Pending Applicant Response; action disappeared but no evidence of completion/extension.",
+      "description": "Live latest SPC RFI shows No Response; deadline30Nov now7calendar days past. No verified extension.",
       "due_date_iso": "2026-11-30"
     },
     {
@@ -62,7 +62,7 @@
       "due_date": "2026-12-23",
       "status": "pending",
       "type": "RFI",
-      "description": "Regional Council of Goyder (Masterplan) RFI: 1) acoustic assessment by qualified expert re interface between new residential allotments and surrounding non-residential uses; 2) Practice Direction 14 site contamination declaration + preliminary site investigation by qualified consultant. Infrastructure referral still underway - further info may follow.",
+      "description": "Actual authority deadline23Dec, portal12business days remaining;4Dec reminder is internal.",
       "due_date_iso": "2026-12-23"
     },
     {
@@ -95,13 +95,13 @@
       "app_id": "26025219",
       "project_ref": "A1352",
       "project_name": "A1352 Gulf Pde TD1-3",
-      "insightly_id": null,
+      "insightly_id": "18372992",
       "location": "43 GULF PDE MASLIN BEACH SA 5170",
       "authority": "City of Onkaparinga",
       "due_date": null,
-      "status": "pending",
-      "type": "Mandatory Docs",
-      "description": "Mandatory documentation outstanding; historical item, no deadline shown.",
+      "status": "responded_pending_authority",
+      "type": "RFI",
+      "description": "Mandatory request Responded / In Verification. Civil drainage/plumbing drawings uploaded4Dec16:12; CRM already records upload/Council notification.",
       "due_date_iso": null
     },
     {
@@ -112,9 +112,9 @@
       "location": "46 PAXTON ST WILLASTON SA 5118",
       "authority": "Town of Gawler",
       "due_date": null,
-      "status": "pending",
-      "type": "Mandatory Docs",
-      "description": "Mandatory documents still open; 13 business action-days lapsed, no portal deadline. Client supplied house plan 30 Nov per CRM note196402584.",
+      "status": "responded_pending_authority",
+      "type": "RFI",
+      "description": "Mandatory request Responded / In Verification. Rev1 division and dwelling-floorplan uploaded4Dec17:37; CRM note196511332 records Council email and task closure.",
       "due_date_iso": null
     },
     {
@@ -127,7 +127,7 @@
       "due_date": "2027-02-26",
       "status": "responded_pending_authority",
       "type": "RFI",
-      "description": "27Nov response still Pending Council acceptance; new3Dec SA Water referral conditions inspected, not invoice/RFI.",
+      "description": "27Nov response still Pending Council acceptance; no new document since3Dec servicing advice.",
       "due_date_iso": "2027-02-26"
     },
     {
@@ -140,10 +140,10 @@
       "due_date": null,
       "status": "responded_pending_authority",
       "type": "Mandatory Docs",
-      "description": "1Dec mandatory scheme description request answered2Dec; portal Responded / In Verification. CRM already records upload.",
+      "description": "Scheme-description request remains Responded / In Verification.",
       "due_date_iso": null
     }
   ],
-  "last_updated": "2026-12-03T19:48:59.444Z",
+  "last_updated": "2026-12-06T19:49:23.724Z",
   "total": 11
 }
