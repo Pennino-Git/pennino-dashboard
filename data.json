@@ -892,6 +892,25 @@
       "lng": 138.5401099
     },
     {
+      "id": 18545732,
+      "name": "D1074 - 59 Somers Street North Brighton Torrens 1 into 2",
+      "tier": "T2",
+      "status": "IN PROGRESS",
+      "address": "59 Somers Street North Brighton SA 5048",
+      "client": "Harrison Gill",
+      "link": "https://crm.na1.insightly.com/details/project/18545732",
+      "responsibility": "AR (Alex)",
+      "days_in_stage": 0,
+      "stage_name": "1. Concept Planning",
+      "sa_water_ref": "",
+      "stage_order": 1,
+      "tags": [],
+      "needs_fieldwork": false,
+      "is_premium": false,
+      "lat": -35.0061944,
+      "lng": 138.5288312
+    },
+    {
       "id": 12121769,
       "name": "E1022 Acacia Ave T2 TD1-2",
       "tier": "T2",
@@ -2097,6 +2116,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-07T15:15:31.052550+09:30",
-  "total": 96
+  "last_updated": "2026-12-07T15:30:51.492655+09:30",
+  "total": 97
 }
