@@ -1976,23 +1976,14 @@
       ]
     },
     "18372992": {
-      "total": 4,
-      "overdue": 1,
+      "total": 2,
+      "overdue": 0,
       "due_today": 0,
       "due_soon": 0,
       "tasks": [
         {
           "task_id": 206091565,
           "title": "Physical Docket Created",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 206701148,
-          "title": "Lodgement invoice received",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -2007,15 +1998,6 @@
           "overdue": "",
           "due_today": false,
           "due_soon": ""
-        },
-        {
-          "task_id": 206893797,
-          "title": "Update client on Council feedback",
-          "due_date": "2026-08-10",
-          "status": "NOT STARTED",
-          "overdue": true,
-          "due_today": false,
-          "due_soon": false
         }
       ]
     },
@@ -4524,17 +4506,6 @@
       "project_name": "D1071 Deeds Rd CD1-10"
     },
     {
-      "task_id": 206893797,
-      "title": "Update client on Council feedback",
-      "due_date": "2026-08-10",
-      "status": "NOT STARTED",
-      "overdue": true,
-      "due_today": false,
-      "due_soon": false,
-      "project_id": 18372992,
-      "project_name": "A1352 Gulf Pde TD1-3"
-    },
-    {
       "task_id": 207112382,
       "title": "Ask DP what's next",
       "due_date": "2026-08-24",
@@ -4767,10 +4738,10 @@
     }
   ],
   "summary": {
-    "total_open": 395,
-    "total_overdue": 45,
+    "total_open": 393,
+    "total_overdue": 44,
     "total_due_today": 0,
     "projects_with_tasks": 89
   },
-  "last_updated": "2026-12-08T09:00:41.550654+09:30"
+  "last_updated": "2026-12-08T09:15:30.056923+09:30"
 }
