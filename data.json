@@ -1694,6 +1694,25 @@
       "lng": 138.5387078
     },
     {
+      "id": 18545731,
+      "name": "P1090 - 72 Young Street Parkside Strata Amendment SP 5486",
+      "tier": "T2",
+      "status": "IN PROGRESS",
+      "address": "72 Young Street Parkside SA 5063",
+      "client": "Alfonso Petito",
+      "link": "https://crm.na1.insightly.com/details/project/18545731",
+      "responsibility": "AR (Alex)",
+      "days_in_stage": 0,
+      "stage_name": "1. Concept Planning",
+      "sa_water_ref": "",
+      "stage_order": 1,
+      "tags": [],
+      "needs_fieldwork": false,
+      "is_premium": false,
+      "lat": -34.9439646,
+      "lng": 138.6155703
+    },
+    {
       "id": 18039448,
       "name": "S1137 Ellis Ave TD2-6",
       "tier": "T2",
@@ -2078,6 +2097,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-07T15:00:41.750841+09:30",
-  "total": 95
+  "last_updated": "2026-12-07T15:15:31.052550+09:30",
+  "total": 96
 }
