@@ -1131,7 +1131,7 @@
       "responsibility": "Council/Authority",
       "days_in_stage": 18,
       "stage_name": "4. Conditions & Compliance",
-      "sa_water_ref": "",
+      "sa_water_ref": "H0197294",
       "stage_order": 4,
       "tags": [
         "torrens_division",
@@ -2078,6 +2078,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-07T13:30:55.920363+09:30",
+  "last_updated": "2026-12-07T13:45:36.443089+09:30",
   "total": 95
 }
