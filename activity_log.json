@@ -2,6 +2,33 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 17539782,
+      "project_name": "A1318 Euston Ave CD1-4",
+      "tier": "T2",
+      "from": "Client",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-08T11:15:33.761605+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17900271,
+      "project_name": "A1335 Mitchel Dr TD1-3",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-08T11:15:33.761605+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17956195,
+      "project_name": "A1336 The Parade TD1-2",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-08T11:15:33.761605+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18187753,
       "project_name": "D1068 Crossley Ave TD1-2",
       "tier": "T2",
@@ -1772,34 +1799,7 @@
       "from": "Client",
       "to": "Council/Authority",
       "timestamp": "2026-10-22T10:30:49.608329+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 17845187,
-      "project_name": "N1027 Holder Ave CD2-2",
-      "tier": "T2",
-      "from": "SA Water",
-      "to": "Client",
-      "timestamp": "2026-10-21T23:45:30.623948+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18499118,
-      "project_name": "B1143 - Heaslip Rd CONTOUR",
-      "tier": "T1",
-      "from": "Prepare Project",
-      "to": "Field Work Scheduled",
-      "timestamp": "2026-10-21T22:15:30.697118+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18499118,
-      "project_name": "B1143 - Heaslip Rd CONTOUR",
-      "tier": "T1",
-      "from": "AR (Alex)",
-      "to": "Field Work",
-      "timestamp": "2026-10-21T22:00:46.213562+09:30"
     }
   ],
-  "last_updated": "2026-12-08T11:00:39.283979+09:30"
+  "last_updated": "2026-12-08T11:15:33.761605+09:30"
 }
