@@ -1,6 +1,15 @@
 {
   "changes": [
     {
+      "type": "stage_change",
+      "project_id": 18499118,
+      "project_name": "B1143 - Heaslip Rd CONTOUR",
+      "tier": "T1",
+      "from": "Prepare Plan",
+      "to": "Invoice",
+      "timestamp": "2026-12-08T16:15:29.800081+09:30"
+    },
+    {
       "type": "responsibility_change",
       "project_id": 18372992,
       "project_name": "A1352 Gulf Pde TD1-3",
@@ -1790,16 +1799,7 @@
       "from": "Field Work Scheduled",
       "to": "Plan Drawing & Check",
       "timestamp": "2026-10-22T13:30:46.660063+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18475733,
-      "project_name": "A1359 - Rickaby St TD1-4",
-      "tier": "T2",
-      "from": "Kate (Drafting)",
-      "to": "Client",
-      "timestamp": "2026-10-22T13:00:41.275786+09:30"
     }
   ],
-  "last_updated": "2026-12-08T16:00:42.856974+09:30"
+  "last_updated": "2026-12-08T16:15:29.800081+09:30"
 }

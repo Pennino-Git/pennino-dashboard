@@ -3362,7 +3362,7 @@
       ]
     },
     "18499118": {
-      "total": 2,
+      "total": 1,
       "overdue": 0,
       "due_today": 0,
       "due_soon": 0,
@@ -3370,15 +3370,6 @@
         {
           "task_id": 208534292,
           "title": "Check Notes for Invoice Notes",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208789833,
-          "title": "Final plan signed off",
           "due_date": null,
           "status": "NOT STARTED",
           "overdue": "",
@@ -4675,10 +4666,10 @@
     }
   ],
   "summary": {
-    "total_open": 386,
+    "total_open": 385,
     "total_overdue": 44,
     "total_due_today": 0,
     "projects_with_tasks": 89
   },
-  "last_updated": "2026-12-08T16:00:42.856974+09:30"
+  "last_updated": "2026-12-08T16:15:29.800081+09:30"
 }
