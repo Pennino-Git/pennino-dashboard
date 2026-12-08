@@ -81,6 +81,25 @@
       "lng": 138.5441535
     },
     {
+      "id": 18550249,
+      "name": "B1145 - 23 Persic Street Largs North Ident and Contour",
+      "tier": "T1",
+      "status": "IN PROGRESS",
+      "address": "23 Persic Street Largs North SA 5016",
+      "client": "Jacob Borg",
+      "link": "https://crm.na1.insightly.com/details/project/18550249",
+      "responsibility": "AR (Alex)",
+      "days_in_stage": 0,
+      "stage_name": "Prepare Project",
+      "sa_water_ref": "",
+      "stage_order": 1,
+      "tags": [],
+      "needs_fieldwork": false,
+      "is_premium": false,
+      "lat": -34.8191266,
+      "lng": 138.4919209
+    },
+    {
       "id": 18056682,
       "name": "C1061 Port Wakefield Rd IDENT & CONTOUR",
       "tier": "T1",
@@ -2116,6 +2135,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-08T18:30:58.707514+09:30",
-  "total": 97
+  "last_updated": "2026-12-08T18:45:32.829566+09:30",
+  "total": 98
 }
