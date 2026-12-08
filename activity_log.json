@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18187753,
+      "project_name": "D1068 Crossley Ave TD1-2",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "SCAP/DAC",
+      "timestamp": "2026-12-08T10:30:47.609947+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18372992,
       "project_name": "A1352 Gulf Pde TD1-3",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "AR (Alex)",
       "to": "Field Work",
       "timestamp": "2026-10-21T22:00:46.213562+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18489026,
-      "project_name": "L1048 - Holmes Ave IDENT",
-      "tier": "T1",
-      "from": "Field Work",
-      "to": "TR (Tristan)",
-      "timestamp": "2026-10-21T15:30:49.403184+09:30"
     }
   ],
-  "last_updated": "2026-12-08T10:15:29.983332+09:30"
+  "last_updated": "2026-12-08T10:30:47.609947+09:30"
 }
