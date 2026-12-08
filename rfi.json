@@ -10,7 +10,7 @@
       "due_date": "2026-11-23",
       "status": "pending",
       "type": "RFI",
-      "description": "Highways23Nov now14calendar days overdue; Unley25Aug also Pending Applicant Response. Hold not extension.",
+      "description": "Highways23Nov16calendar days overdue; Unley25Aug also Pending Applicant Response. Applicant hold does not establish extension.",
       "due_date_iso": "2026-11-23"
     },
     {
@@ -49,7 +49,7 @@
       "due_date": "2026-11-30",
       "status": "expired_no_response",
       "type": "RFI",
-      "description": "Live latest SPC RFI shows No Response; deadline30Nov now7calendar days past. No verified extension.",
+      "description": "Latest SPC RFI still No Response;9calendar days past30Nov, no evidenced extension.",
       "due_date_iso": "2026-11-30"
     },
     {
@@ -62,7 +62,7 @@
       "due_date": "2026-12-23",
       "status": "pending",
       "type": "RFI",
-      "description": "Actual authority deadline23Dec, portal12business days remaining;4Dec reminder is internal.",
+      "description": "Verified authority deadline23Dec;10portal business days remain.",
       "due_date_iso": "2026-12-23"
     },
     {
@@ -75,7 +75,7 @@
       "due_date": "2027-02-10",
       "status": "pending",
       "type": "RFI",
-      "description": "Adelaide Plains Council: EFPA purpose; agricultural justification; per-lot agricultural use plan; bore/irrigation/sewer/easements/demolition",
+      "description": "Adelaide Plains9Nov RFI still Pending Applicant Response; document inventory unchanged.",
       "due_date_iso": "2027-02-10"
     },
     {
@@ -92,19 +92,6 @@
       "due_date_iso": null
     },
     {
-      "app_id": "26025219",
-      "project_ref": "A1352",
-      "project_name": "A1352 Gulf Pde TD1-3",
-      "insightly_id": "18372992",
-      "location": "43 GULF PDE MASLIN BEACH SA 5170",
-      "authority": "City of Onkaparinga",
-      "due_date": null,
-      "status": "responded_pending_authority",
-      "type": "Mandatory Docs",
-      "description": "Mandatory request Responded / In Verification. Civil drainage/plumbing drawings uploaded4Dec16:12; CRM already records upload/Council notification.",
-      "due_date_iso": null
-    },
-    {
       "app_id": "26037896",
       "project_ref": "M1071",
       "project_name": "M1071 - Paxton St TD1-2",
@@ -114,36 +101,23 @@
       "due_date": null,
       "status": "responded_pending_authority",
       "type": "Mandatory Docs",
-      "description": "Mandatory request Responded / In Verification. Rev1 division and dwelling-floorplan uploaded4Dec17:37; CRM note196511332 records Council email and task closure.",
+      "description": "4Dec mandatory response remains Responded; Checking Submission, no applicant action.",
       "due_date_iso": null
     },
     {
-      "app_id": "26037054",
-      "project_ref": "A1359",
-      "project_name": null,
-      "insightly_id": "18475733",
-      "location": "13 RICKABY ST CROYDON PARK SA 5008, 15 RICKABY ST CROYDON PARK SA 5008",
-      "authority": "City of Port Adelaide Enfield",
-      "due_date": "2027-02-26",
-      "status": "responded_pending_authority",
+      "app_id": "26020820",
+      "project_ref": "F1114",
+      "project_name": "F1114 Blackham Cres TD1-3",
+      "insightly_id": "18273273",
+      "location": "4 BLACKHAM CR SMITHFIELD PLAINS SA 5114",
+      "authority": "City of Playford",
+      "due_date": "2027-03-12",
+      "status": "pending",
       "type": "RFI",
-      "description": "27Nov response still Pending Council acceptance; no new document since3Dec servicing advice.",
-      "due_date_iso": "2027-02-26"
-    },
-    {
-      "app_id": "26038986",
-      "project_ref": "C1063",
-      "project_name": "C1063 Innovation Dr CD1-5",
-      "insightly_id": "18133721",
-      "location": "31 INNOVATION DR TOTNESS SA 5250",
-      "authority": "Mount Barker District Council",
-      "due_date": null,
-      "status": "responded_pending_authority",
-      "type": "Mandatory Docs",
-      "description": "Scheme-description request remains Responded / In Verification.",
-      "due_date_iso": null
+      "description": "New Playford RFI8Dec: land division held in abeyance until corresponding dwelling application is assessed and determined; early-October dwelling RFI mentioned. Division amendments may follow dwelling changes.",
+      "due_date_iso": "2027-03-12"
     }
   ],
-  "last_updated": "2026-12-06T19:50:10.133Z",
-  "total": 11
+  "last_updated": "2026-12-08T19:45:07.895Z",
+  "total": 9
 }
