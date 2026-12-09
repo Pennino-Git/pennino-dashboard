@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 17900271,
+      "project_name": "A1335 Mitchel Dr TD1-3",
+      "tier": "T2",
+      "from": "Drafting",
+      "to": "Handover/QA",
+      "timestamp": "2026-12-09T13:30:51.217192+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 17539782,
       "project_name": "A1318 Euston Ave CD1-4",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "SA Water",
       "to": "TR (Tristan)",
       "timestamp": "2026-11-18T15:45:31.042354+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18273273,
-      "project_name": "F1114 Blackham Cres TD1-3",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-18T13:00:42.097871+09:30"
     }
   ],
-  "last_updated": "2026-12-09T13:15:33.490200+09:30"
+  "last_updated": "2026-12-09T13:30:51.217192+09:30"
 }
