@@ -2361,7 +2361,7 @@
       ]
     },
     "18425013": {
-      "total": 4,
+      "total": 5,
       "overdue": 1,
       "due_today": 0,
       "due_soon": 0,
@@ -2399,6 +2399,15 @@
           "due_date": "2026-11-21",
           "status": "NOT STARTED",
           "overdue": true,
+          "due_today": false,
+          "due_soon": false
+        },
+        {
+          "task_id": 209142438,
+          "title": "Chase: M1069 Client \u2013 RFI Chase client for response (Damiano)",
+          "due_date": "2027-01-08",
+          "status": "NOT STARTED",
+          "overdue": false,
           "due_today": false,
           "due_soon": false
         }
@@ -4728,10 +4737,10 @@
     }
   ],
   "summary": {
-    "total_open": 391,
+    "total_open": 392,
     "total_overdue": 44,
     "total_due_today": 0,
     "projects_with_tasks": 90
   },
-  "last_updated": "2026-12-09T12:00:45.405426+09:30"
+  "last_updated": "2026-12-09T12:15:32.154124+09:30"
 }
