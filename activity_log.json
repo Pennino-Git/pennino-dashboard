@@ -2,6 +2,420 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 12121769,
+      "project_name": "E1022 Acacia Ave T2 TD1-2",
+      "tier": "T2",
+      "from": "LTO",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 13213940,
+      "project_name": "P1052 Livingstone St TD1-3",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 13466164,
+      "project_name": "F1063 Araluen St TD1-2",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 13910424,
+      "project_name": "F1068 Ferguson Ave TD1-2",
+      "tier": "T2",
+      "from": "LTO",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 14617925,
+      "project_name": "Z1029 Montague & Quinlivan REALIGNMENT",
+      "tier": "T2",
+      "from": "Council/Authority",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 15599174,
+      "project_name": "J1015 Eudunda Land TD1-50",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Handover/QA",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 15769844,
+      "project_name": "F1086 Phillip St REALIGNMENT",
+      "tier": "T2",
+      "from": "LTO",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 16416720,
+      "project_name": "B1120 Peachey Rd CD2-12",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 16435772,
+      "project_name": "B1122 Holbrooks Rd TD1-2",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17278348,
+      "project_name": "A1309 Fife St CD1-8",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17539782,
+      "project_name": "A1318 Euston Ave CD1-4",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17708499,
+      "project_name": "F1105 Auricchio Ave TD1-2",
+      "tier": "T2",
+      "from": "Field Work",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17845187,
+      "project_name": "N1027 Holder Ave CD2-2",
+      "tier": "T2",
+      "from": "Field Work",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17876195,
+      "project_name": "Z1058 Old Port Wakefield Rd IDENT & CONTOUR",
+      "tier": "T1",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17900271,
+      "project_name": "A1335 Mitchel Dr TD1-3",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17956195,
+      "project_name": "A1336 The Parade TD1-2",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18039448,
+      "project_name": "S1137 Ellis Ave TD2-6",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18046089,
+      "project_name": "C1060 Orchestra Pl TD1-2",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18076465,
+      "project_name": "T1318 South Eastern Fwy CD1-4",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18091731,
+      "project_name": "F1112 Isabella Rd TD1-3",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18103170,
+      "project_name": "S1141 Montague & Bridge Rd TIER3",
+      "tier": "T3",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18187753,
+      "project_name": "D1068 Crossley Ave TD1-2",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18203158,
+      "project_name": "L1038 Beach Rd TD1-2",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18214852,
+      "project_name": "L1041 Kensington Rd REALIGNMENT",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18227807,
+      "project_name": "S1144 Angle Vale Rd IDENT",
+      "tier": "T1",
+      "from": "TR (Tristan)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18250076,
+      "project_name": "B1140 Garden Tce TD2-3",
+      "tier": "T2",
+      "from": "TR (Tristan)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18252749,
+      "project_name": "F1113 Amundsen Dr TD1-4",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18254196,
+      "project_name": "S1145 Minorca Cres TD1-4",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18273554,
+      "project_name": "S1148 Elizabeth Rd TD1-3",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18308881,
+      "project_name": "L1042 Grand Junction Rd REALIGNMENT",
+      "tier": "T2",
+      "from": "Field Work",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18325237,
+      "project_name": "L1043 KFC Womma Road LEASE",
+      "tier": "T1",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18363697,
+      "project_name": "Z1071 Ann St LEASE",
+      "tier": "T1",
+      "from": "Field Work",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18393529,
+      "project_name": "F1147 Norongo St TD1-3",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18398274,
+      "project_name": "Z1072 Frederick St IDENT",
+      "tier": "T1",
+      "from": "Field Work",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18415275,
+      "project_name": "E1037 Eastern Pde CD1-7",
+      "tier": "T2",
+      "from": "Kate (Drafting)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18417055,
+      "project_name": "P1088 Penong Ave CD1-6",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18425013,
+      "project_name": "M1069 Pederick Rd CD1-5",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18443181,
+      "project_name": "V1022 Byre Ave CD1-2",
+      "tier": "T2",
+      "from": "Council/Authority",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18459045,
+      "project_name": "Z1075 - 10&11 Kindale Ct Contour",
+      "tier": "T1",
+      "from": "TR (Tristan)",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18483048,
+      "project_name": "R1037 - Angle Vale Lease Plan",
+      "tier": "T1",
+      "from": "LTO",
+      "to": "Authorities",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18489026,
+      "project_name": "L1048 - Holmes Ave IDENT",
+      "tier": "T1",
+      "from": "TR (Tristan)",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18499118,
+      "project_name": "B1143 - Heaslip Rd CONTOUR",
+      "tier": "T1",
+      "from": "DP (Damiano)",
+      "to": "Invoicing",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18505444,
+      "project_name": "F1152 - HANISCH ST EASEMENT",
+      "tier": "T3",
+      "from": "DP (Damiano)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18505750,
+      "project_name": "L1049 - Womma Elec Easement",
+      "tier": "T1",
+      "from": "Kate (Drafting)",
+      "to": "Drafting",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18527920,
+      "project_name": "S1156 - M88 - Inspection Monitoring Point Setout",
+      "tier": "T3",
+      "from": "Field Work",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18530668,
+      "project_name": "R1038 - Mooringe Ave CONTOUR",
+      "tier": "T1",
+      "from": "TR (Tristan)",
+      "to": "Field",
+      "timestamp": "2026-12-09T09:30:57.134377+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 11236872,
       "project_name": "C1031 Diment Rd TD1-3",
       "tier": "T2",
@@ -1385,421 +1799,7 @@
       "from": "2. PlanSA Lodgement",
       "to": "3. Authority Assessment",
       "timestamp": "2026-11-18T10:00:40.882808+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18451364,
-      "project_name": "L1047 3 Marblewood Wy TD1-2",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-11-18T10:00:40.882808+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18451364,
-      "project_name": "L1047 3 Marblewood Wy TD1-2",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-18T10:00:40.882808+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18449744,
-      "project_name": "L1046 9 Marblewood Wy TD1-2",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-11-18T09:45:31.125300+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18449744,
-      "project_name": "L1046 9 Marblewood Wy TD1-2",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-18T09:45:31.125300+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18227807,
-      "project_name": "S1144 Angle Vale Rd IDENT",
-      "tier": "T1",
-      "from": "DP (Damiano)",
-      "to": "TR (Tristan)",
-      "timestamp": "2026-11-18T09:15:31.041682+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18449737,
-      "project_name": "L1045 30 Redwood Dr TD1-2",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-18T08:15:31.925050+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18499118,
-      "project_name": "B1143 - Heaslip Rd CONTOUR",
-      "tier": "T1",
-      "from": "Field Work Scheduled",
-      "to": "Prepare Plan",
-      "timestamp": "2026-11-18T07:30:47.982878+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18499118,
-      "project_name": "B1143 - Heaslip Rd CONTOUR",
-      "tier": "T1",
-      "from": "Field Work",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-11-18T07:30:47.982878+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 13466164,
-      "project_name": "F1063 Araluen St TD1-2",
-      "tier": "T2",
-      "from": "SA Water",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-11-17T15:15:32.464265+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18417055,
-      "project_name": "P1088 Penong Ave CD1-6",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-11-17T13:30:51.858462+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18417055,
-      "project_name": "P1088 Penong Ave CD1-6",
-      "tier": "T2",
-      "from": "Client",
-      "to": "SA Water",
-      "timestamp": "2026-11-17T13:30:51.858462+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18308881,
-      "project_name": "L1042 Grand Junction Rd REALIGNMENT",
-      "tier": "T2",
-      "from": "Client",
-      "to": "SA Water",
-      "timestamp": "2026-11-17T12:15:33.358761+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18516458,
-      "project_name": "A1363 - Wanke Rd IDENT PEG",
-      "tier": "T1",
-      "from": "Field Work Scheduled",
-      "to": "Send Plan to Client",
-      "timestamp": "2026-11-16T10:15:31.461099+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18516458,
-      "project_name": "A1363 - Wanke Rd IDENT PEG",
-      "tier": "T1",
-      "from": "TR (Tristan)",
-      "to": "AR (Alex)",
-      "timestamp": "2026-11-16T10:15:31.461099+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18487253,
-      "project_name": "M1071 - Paxton St TD1-2",
-      "tier": "T2",
-      "from": "1. Concept Planning",
-      "to": "2. PlanSA Lodgement",
-      "timestamp": "2026-11-13T10:30:45.890373+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18487253,
-      "project_name": "M1071 - Paxton St TD1-2",
-      "tier": "T2",
-      "from": "DP (Damiano)",
-      "to": "AR (Alex)",
-      "timestamp": "2026-11-13T10:30:45.890373+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18487253,
-      "project_name": "M1071 - Paxton St TD1-2",
-      "tier": "T2",
-      "from": "Client",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-11-12T16:30:47.668391+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18225672,
-      "project_name": "D1071 Deeds Rd CD1-10",
-      "tier": "T2",
-      "from": "SCAP/DAC",
-      "to": "Client",
-      "timestamp": "2026-11-12T12:15:27.718704+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18515051,
-      "project_name": "F1153 - VIC PARK BH",
-      "tier": "T3",
-      "from": "Field Work Scheduled",
-      "to": "Invoice & Close",
-      "timestamp": "2026-11-12T12:00:39.412128+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18475733,
-      "project_name": "A1359 - Rickaby St TD1-4",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-11-12T10:00:40.727625+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18475733,
-      "project_name": "A1359 - Rickaby St TD1-4",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-11-12T10:00:40.727625+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18443116,
-      "project_name": "V1021 Grove Ave CD1-2",
-      "tier": "T2",
-      "from": "3. Authority Assessment",
-      "to": "4. Conditions & Compliance",
-      "timestamp": "2026-11-12T09:30:49.702237+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18443116,
-      "project_name": "V1021 Grove Ave CD1-2",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-11-12T09:30:49.702237+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18225672,
-      "project_name": "D1071 Deeds Rd CD1-10",
-      "tier": "T2",
-      "from": "Kate (Drafting)",
-      "to": "SCAP/DAC",
-      "timestamp": "2026-11-11T17:45:30.137603+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18273554,
-      "project_name": "S1148 Elizabeth Rd TD1-3",
-      "tier": "T2",
-      "from": "Field Work",
-      "to": "Kate (Drafting)",
-      "timestamp": "2026-11-11T15:45:30.030370+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18273554,
-      "project_name": "S1148 Elizabeth Rd TD1-3",
-      "tier": "T2",
-      "from": "4. Conditions & Compliance",
-      "to": "5. Certified Survey",
-      "timestamp": "2026-11-11T15:30:47.423118+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18417055,
-      "project_name": "P1088 Penong Ave CD1-6",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-11-11T14:45:27.440810+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 17539782,
-      "project_name": "A1318 Euston Ave CD1-4",
-      "tier": "T2",
-      "from": "DP (Damiano)",
-      "to": "SA Water",
-      "timestamp": "2026-11-11T11:00:38.907182+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18425013,
-      "project_name": "M1069 Pederick Rd CD1-5",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-11-11T11:00:38.907182+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 11236872,
-      "project_name": "C1031 Diment Rd TD1-3",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-11T09:15:28.369095+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 16351320,
-      "project_name": "L1025 Lipson 1 CD3-13 Stage 1",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-11-10T21:00:42.798535+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18443181,
-      "project_name": "V1022 Byre Ave CD1-2",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-11-10T20:45:30.650531+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18443181,
-      "project_name": "V1022 Byre Ave CD1-2",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-10T20:45:30.650531+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18254196,
-      "project_name": "S1145 Minorca Cres TD1-4",
-      "tier": "T2",
-      "from": "3. Authority Assessment",
-      "to": "4. Conditions & Compliance",
-      "timestamp": "2026-11-10T15:30:50.584164+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18254196,
-      "project_name": "S1145 Minorca Cres TD1-4",
-      "tier": "T2",
-      "from": "DP (Damiano)",
-      "to": "SA Water",
-      "timestamp": "2026-11-10T15:30:50.584164+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 17732479,
-      "project_name": "S1130 Strawson Rd TD1-2 ",
-      "tier": "T2",
-      "from": "Kate (Drafting)",
-      "to": "LTO",
-      "timestamp": "2026-11-10T10:30:48.029552+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18476014,
-      "project_name": "K1036 - Buckley Cres TD1-3",
-      "tier": "T1",
-      "from": "Field Work",
-      "to": "Client",
-      "timestamp": "2026-11-10T09:30:49.857732+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18476014,
-      "project_name": "K1036 - Buckley Cres TD1-3",
-      "tier": "T1",
-      "from": "Field Work Scheduled",
-      "to": "Send Plan to Client",
-      "timestamp": "2026-11-10T09:15:27.228350+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18516458,
-      "project_name": "A1363 - Wanke Rd IDENT PEG",
-      "tier": "T1",
-      "from": "Prepare Project",
-      "to": "Field Work Scheduled",
-      "timestamp": "2026-11-10T09:15:27.228350+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18516458,
-      "project_name": "A1363 - Wanke Rd IDENT PEG",
-      "tier": "T1",
-      "from": "AR (Alex)",
-      "to": "TR (Tristan)",
-      "timestamp": "2026-11-10T09:15:27.228350+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18254196,
-      "project_name": "S1145 Minorca Cres TD1-4",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-11-09T14:30:47.537201+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18505444,
-      "project_name": "F1152 - HANISCH ST EASEMENT",
-      "tier": "T3",
-      "from": "Kate (Drafting)",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-11-09T14:00:39.835420+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 11236872,
-      "project_name": "C1031 Diment Rd TD1-3",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-11-09T10:30:48.081977+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18393529,
-      "project_name": "F1147 Norongo St TD1-3",
-      "tier": "T2",
-      "from": "Field Work",
-      "to": "SA Water",
-      "timestamp": "2026-11-06T15:00:36.172495+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 17700505,
-      "project_name": "A1324 Euston Ave CD1-7",
-      "tier": "T2",
-      "from": "Client",
-      "to": "SA Water",
-      "timestamp": "2026-11-05T18:30:50.773265+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18475733,
-      "project_name": "A1359 - Rickaby St TD1-4",
-      "tier": "T2",
-      "from": "AR (Alex)",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-05T17:45:36.140703+09:30"
     }
   ],
-  "last_updated": "2026-12-09T09:15:32.323192+09:30"
+  "last_updated": "2026-12-09T09:30:57.134377+09:30"
 }
