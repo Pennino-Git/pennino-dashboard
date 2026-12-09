@@ -1537,8 +1537,8 @@
     "18214852": {
       "total": 2,
       "overdue": 0,
-      "due_today": 0,
-      "due_soon": 1,
+      "due_today": 1,
+      "due_soon": 0,
       "tasks": [
         {
           "task_id": 205381395,
@@ -1555,8 +1555,8 @@
           "due_date": "2026-12-10",
           "status": "NOT STARTED",
           "overdue": false,
-          "due_today": false,
-          "due_soon": true
+          "due_today": true,
+          "due_soon": false
         }
       ]
     },
@@ -2942,8 +2942,8 @@
     "18273273": {
       "total": 8,
       "overdue": 0,
-      "due_today": 0,
-      "due_soon": 1,
+      "due_today": 1,
+      "due_soon": 0,
       "tasks": [
         {
           "task_id": 208021623,
@@ -3014,8 +3014,8 @@
           "due_date": "2026-12-10",
           "status": "NOT STARTED",
           "overdue": false,
-          "due_today": false,
-          "due_soon": true
+          "due_today": true,
+          "due_soon": false
         }
       ]
     },
@@ -3023,7 +3023,7 @@
       "total": 4,
       "overdue": 1,
       "due_today": 0,
-      "due_soon": 0,
+      "due_soon": 1,
       "tasks": [
         {
           "task_id": 208039769,
@@ -3059,7 +3059,7 @@
           "status": "NOT STARTED",
           "overdue": false,
           "due_today": false,
-          "due_soon": false
+          "due_soon": true
         }
       ]
     },
@@ -4249,7 +4249,30 @@
       ]
     }
   },
-  "tasks_due_today": [],
+  "tasks_due_today": [
+    {
+      "task_id": 209141323,
+      "title": "Check if RFI was sent to client",
+      "due_date": "2026-12-10",
+      "status": "NOT STARTED",
+      "overdue": false,
+      "due_today": true,
+      "due_soon": false,
+      "project_id": 18273273,
+      "project_name": "F1114 Blackham Cres TD1-3"
+    },
+    {
+      "task_id": 209142973,
+      "title": "Commitment: L1041 Aktered Concept to Michael",
+      "due_date": "2026-12-10",
+      "status": "NOT STARTED",
+      "overdue": false,
+      "due_today": true,
+      "due_soon": false,
+      "project_id": 18214852,
+      "project_name": "L1041 Kensington Rd REALIGNMENT"
+    }
+  ],
   "tasks_overdue": [
     {
       "task_id": 178896318,
@@ -4728,8 +4751,8 @@
   "summary": {
     "total_open": 392,
     "total_overdue": 43,
-    "total_due_today": 0,
+    "total_due_today": 2,
     "projects_with_tasks": 90
   },
-  "last_updated": "2026-12-09T23:45:32.727228+09:30"
+  "last_updated": "2026-12-10T00:00:43.465921+09:30"
 }
