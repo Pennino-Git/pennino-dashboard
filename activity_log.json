@@ -5,6 +5,15 @@
       "project_id": 17539782,
       "project_name": "A1318 Euston Ave CD1-4",
       "tier": "T2",
+      "from": "Council/Authority",
+      "to": "Handover/QA",
+      "timestamp": "2026-12-09T11:00:42.264755+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17539782,
+      "project_name": "A1318 Euston Ave CD1-4",
+      "tier": "T2",
       "from": "Drafting",
       "to": "Council/Authority",
       "timestamp": "2026-12-09T10:45:31.588239+09:30"
@@ -1790,16 +1799,7 @@
       "from": "Client",
       "to": "Council/Authority",
       "timestamp": "2026-11-18T13:00:42.097871+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18515088,
-      "project_name": "T1341 - BLOCK E NORTH TCE POTS",
-      "tier": "T3",
-      "from": "AR (Alex)",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-11-18T12:45:31.207778+09:30"
     }
   ],
-  "last_updated": "2026-12-09T10:45:31.588239+09:30"
+  "last_updated": "2026-12-09T11:00:42.264755+09:30"
 }
