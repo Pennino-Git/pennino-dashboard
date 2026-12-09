@@ -3020,7 +3020,7 @@
       ]
     },
     "18308881": {
-      "total": 3,
+      "total": 4,
       "overdue": 1,
       "due_today": 0,
       "due_soon": 0,
@@ -3051,6 +3051,15 @@
           "overdue": "",
           "due_today": false,
           "due_soon": ""
+        },
+        {
+          "task_id": 209142855,
+          "title": "Commitment: L1042 Lodge for a Certificate",
+          "due_date": "2026-12-17",
+          "status": "NOT STARTED",
+          "overdue": false,
+          "due_today": false,
+          "due_soon": false
         }
       ]
     },
@@ -4737,10 +4746,10 @@
     }
   ],
   "summary": {
-    "total_open": 392,
+    "total_open": 393,
     "total_overdue": 44,
     "total_due_today": 0,
     "projects_with_tasks": 90
   },
-  "last_updated": "2026-12-09T13:45:31.349173+09:30"
+  "last_updated": "2026-12-09T14:00:42.453435+09:30"
 }

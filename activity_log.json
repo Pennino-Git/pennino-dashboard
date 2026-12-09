@@ -2,6 +2,24 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18308881,
+      "project_name": "L1042 Grand Junction Rd REALIGNMENT",
+      "tier": "T2",
+      "from": "Field",
+      "to": "Calcs",
+      "timestamp": "2026-12-09T14:00:42.453435+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18377245,
+      "project_name": "F1146 Oakridge Rise TD1-4",
+      "tier": "T2",
+      "from": "Waiting on client",
+      "to": "SA Water",
+      "timestamp": "2026-12-09T14:00:42.453435+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 17900271,
       "project_name": "A1335 Mitchel Dr TD1-3",
       "tier": "T2",
@@ -1781,25 +1799,7 @@
       "from": "TR (Tristan)",
       "to": "Field Work",
       "timestamp": "2026-11-18T16:00:42.878754+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18308881,
-      "project_name": "L1042 Grand Junction Rd REALIGNMENT",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-11-18T15:45:31.042354+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18308881,
-      "project_name": "L1042 Grand Junction Rd REALIGNMENT",
-      "tier": "T2",
-      "from": "SA Water",
-      "to": "TR (Tristan)",
-      "timestamp": "2026-11-18T15:45:31.042354+09:30"
     }
   ],
-  "last_updated": "2026-12-09T13:45:31.349173+09:30"
+  "last_updated": "2026-12-09T14:00:42.453435+09:30"
 }
