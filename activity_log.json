@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18214852,
+      "project_name": "L1041 Kensington Rd REALIGNMENT",
+      "tier": "T2",
+      "from": "Drafting",
+      "to": "Handover/QA",
+      "timestamp": "2026-12-09T14:30:48.194288+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18308881,
       "project_name": "L1042 Grand Junction Rd REALIGNMENT",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "3. Authority Assessment",
       "to": "5. Certified Survey",
       "timestamp": "2026-11-19T08:00:46.494144+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18308881,
-      "project_name": "L1042 Grand Junction Rd REALIGNMENT",
-      "tier": "T2",
-      "from": "TR (Tristan)",
-      "to": "Field Work",
-      "timestamp": "2026-11-18T16:00:42.878754+09:30"
     }
   ],
-  "last_updated": "2026-12-09T14:15:33.898286+09:30"
+  "last_updated": "2026-12-09T14:30:48.194288+09:30"
 }
