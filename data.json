@@ -808,7 +808,7 @@
       "address": "Lot 27 31 Innovation Drive, Totness SA 5250",
       "client": "Chris  Georgiou",
       "link": "https://crm.na1.insightly.com/details/project/18133721",
-      "responsibility": "Authorities",
+      "responsibility": "Client",
       "days_in_stage": 7,
       "stage_name": "3. Authority Assessment",
       "sa_water_ref": "",
@@ -2135,6 +2135,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-09T09:30:57.134377+09:30",
+  "last_updated": "2026-12-09T09:45:31.095515+09:30",
   "total": 98
 }

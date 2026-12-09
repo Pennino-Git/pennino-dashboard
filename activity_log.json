@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18133721,
+      "project_name": "C1063 Innovation Dr CD1-5",
+      "tier": "T2",
+      "from": "Authorities",
+      "to": "Client",
+      "timestamp": "2026-12-09T09:45:31.095515+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 12121769,
       "project_name": "E1022 Acacia Ave T2 TD1-2",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "Client",
       "to": "Council/Authority",
       "timestamp": "2026-11-18T10:00:40.882808+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18449737,
-      "project_name": "L1045 30 Redwood Dr TD1-2",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-11-18T10:00:40.882808+09:30"
     }
   ],
-  "last_updated": "2026-12-09T09:30:57.134377+09:30"
+  "last_updated": "2026-12-09T09:45:31.095515+09:30"
 }
