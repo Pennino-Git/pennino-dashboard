@@ -5,6 +5,15 @@
       "project_id": 13466164,
       "project_name": "F1063 Araluen St TD1-2",
       "tier": "T2",
+      "from": "Client",
+      "to": "SCAP/DAC",
+      "timestamp": "2026-12-10T08:45:36.825283+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 13466164,
+      "project_name": "F1063 Araluen St TD1-2",
+      "tier": "T2",
       "from": "Authorities",
       "to": "Client",
       "timestamp": "2026-12-10T08:30:52.061241+09:30"
@@ -1790,16 +1799,7 @@
       "from": "Client",
       "to": "SA Water",
       "timestamp": "2026-11-19T14:15:32.107606+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18273273,
-      "project_name": "F1114 Blackham Cres TD1-3",
-      "tier": "T2",
-      "from": "3. Authority Assessment",
-      "to": "4. Conditions & Compliance",
-      "timestamp": "2026-11-19T13:45:33.956465+09:30"
     }
   ],
-  "last_updated": "2026-12-10T08:30:52.061241+09:30"
+  "last_updated": "2026-12-10T08:45:36.825283+09:30"
 }

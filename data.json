@@ -1005,7 +1005,7 @@
       "address": "12 Araluen Street, Ridgehaven SA 5097",
       "client": "Darren Ferber",
       "link": "https://crm.na1.insightly.com/details/project/13466164",
-      "responsibility": "Client",
+      "responsibility": "SCAP/DAC",
       "days_in_stage": 9,
       "stage_name": "7. SCAP Application",
       "sa_water_ref": "H0125919",
@@ -2135,6 +2135,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-10T08:30:52.061241+09:30",
+  "last_updated": "2026-12-10T08:45:36.825283+09:30",
   "total": 98
 }
