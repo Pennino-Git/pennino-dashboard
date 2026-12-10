@@ -2,6 +2,24 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 17956195,
+      "project_name": "A1336 The Parade TD1-2",
+      "tier": "T2",
+      "from": "Drafting",
+      "to": "Handover/QA",
+      "timestamp": "2026-12-10T12:30:50.328821+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18250076,
+      "project_name": "B1140 Garden Tce TD2-3",
+      "tier": "T2",
+      "from": "Drafting",
+      "to": "Handover/QA",
+      "timestamp": "2026-12-10T12:30:50.328821+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18046089,
       "project_name": "C1060 Orchestra Pl TD1-2",
       "tier": "T2",
@@ -1781,25 +1799,7 @@
       "from": "DP (Damiano)",
       "to": "AR (Alex)",
       "timestamp": "2026-11-21T10:30:48.410176+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18515088,
-      "project_name": "T1341 - BLOCK E NORTH TCE POTS",
-      "tier": "T3",
-      "from": "Field Work Scheduled",
-      "to": "Plan Drawing & Check",
-      "timestamp": "2026-11-20T14:00:46.580917+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18425013,
-      "project_name": "M1069 Pederick Rd CD1-5",
-      "tier": "T2",
-      "from": "Client",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-11-20T13:00:42.588527+09:30"
     }
   ],
-  "last_updated": "2026-12-10T12:15:30.477893+09:30"
+  "last_updated": "2026-12-10T12:30:50.328821+09:30"
 }
