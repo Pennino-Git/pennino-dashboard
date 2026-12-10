@@ -1993,25 +1993,6 @@
       "lng": 138.5055389
     },
     {
-      "id": 18313305,
-      "name": "D1066 V57 Newland Ave & Coolinga Rd TIER3",
-      "tier": "T3",
-      "status": "NOT STARTED",
-      "address": "Newland Avenue, Marino",
-      "client": "",
-      "link": "https://crm.na1.insightly.com/details/project/18313305",
-      "responsibility": "Waiting on client",
-      "days_in_stage": 182,
-      "stage_name": "Further Work Required",
-      "sa_water_ref": "",
-      "stage_order": 5,
-      "tags": [],
-      "needs_fieldwork": false,
-      "is_premium": false,
-      "lat": -35.0437996,
-      "lng": 138.5162674
-    },
-    {
       "id": 18212535,
       "name": "D1069 Railway Tce TIER3",
       "tier": "T3",
@@ -2135,6 +2116,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-10T13:30:51.013666+09:30",
-  "total": 98
+  "last_updated": "2026-12-10T13:45:31.239480+09:30",
+  "total": 97
 }
