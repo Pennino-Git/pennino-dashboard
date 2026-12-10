@@ -537,7 +537,7 @@
       "address": "7 Mitchell Drive, Para Hills SA 5096",
       "client": "Teegan  Bowley",
       "link": "https://crm.na1.insightly.com/details/project/17900271",
-      "responsibility": "Handover/QA",
+      "responsibility": "SA Water",
       "days_in_stage": 9,
       "stage_name": "5. Certified Survey",
       "sa_water_ref": "H0193844",
@@ -2135,6 +2135,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-10T12:45:30.989893+09:30",
+  "last_updated": "2026-12-10T13:00:40.283330+09:30",
   "total": 98
 }
