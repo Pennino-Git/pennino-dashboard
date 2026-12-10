@@ -2720,10 +2720,10 @@
       ]
     },
     "18187249": {
-      "total": 2,
+      "total": 3,
       "overdue": 0,
       "due_today": 0,
-      "due_soon": 0,
+      "due_soon": 1,
       "tasks": [
         {
           "task_id": 207468322,
@@ -2742,6 +2742,15 @@
           "overdue": "",
           "due_today": false,
           "due_soon": ""
+        },
+        {
+          "task_id": 209168741,
+          "title": "Chase: D1067 Client \u2013 acceptance of certified plan",
+          "due_date": "2026-12-11",
+          "status": "NOT STARTED",
+          "overdue": false,
+          "due_today": false,
+          "due_soon": true
         }
       ]
     },
@@ -4211,6 +4220,23 @@
           "due_soon": ""
         }
       ]
+    },
+    "18476014": {
+      "total": 1,
+      "overdue": 0,
+      "due_today": 0,
+      "due_soon": 1,
+      "tasks": [
+        {
+          "task_id": 209168744,
+          "title": "Chase: K1036 Client \u2013 architect's plans for concept",
+          "due_date": "2026-12-11",
+          "status": "NOT STARTED",
+          "overdue": false,
+          "due_today": false,
+          "due_soon": true
+        }
+      ]
     }
   },
   "tasks_due_today": [],
@@ -4635,10 +4661,10 @@
     }
   ],
   "summary": {
-    "total_open": 388,
+    "total_open": 390,
     "total_overdue": 38,
     "total_due_today": 0,
-    "projects_with_tasks": 90
+    "projects_with_tasks": 91
   },
-  "last_updated": "2026-12-10T23:30:50.830252+09:30"
+  "last_updated": "2026-12-10T23:45:33.861075+09:30"
 }
