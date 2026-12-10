@@ -2722,8 +2722,8 @@
     "18187249": {
       "total": 3,
       "overdue": 0,
-      "due_today": 0,
-      "due_soon": 1,
+      "due_today": 1,
+      "due_soon": 0,
       "tasks": [
         {
           "task_id": 207468322,
@@ -2749,8 +2749,8 @@
           "due_date": "2026-12-11",
           "status": "NOT STARTED",
           "overdue": false,
-          "due_today": false,
-          "due_soon": true
+          "due_today": true,
+          "due_soon": false
         }
       ]
     },
@@ -4224,8 +4224,8 @@
     "18476014": {
       "total": 1,
       "overdue": 0,
-      "due_today": 0,
-      "due_soon": 1,
+      "due_today": 1,
+      "due_soon": 0,
       "tasks": [
         {
           "task_id": 209168744,
@@ -4233,13 +4233,36 @@
           "due_date": "2026-12-11",
           "status": "NOT STARTED",
           "overdue": false,
-          "due_today": false,
-          "due_soon": true
+          "due_today": true,
+          "due_soon": false
         }
       ]
     }
   },
-  "tasks_due_today": [],
+  "tasks_due_today": [
+    {
+      "task_id": 209168741,
+      "title": "Chase: D1067 Client \u2013 acceptance of certified plan",
+      "due_date": "2026-12-11",
+      "status": "NOT STARTED",
+      "overdue": false,
+      "due_today": true,
+      "due_soon": false,
+      "project_id": 18187249,
+      "project_name": "D1067 Eastern Pde TD1-2"
+    },
+    {
+      "task_id": 209168744,
+      "title": "Chase: K1036 Client \u2013 architect's plans for concept",
+      "due_date": "2026-12-11",
+      "status": "NOT STARTED",
+      "overdue": false,
+      "due_today": true,
+      "due_soon": false,
+      "project_id": 18476014,
+      "project_name": "K1036 - Buckley Cres TD1-3"
+    }
+  ],
   "tasks_overdue": [
     {
       "task_id": 178896318,
@@ -4663,8 +4686,8 @@
   "summary": {
     "total_open": 390,
     "total_overdue": 38,
-    "total_due_today": 0,
+    "total_due_today": 2,
     "projects_with_tasks": 91
   },
-  "last_updated": "2026-12-10T23:45:33.861075+09:30"
+  "last_updated": "2026-12-11T00:00:44.355298+09:30"
 }
