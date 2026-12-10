@@ -1,6 +1,24 @@
 {
   "changes": [
     {
+      "type": "stage_change",
+      "project_id": 18372992,
+      "project_name": "A1352 Gulf Pde TD1-3",
+      "tier": "T2",
+      "from": "2. PlanSA Lodgement",
+      "to": "3. Authority Assessment",
+      "timestamp": "2026-12-10T15:45:33.851720+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18393529,
+      "project_name": "F1147 Norongo St TD1-3",
+      "tier": "T2",
+      "from": "Authorities",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-10T15:45:33.851720+09:30"
+    },
+    {
       "type": "responsibility_change",
       "project_id": 18545731,
       "project_name": "P1090 - 72 Young Street Parkside Strata Amendment SP 5486",
@@ -1781,25 +1799,7 @@
       "from": "SA Water",
       "to": "Kate (Drafting)",
       "timestamp": "2026-11-21T15:45:32.091697+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18516458,
-      "project_name": "A1363 - Wanke Rd IDENT PEG",
-      "tier": "T1",
-      "from": "Send Plan to Client",
-      "to": "Invoice",
-      "timestamp": "2026-11-21T13:39:38.027941+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18474571,
-      "project_name": "C1068 - Broadacres Dr CONTOUR",
-      "tier": "T1",
-      "from": "Field Work Scheduled",
-      "to": "Invoice",
-      "timestamp": "2026-11-21T13:30:52.874307+09:30"
     }
   ],
-  "last_updated": "2026-12-10T15:30:49.478582+09:30"
+  "last_updated": "2026-12-10T15:45:33.851720+09:30"
 }

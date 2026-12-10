@@ -583,10 +583,10 @@
       "client": "Teegan  Bowley",
       "link": "https://crm.na1.insightly.com/details/project/18372992",
       "responsibility": "Authorities",
-      "days_in_stage": 134,
-      "stage_name": "2. PlanSA Lodgement",
+      "days_in_stage": 0,
+      "stage_name": "3. Authority Assessment",
       "sa_water_ref": "",
-      "stage_order": 2,
+      "stage_order": 3,
       "tags": [
         "alete_homes",
         "torrens_division"
@@ -1210,7 +1210,7 @@
       "address": "26 Norongo Street, O'Sullivan Beach SA 5166",
       "client": "Jake Ferraro",
       "link": "https://crm.na1.insightly.com/details/project/18393529",
-      "responsibility": "Authorities",
+      "responsibility": "DP (Damiano)",
       "days_in_stage": 6,
       "stage_name": "7. SCAP Application",
       "sa_water_ref": "H0194589",
@@ -2116,6 +2116,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-10T15:30:49.478582+09:30",
+  "last_updated": "2026-12-10T15:45:33.851720+09:30",
   "total": 97
 }
