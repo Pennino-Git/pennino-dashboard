@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18393529,
+      "project_name": "F1147 Norongo St TD1-3",
+      "tier": "T2",
+      "from": "DP (Damiano)",
+      "to": "TR (Tristan)",
+      "timestamp": "2026-12-11T09:00:43.384118+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 14754903,
       "project_name": "O1012 The Hind Marsh Estate TD 1 - 150",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "DP (Damiano)",
       "to": "Kate (Drafting)",
       "timestamp": "2026-11-26T16:15:30.183965+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18527920,
-      "project_name": "S1156 - M88 - Inspection Monitoring Point Setout",
-      "tier": "T3",
-      "from": "Field Work Scheduled",
-      "to": "Further Work Required",
-      "timestamp": "2026-11-26T15:30:52.736487+09:30"
     }
   ],
-  "last_updated": "2026-12-11T08:45:31.394304+09:30"
+  "last_updated": "2026-12-11T09:00:43.384118+09:30"
 }
