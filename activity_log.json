@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18545731,
+      "project_name": "P1090 - 72 Young Street Parkside Strata Amendment SP 5486",
+      "tier": "T2",
+      "from": "Drafting",
+      "to": "Prepare",
+      "timestamp": "2026-12-10T13:30:51.013666+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18273273,
       "project_name": "F1114 Blackham Cres TD1-3",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "Field Work Scheduled",
       "to": "Invoice",
       "timestamp": "2026-11-21T13:30:52.874307+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18474571,
-      "project_name": "C1068 - Broadacres Dr CONTOUR",
-      "tier": "T1",
-      "from": "TR (Tristan)",
-      "to": "AR (Alex)",
-      "timestamp": "2026-11-21T13:30:52.874307+09:30"
     }
   ],
-  "last_updated": "2026-12-10T13:15:37.023135+09:30"
+  "last_updated": "2026-12-10T13:30:51.013666+09:30"
 }
