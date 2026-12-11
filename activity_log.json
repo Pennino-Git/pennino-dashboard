@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18505750,
+      "project_name": "L1049 - Womma Elec Easement",
+      "tier": "T1",
+      "from": "Drafting",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-11T12:15:28.781604+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18393529,
       "project_name": "F1147 Norongo St TD1-3",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "SCAP/DAC",
       "to": "Client",
       "timestamp": "2026-11-27T14:45:29.145419+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18415275,
-      "project_name": "E1037 Eastern Pde CD1-7",
-      "tier": "T2",
-      "from": "DP (Damiano)",
-      "to": "Kate (Drafting)",
-      "timestamp": "2026-11-26T16:15:30.183965+09:30"
     }
   ],
-  "last_updated": "2026-12-11T12:00:41.006449+09:30"
+  "last_updated": "2026-12-11T12:15:28.781604+09:30"
 }

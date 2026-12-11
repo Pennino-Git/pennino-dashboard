@@ -213,7 +213,7 @@
       "address": "Lot 6000 Womma Road Andrews Farm",
       "client": "Louis Beinke",
       "link": "https://crm.na1.insightly.com/details/project/18505750",
-      "responsibility": "Drafting",
+      "responsibility": "DP (Damiano)",
       "days_in_stage": 9,
       "stage_name": "Prepare Plan",
       "sa_water_ref": "",
@@ -2116,6 +2116,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-11T12:00:41.006449+09:30",
+  "last_updated": "2026-12-11T12:15:28.781604+09:30",
   "total": 97
 }
