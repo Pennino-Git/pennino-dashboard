@@ -300,12 +300,16 @@ def main():
         address = ""
         sa_water = ""
         responsibility = ""
+        action_by = ""
+        waiting_on = ""
         for cf in p.get("CUSTOMFIELDS", []):
             fid = cf.get("FIELD_NAME", "")
             val = cf.get("FIELD_VALUE", "") or ""
             if fid == "PROJECT_FIELD_3": address = val
             elif fid == "PROJECT_FIELD_6": sa_water = val
             elif fid == "Current_Responsibility__c": responsibility = val
+            elif fid == "Action_By__c": action_by = val
+            elif fid == "Waiting_On__c": waiting_on = val
 
         if not responsibility:
             responsibility = STAGE_RESPONSIBILITY.get(stage_name, "")
@@ -382,6 +386,8 @@ def main():
             "client": client,
             "link": f"https://crm.na1.insightly.com/details/project/{project_id}",
             "responsibility": responsibility,
+            "action_by": action_by,
+            "waiting_on": waiting_on,
             "days_in_stage": days_in_stage,
             "stage_name": stage_name,
             "sa_water_ref": sa_water,

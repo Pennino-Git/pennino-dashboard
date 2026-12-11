@@ -360,7 +360,15 @@ async function loadBookings() {
 }
 function isFwStage(p) { const r = p.responsibility || ""; return /field work/i.test(p.stage_name || "") && !["Field Work","Client","Contractor"].includes(r); }
 function isFieldWork(p) { return (p.responsibility || "") === "Field Work" || isFwStage(p); }
-function rowResp(p) { return isFieldWork(p) ? "Field Work" : (p.responsibility || ""); }
+// Legacy single-column view: external next move first, otherwise the named
+// action owner. Current Responsibility became a workflow stage in Dec 2026.
+// Keep the raw responsibility value intact for all existing data consumers.
+function legacyResponsibility(p) {
+  if (!p.action_by) return p.responsibility || ""; // old snapshots remain usable
+  const queues = {Council:"Council/Authority", SCAP:"SCAP/DAC", "SA Water":"SA Water", LTO:"LTO", Client:"Client", Other:"Other"};
+  return queues[p.waiting_on] || p.action_by;
+}
+function rowResp(p) { return isFieldWork(p) ? "Field Work" : legacyResponsibility(p); }
 function fmtD(d) { const x = new Date(d + "T00:00:00"); return x.toLocaleDateString("en-AU", {day:"numeric", month:"short"}); }
 function openTaskTitles(p) { const td = TASK_BY_PROJECT[String(p.id)]; return (td && td.tasks) ? td.tasks.filter(t => (t.status||"") !== "COMPLETED").map(t => t.title || "") : []; }
 function fwNextPerson(p) { for (const t of openTaskTitles(p)) { const m = t.match(/return to\s+(.+?)\s+after field work/i); if (m) return m[1]; } return null; }
@@ -632,7 +640,7 @@ function renderListView(fp) {
         <td><span class="card-tier ${p.tier}" style="font-size:11px">${p.tier}</span></td>
         <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${p.address||''}">${p.address || "-"}</td>
         <td>${p.stage_name}</td>
-        <td>${respLabel(p.responsibility || "")}</td>
+        <td>${respLabel(legacyResponsibility(p))}</td>
         <td>${daysHtml}</td>
         <td style="color:#38bdf8">${p.client || "-"}</td>
         <td>${badges}</td>
