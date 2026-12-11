@@ -2712,8 +2712,8 @@
     },
     "18187249": {
       "total": 3,
-      "overdue": 0,
-      "due_today": 1,
+      "overdue": 1,
+      "due_today": 0,
       "due_soon": 0,
       "tasks": [
         {
@@ -2739,8 +2739,8 @@
           "title": "Chase: D1067 Client \u2013 acceptance of certified plan",
           "due_date": "2026-12-11",
           "status": "NOT STARTED",
-          "overdue": false,
-          "due_today": true,
+          "overdue": true,
+          "due_today": false,
           "due_soon": false
         }
       ]
@@ -4214,8 +4214,8 @@
     },
     "18476014": {
       "total": 1,
-      "overdue": 0,
-      "due_today": 1,
+      "overdue": 1,
+      "due_today": 0,
       "due_soon": 0,
       "tasks": [
         {
@@ -4223,37 +4223,14 @@
           "title": "Chase: K1036 Client \u2013 architect's plans for concept",
           "due_date": "2026-12-11",
           "status": "NOT STARTED",
-          "overdue": false,
-          "due_today": true,
+          "overdue": true,
+          "due_today": false,
           "due_soon": false
         }
       ]
     }
   },
-  "tasks_due_today": [
-    {
-      "task_id": 209168741,
-      "title": "Chase: D1067 Client \u2013 acceptance of certified plan",
-      "due_date": "2026-12-11",
-      "status": "NOT STARTED",
-      "overdue": false,
-      "due_today": true,
-      "due_soon": false,
-      "project_id": 18187249,
-      "project_name": "D1067 Eastern Pde TD1-2"
-    },
-    {
-      "task_id": 209168744,
-      "title": "Chase: K1036 Client \u2013 architect's plans for concept",
-      "due_date": "2026-12-11",
-      "status": "NOT STARTED",
-      "overdue": false,
-      "due_today": true,
-      "due_soon": false,
-      "project_id": 18476014,
-      "project_name": "K1036 - Buckley Cres TD1-3"
-    }
-  ],
+  "tasks_due_today": [],
   "tasks_overdue": [
     {
       "task_id": 178896318,
@@ -4672,13 +4649,35 @@
       "due_soon": false,
       "project_id": 18252749,
       "project_name": "F1113 Amundsen Dr TD1-4"
+    },
+    {
+      "task_id": 209168741,
+      "title": "Chase: D1067 Client \u2013 acceptance of certified plan",
+      "due_date": "2026-12-11",
+      "status": "NOT STARTED",
+      "overdue": true,
+      "due_today": false,
+      "due_soon": false,
+      "project_id": 18187249,
+      "project_name": "D1067 Eastern Pde TD1-2"
+    },
+    {
+      "task_id": 209168744,
+      "title": "Chase: K1036 Client \u2013 architect's plans for concept",
+      "due_date": "2026-12-11",
+      "status": "NOT STARTED",
+      "overdue": true,
+      "due_today": false,
+      "due_soon": false,
+      "project_id": 18476014,
+      "project_name": "K1036 - Buckley Cres TD1-3"
     }
   ],
   "summary": {
     "total_open": 389,
-    "total_overdue": 38,
-    "total_due_today": 2,
+    "total_overdue": 40,
+    "total_due_today": 0,
     "projects_with_tasks": 91
   },
-  "last_updated": "2026-12-11T23:45:34.507729+09:30"
+  "last_updated": "2026-12-12T00:00:56.814611+09:30"
 }
