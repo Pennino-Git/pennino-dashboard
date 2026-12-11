@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18393529,
+      "project_name": "F1147 Norongo St TD1-3",
+      "tier": "T2",
+      "from": "TR (Tristan)",
+      "to": "SA Water",
+      "timestamp": "2026-12-11T13:13:54.032219+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18505750,
       "project_name": "L1049 - Womma Elec Easement",
       "tier": "T1",
@@ -1790,16 +1799,7 @@
       "from": "Kate (Drafting)",
       "to": "LTO",
       "timestamp": "2026-11-30T10:45:37.990264+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18273554,
-      "project_name": "S1148 Elizabeth Rd TD1-3",
-      "tier": "T2",
-      "from": "SCAP/DAC",
-      "to": "Client",
-      "timestamp": "2026-11-27T14:45:29.145419+09:30"
     }
   ],
-  "last_updated": "2026-12-11T13:00:43.392697+09:30"
+  "last_updated": "2026-12-11T13:13:54.032219+09:30"
 }
