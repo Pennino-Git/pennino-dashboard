@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 17956195,
+      "project_name": "A1336 The Parade TD1-2",
+      "tier": "T2",
+      "from": "Handover/QA",
+      "to": "Client",
+      "timestamp": "2026-12-11T14:15:30.441901+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18393529,
       "project_name": "F1147 Norongo St TD1-3",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "AR (Alex)",
       "to": "DP (Damiano)",
       "timestamp": "2026-11-30T10:45:37.990264+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18483048,
-      "project_name": "R1037 - Angle Vale Lease Plan",
-      "tier": "T1",
-      "from": "Kate (Drafting)",
-      "to": "LTO",
-      "timestamp": "2026-11-30T10:45:37.990264+09:30"
     }
   ],
-  "last_updated": "2026-12-11T14:00:44.485313+09:30"
+  "last_updated": "2026-12-11T14:15:30.441901+09:30"
 }
