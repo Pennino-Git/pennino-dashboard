@@ -512,7 +512,7 @@
       "address": "28 Fife Street, Klemzig SA 5087",
       "client": "Teegan  Bowley",
       "link": "https://crm.na1.insightly.com/details/project/17278348",
-      "responsibility": "Authorities",
+      "responsibility": "Client",
       "action_by": "AR (Alex)",
       "waiting_on": "SCAP",
       "days_in_stage": 7,
@@ -2310,6 +2310,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-11T15:15:34.401280+09:30",
+  "last_updated": "2026-12-11T15:30:49.520668+09:30",
   "total": 97
 }
