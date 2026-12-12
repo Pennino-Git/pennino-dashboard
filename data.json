@@ -76,7 +76,7 @@
       "client": "Piotr Rzad",
       "link": "https://crm.na1.insightly.com/details/project/18533079",
       "responsibility": "Handover/QA",
-      "action_by": "AR (Alex)",
+      "action_by": "DP (Damiano)",
       "waiting_on": "P&A",
       "days_in_stage": 19,
       "stage_name": "Prepare Project",
@@ -2310,6 +2310,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-12T09:15:30.242280+09:30",
+  "last_updated": "2026-12-12T09:30:52.028554+09:30",
   "total": 97
 }
