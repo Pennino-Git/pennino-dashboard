@@ -212,7 +212,7 @@
       "address": "7 Holmes Ave, Redwood Park SA 5097, Australia",
       "client": "Marco Laudato",
       "link": "https://crm.na1.insightly.com/details/project/18489026",
-      "responsibility": "Field",
+      "responsibility": "Invoicing",
       "action_by": "DP (Damiano)",
       "waiting_on": "P&A",
       "days_in_stage": 61,
@@ -2161,7 +2161,7 @@
       "address": "51 Langham Pl, Port Adelaide SA 5015, Australia",
       "client": "Ashley Matthews",
       "link": "https://crm.na1.insightly.com/details/project/18540152",
-      "responsibility": "Handover/QA",
+      "responsibility": "Drafting",
       "action_by": "DP (Damiano)",
       "waiting_on": "P&A",
       "days_in_stage": 10,
@@ -2310,6 +2310,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-12T14:15:31.262210+09:30",
+  "last_updated": "2026-12-12T14:30:49.621806+09:30",
   "total": 97
 }
