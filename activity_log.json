@@ -2,6 +2,105 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 13466164,
+      "project_name": "F1063 Araluen St TD1-2",
+      "tier": "T2",
+      "from": "SCAP/DAC",
+      "to": "Authorities",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 15663404,
+      "project_name": "A1255 Balmoral Rd TD1-2",
+      "tier": "T2",
+      "from": "FINAL STAGE",
+      "to": "5. Certified Survey",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 15663404,
+      "project_name": "A1255 Balmoral Rd TD1-2",
+      "tier": "T2",
+      "from": "Waiting on client",
+      "to": "Authorities",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 17210169,
+      "project_name": "M1065 Pederick Rd REALIGNMENT",
+      "tier": "T2",
+      "from": "Authority Reviews Application",
+      "to": "3. Authority Assessment",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17900271,
+      "project_name": "A1335 Mitchel Dr TD1-3",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Drafting",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 17956195,
+      "project_name": "A1336 The Parade TD1-2",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Drafting",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18133721,
+      "project_name": "C1063 Innovation Dr CD1-5",
+      "tier": "T2",
+      "from": "Client",
+      "to": "Authorities",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18273273,
+      "project_name": "F1114 Blackham Cres TD1-3",
+      "tier": "T2",
+      "from": "TR (Tristan)",
+      "to": "Field",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18377245,
+      "project_name": "F1146 Oakridge Rise TD1-4",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Authorities",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18393529,
+      "project_name": "F1147 Norongo St TD1-3",
+      "tier": "T2",
+      "from": "SA Water",
+      "to": "Authorities",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18545731,
+      "project_name": "P1090 - 72 Young Street Parkside Strata Amendment SP 5486",
+      "tier": "T2",
+      "from": "Prepare",
+      "to": "Drafting",
+      "timestamp": "2026-12-12T11:15:29.330507+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 17278348,
       "project_name": "A1309 Fife St CD1-8",
       "tier": "T2",
@@ -1700,106 +1799,7 @@
       "from": "3. Authority Assessment",
       "to": "4. Conditions & Compliance",
       "timestamp": "2026-12-01T15:15:32.804098+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 13466164,
-      "project_name": "F1063 Araluen St TD1-2",
-      "tier": "T2",
-      "from": "6 Land Division Certificate Lodged with PlanSA",
-      "to": "7. SCAP Application",
-      "timestamp": "2026-12-01T12:30:59.686022+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 13466164,
-      "project_name": "F1063 Araluen St TD1-2",
-      "tier": "T2",
-      "from": "Kate (Drafting)",
-      "to": "SCAP/DAC",
-      "timestamp": "2026-12-01T12:30:59.686022+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18475733,
-      "project_name": "A1359 - Rickaby St TD1-4",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-11-30T18:45:33.855485+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18529350,
-      "project_name": "T1342 - Daringa Street Pot Pickup",
-      "tier": "T1",
-      "from": "Prepare Plan",
-      "to": "Invoice",
-      "timestamp": "2026-11-30T15:45:30.650113+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18506998,
-      "project_name": "T1340 - ANDREWS RD POTS",
-      "tier": "T3",
-      "from": "Plan Drawing & Check",
-      "to": "Invoice & Close",
-      "timestamp": "2026-11-30T15:15:30.975134+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18529350,
-      "project_name": "T1342 - Daringa Street Pot Pickup",
-      "tier": "T1",
-      "from": "Field Work Scheduled",
-      "to": "Prepare Plan",
-      "timestamp": "2026-11-30T15:15:30.975134+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 17700505,
-      "project_name": "A1324 Euston Ave CD1-7",
-      "tier": "T2",
-      "from": "5. Certified Survey",
-      "to": "4. Conditions & Compliance",
-      "timestamp": "2026-11-30T13:00:41.291326+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 17700505,
-      "project_name": "A1324 Euston Ave CD1-7",
-      "tier": "T2",
-      "from": "4. Conditions & Compliance",
-      "to": "5. Certified Survey",
-      "timestamp": "2026-11-30T12:45:30.637392+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18273554,
-      "project_name": "S1148 Elizabeth Rd TD1-3",
-      "tier": "T2",
-      "from": "5. Certified Survey",
-      "to": "7. SCAP Application",
-      "timestamp": "2026-11-30T12:30:48.992498+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18273554,
-      "project_name": "S1148 Elizabeth Rd TD1-3",
-      "tier": "T2",
-      "from": "Client",
-      "to": "SCAP/DAC",
-      "timestamp": "2026-11-30T12:30:48.992498+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18506998,
-      "project_name": "T1340 - ANDREWS RD POTS",
-      "tier": "T3",
-      "from": "Field Work Scheduled",
-      "to": "Plan Drawing & Check",
-      "timestamp": "2026-11-30T11:45:30.964804+09:30"
     }
   ],
-  "last_updated": "2026-12-12T11:00:49.484099+09:30"
+  "last_updated": "2026-12-12T11:15:29.330507+09:30"
 }

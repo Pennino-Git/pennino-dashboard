@@ -1499,10 +1499,10 @@
       ]
     },
     "18214852": {
-      "total": 1,
+      "total": 2,
       "overdue": 0,
       "due_today": 0,
-      "due_soon": 0,
+      "due_soon": 1,
       "tasks": [
         {
           "task_id": 205381395,
@@ -1512,6 +1512,15 @@
           "overdue": "",
           "due_today": false,
           "due_soon": ""
+        },
+        {
+          "task_id": 209199125,
+          "title": "Chase: L1041 Client \u2013 concept plan acceptance",
+          "due_date": "2026-12-19",
+          "status": "NOT STARTED",
+          "overdue": false,
+          "due_today": false,
+          "due_soon": true
         }
       ]
     },
@@ -4228,6 +4237,23 @@
           "due_soon": false
         }
       ]
+    },
+    "17210169": {
+      "total": 1,
+      "overdue": 0,
+      "due_today": 0,
+      "due_soon": 1,
+      "tasks": [
+        {
+          "task_id": 209199126,
+          "title": "Chase: M1065 Client \u2013 RFI response",
+          "due_date": "2026-12-19",
+          "status": "NOT STARTED",
+          "overdue": false,
+          "due_today": false,
+          "due_soon": true
+        }
+      ]
     }
   },
   "tasks_due_today": [],
@@ -4674,10 +4700,10 @@
     }
   ],
   "summary": {
-    "total_open": 389,
+    "total_open": 391,
     "total_overdue": 40,
     "total_due_today": 0,
-    "projects_with_tasks": 91
+    "projects_with_tasks": 92
   },
-  "last_updated": "2026-12-12T11:00:49.484099+09:30"
+  "last_updated": "2026-12-12T11:15:29.330507+09:30"
 }
