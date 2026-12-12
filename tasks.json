@@ -4019,23 +4019,6 @@
         }
       ]
     },
-    "18530668": {
-      "total": 1,
-      "overdue": 0,
-      "due_today": 0,
-      "due_soon": 0,
-      "tasks": [
-        {
-          "task_id": 209052260,
-          "title": "Field work completed",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        }
-      ]
-    },
     "18393529": {
       "total": 3,
       "overdue": 0,
@@ -4709,10 +4692,10 @@
     }
   ],
   "summary": {
-    "total_open": 392,
+    "total_open": 391,
     "total_overdue": 40,
     "total_due_today": 0,
-    "projects_with_tasks": 92
+    "projects_with_tasks": 91
   },
-  "last_updated": "2026-12-12T14:00:42.366104+09:30"
+  "last_updated": "2026-12-12T14:15:31.262210+09:30"
 }
