@@ -21,11 +21,12 @@
       "insightly_id": "17708499",
       "location": "66 AURICCHIO AV ST MARYS SA 5042",
       "authority": "City of Mitcham",
-      "due_date": "2026-06-17",
-      "status": "pending",
+      "due_date": null,
+      "status": "authority_hold",
       "type": "RFI",
-      "description": "The City of Mitcham has issued a Further Information Request for application 25029522, a Torrens title land division creating 2 allotments at 66 Auricchio Ave St Marys. The application is currently on hold at the applicant's request. The RFI response is due by 17 June 2026, and the relevant authority must also be contacted to take the consent off hold.",
-      "due_date_iso": "2026-06-17"
+      "description": "Current portal confirms assessment on applicant-requested hold; historical17Jun2026 RFI remains Pending Applicant Response. Dated24Nov interpretation: client/dwelling information prerequisite and Jake’s scope; not a new overdue escalation. Expired11Nov suppression was not renewed.",
+      "historical_due_date": "2026-06-17",
+      "due_date_iso": null
     },
     {
       "app_id": "25008390",
@@ -107,6 +108,6 @@
       "due_date_iso": "2027-03-12"
     }
   ],
-  "last_updated": "2026-12-13T19:46:49.758Z",
+  "last_updated": "2026-12-13T19:47:50.215Z",
   "total": 8
 }
