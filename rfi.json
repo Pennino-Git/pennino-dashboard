@@ -50,8 +50,8 @@
       "due_date": null,
       "status": "responded_pending_authority",
       "type": "RFI",
-      "description": "Alex9Dec reports client response documents sent directly to Council Planner. Portal11Dec still No Response against historic30Nov deadline, no new document. External receipt/acceptance remains unverified.",
-      "historical_due_date": "2026-11-30",
+      "description": "Planner acknowledgement independently inspected: Alex’s8Dec response received; planner11Dec said he would reissue/upload on Pennino’s behalf and portal notifications may be ignored. Register now has11Dec reissued request due17Mar2027 and response11Dec(Pending). Open-space asset-upgrade proposal remains unagreed; historical reuploaded PDF has stale2026 date.",
+      "historical_due_date": "2027-03-17",
       "due_date_iso": null
     },
     {
@@ -94,20 +94,6 @@
       "due_date_iso": null
     },
     {
-      "app_id": "26037896",
-      "project_ref": "M1071",
-      "project_name": "M1071 - Paxton St TD1-2",
-      "insightly_id": "18487253",
-      "location": "46 PAXTON ST WILLASTON SA 5118",
-      "authority": "Town of Gawler",
-      "due_date": null,
-      "status": "responded_pending_authority",
-      "type": "Mandatory Docs",
-      "description": "4Dec mandatory response remains Responded; Checking Submission, no applicant action.",
-      "historical_due_date": null,
-      "due_date_iso": null
-    },
-    {
       "app_id": "26020820",
       "project_ref": "F1114",
       "project_name": "F1114 Blackham Cres TD1-3",
@@ -121,6 +107,6 @@
       "due_date_iso": "2027-03-12"
     }
   ],
-  "last_updated": "2026-12-10T19:41:46.936Z",
-  "total": 9
+  "last_updated": "2026-12-13T19:46:49.758Z",
+  "total": 8
 }
