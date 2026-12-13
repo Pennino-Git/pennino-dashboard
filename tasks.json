@@ -660,10 +660,10 @@
       ]
     },
     "17278348": {
-      "total": 4,
+      "total": 3,
       "overdue": 1,
       "due_today": 0,
-      "due_soon": 1,
+      "due_soon": 0,
       "tasks": [
         {
           "task_id": 197665090,
@@ -691,15 +691,6 @@
           "overdue": "",
           "due_today": false,
           "due_soon": ""
-        },
-        {
-          "task_id": 209199438,
-          "title": "Chase: A1309 Client \u2013 Open Space invocie sent to client",
-          "due_date": "2026-12-18",
-          "status": "NOT STARTED",
-          "overdue": false,
-          "due_today": false,
-          "due_soon": true
         }
       ]
     },
@@ -4608,10 +4599,10 @@
     }
   ],
   "summary": {
-    "total_open": 385,
+    "total_open": 384,
     "total_overdue": 38,
     "total_due_today": 0,
     "projects_with_tasks": 90
   },
-  "last_updated": "2026-12-14T09:00:43.886771+09:30"
+  "last_updated": "2026-12-14T09:15:29.899074+09:30"
 }
