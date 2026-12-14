@@ -2,6 +2,15 @@
   "changes": [
     {
       "type": "responsibility_change",
+      "project_id": 18308881,
+      "project_name": "L1042 Grand Junction Rd REALIGNMENT",
+      "tier": "T2",
+      "from": "Calcs",
+      "to": "Handover/QA",
+      "timestamp": "2026-12-14T14:00:43.952054+09:30"
+    },
+    {
+      "type": "responsibility_change",
       "project_id": 18393529,
       "project_name": "F1147 Norongo St TD1-3",
       "tier": "T2",
@@ -1790,16 +1799,7 @@
       "from": "Council/Authority",
       "to": "Client",
       "timestamp": "2026-12-02T09:30:54.788707+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18449737,
-      "project_name": "L1045 30 Redwood Dr TD1-2",
-      "tier": "T2",
-      "from": "Council/Authority",
-      "to": "Client",
-      "timestamp": "2026-12-02T09:30:54.788707+09:30"
     }
   ],
-  "last_updated": "2026-12-14T13:45:38.822764+09:30"
+  "last_updated": "2026-12-14T14:00:43.952054+09:30"
 }

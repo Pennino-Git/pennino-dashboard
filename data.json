@@ -1540,8 +1540,8 @@
       "address": "846 & 848 Grand Junction Road, Gilles Plains SA 5086",
       "client": "Louis Beinke",
       "link": "https://crm.na1.insightly.com/details/project/18308881",
-      "responsibility": "Calcs",
-      "action_by": "TR (Tristan)",
+      "responsibility": "Handover/QA",
+      "action_by": "DP (Damiano)",
       "waiting_on": "P&A",
       "days_in_stage": 26,
       "stage_name": "3. Authority Assessment",
@@ -2331,6 +2331,6 @@
       "lng": 138.5369999
     }
   ],
-  "last_updated": "2026-12-14T13:45:38.822764+09:30",
+  "last_updated": "2026-12-14T14:00:43.952054+09:30",
   "total": 98
 }
