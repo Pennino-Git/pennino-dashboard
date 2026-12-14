@@ -460,27 +460,6 @@
       "lng": 138.6018763
     },
     {
-      "id": 18459045,
-      "name": "Z1075 - 10&11 Kindale Ct Contour",
-      "tier": "T1",
-      "status": "IN PROGRESS",
-      "address": "10 & 11 Kindale Ct, Pooraka SA 5095, Australia",
-      "client": "Andrew Zummo",
-      "link": "https://crm.na1.insightly.com/details/project/18459045",
-      "responsibility": "AR (Alex)",
-      "action_by": "DP (Damiano)",
-      "waiting_on": "P&A",
-      "days_in_stage": 0,
-      "stage_name": "Send Plan to Client",
-      "sa_water_ref": "",
-      "stage_order": 4,
-      "tags": [],
-      "needs_fieldwork": false,
-      "is_premium": false,
-      "lat": -34.8123058,
-      "lng": 138.6332125
-    },
-    {
       "id": 15663404,
       "name": "A1255 Balmoral Rd TD1-2",
       "tier": "T2",
@@ -2352,6 +2331,6 @@
       "lng": 138.5369999
     }
   ],
-  "last_updated": "2026-12-14T13:30:55.855004+09:30",
-  "total": 99
+  "last_updated": "2026-12-14T13:45:38.822764+09:30",
+  "total": 98
 }
