@@ -3923,29 +3923,11 @@
       ]
     },
     "18393529": {
-      "total": 3,
+      "total": 1,
       "overdue": 0,
       "due_today": 0,
       "due_soon": 0,
       "tasks": [
-        {
-          "task_id": 209073815,
-          "title": "Open Space invoice received & Sent to Client",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 209073816,
-          "title": "Open Space invoice paid",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
         {
           "task_id": 209073817,
           "title": "Issue Final PAA Invoice",
@@ -4652,10 +4634,10 @@
     }
   ],
   "summary": {
-    "total_open": 389,
+    "total_open": 387,
     "total_overdue": 38,
     "total_due_today": 0,
     "projects_with_tasks": 91
   },
-  "last_updated": "2026-12-14T14:45:38.612143+09:30"
+  "last_updated": "2026-12-14T15:00:42.230702+09:30"
 }
