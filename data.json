@@ -539,7 +539,7 @@
       "link": "https://crm.na1.insightly.com/details/project/17539782",
       "responsibility": "Handover/QA",
       "action_by": "DP (Damiano)",
-      "waiting_on": "Client",
+      "waiting_on": "P&A",
       "days_in_stage": 47,
       "stage_name": "5. Certified Survey",
       "sa_water_ref": "H0189504",
@@ -2310,6 +2310,6 @@
       "lng": 138.6090662
     }
   ],
-  "last_updated": "2026-12-14T10:15:31.477095+09:30",
+  "last_updated": "2026-12-14T10:30:51.061977+09:30",
   "total": 97
 }
