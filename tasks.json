@@ -2958,7 +2958,7 @@
       ]
     },
     "18308881": {
-      "total": 4,
+      "total": 3,
       "overdue": 1,
       "due_today": 0,
       "due_soon": 1,
@@ -2971,15 +2971,6 @@
           "overdue": true,
           "due_today": false,
           "due_soon": false
-        },
-        {
-          "task_id": 208794181,
-          "title": "SA Water connection request submitted (May Require Pegging)",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
         },
         {
           "task_id": 208794182,
@@ -4634,10 +4625,10 @@
     }
   ],
   "summary": {
-    "total_open": 387,
+    "total_open": 386,
     "total_overdue": 38,
     "total_due_today": 0,
     "projects_with_tasks": 91
   },
-  "last_updated": "2026-12-15T10:30:49.447929+09:30"
+  "last_updated": "2026-12-15T10:45:31.744422+09:30"
 }

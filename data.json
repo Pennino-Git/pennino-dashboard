@@ -1520,7 +1520,7 @@
       "client": "Louis Beinke",
       "link": "https://crm.na1.insightly.com/details/project/18308881",
       "responsibility": "Handover/QA",
-      "action_by": "DP (Damiano)",
+      "action_by": "Kate (Drafting)",
       "waiting_on": "P&A",
       "days_in_stage": 27,
       "stage_name": "3. Authority Assessment",
@@ -2310,6 +2310,6 @@
       "lng": 138.5369999
     }
   ],
-  "last_updated": "2026-12-15T10:30:49.447929+09:30",
+  "last_updated": "2026-12-15T10:45:31.744422+09:30",
   "total": 97
 }
