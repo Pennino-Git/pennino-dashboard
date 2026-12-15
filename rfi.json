@@ -10,7 +10,7 @@
       "due_date": null,
       "status": "authority_hold",
       "type": "RFI",
-      "description": "Portal11Dec independently confirms Assessment on hold (applicant request), paused actions and authority-contact-to-resume action requested24Aug. Alex9Dec reports PlanSA-side hold requested21Aug. Historic Unley25Aug/Highways23Nov request dates remain; no granted extension, answered RFI or resumption date evidenced.",
+      "description": "Assessment remains on applicant hold with paused actions; historical Unley25Aug/Highways23Nov requests unchanged. No replacement deadline/resumption evidenced.",
       "historical_due_date": "2026-11-23",
       "due_date_iso": null
     },
@@ -51,7 +51,7 @@
       "due_date": null,
       "status": "responded_pending_authority",
       "type": "RFI",
-      "description": "Planner acknowledgement independently inspected: Alex’s8Dec response received; planner11Dec said he would reissue/upload on Pennino’s behalf and portal notifications may be ignored. Register now has11Dec reissued request due17Mar2027 and response11Dec(Pending). Open-space asset-upgrade proposal remains unagreed; historical reuploaded PDF has stale2026 date.",
+      "description": "Reissued11Dec request remains due17Mar2027 with response11Dec(Pending). Alex15Dec confirms Council reinstated RFI solely so planner can upload on Pennino’s behalf. No new document or requirement; acceptance/outcome pending.",
       "historical_due_date": "2027-03-17",
       "due_date_iso": null
     },
@@ -65,7 +65,7 @@
       "due_date": "2027-04-30",
       "status": "pending",
       "type": "RFI",
-      "description": "Extension independently verified by authority letter dated 9 Dec and live request register: deadline now 30 Apr 2027. Former 23 Dec deadline superseded.",
+      "description": "Live request register reconfirms30Apr2027 extension; client acoustic preparation continues.",
       "due_date_iso": "2027-04-30"
     },
     {
@@ -78,7 +78,7 @@
       "due_date": "2027-02-10",
       "status": "pending",
       "type": "RFI",
-      "description": "Adelaide Plains RFI unchanged; due10Feb2027. Alex9Dec reports no immediate action.",
+      "description": "Adelaide Plains request unchanged, due10Feb2027. Alex reports no immediate action.",
       "due_date_iso": "2027-02-10"
     },
     {
@@ -104,10 +104,10 @@
       "due_date": "2027-03-12",
       "status": "pending",
       "type": "RFI",
-      "description": "Playford RFI unchanged; due12Mar2027. Alex9Dec reports no immediate action.",
+      "description": "Playford request unchanged, due12Mar2027. Alex reports no immediate action.",
       "due_date_iso": "2027-03-12"
     }
   ],
-  "last_updated": "2026-12-13T19:47:50.215Z",
+  "last_updated": "2026-12-15T19:39:43.509Z",
   "total": 8
 }
