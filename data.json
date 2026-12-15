@@ -247,30 +247,6 @@
       "lng": 138.511017
     },
     {
-      "id": 18483048,
-      "name": "R1037 - Angle Vale Lease Plan",
-      "tier": "T1",
-      "status": "IN PROGRESS",
-      "address": "466 Curtis Rd, Angle Vale SA 5117, Australia",
-      "client": "Modi Rajapakshe",
-      "link": "https://crm.na1.insightly.com/details/project/18483048",
-      "responsibility": "Authorities",
-      "action_by": "AR (Alex)",
-      "waiting_on": "LTO",
-      "days_in_stage": 61,
-      "stage_name": "Prepare Plan",
-      "sa_water_ref": "",
-      "stage_order": 3,
-      "tags": [
-        "lease",
-        "tier1"
-      ],
-      "needs_fieldwork": false,
-      "is_premium": false,
-      "lat": -34.6599665,
-      "lng": 138.6516054
-    },
-    {
       "id": 18530668,
       "name": "R1038 - Mooringe Ave CONTOUR",
       "tier": "T1",
@@ -2310,6 +2286,6 @@
       "lng": 138.5369999
     }
   ],
-  "last_updated": "2026-12-15T13:15:34.778802+09:30",
-  "total": 97
+  "last_updated": "2026-12-15T13:30:53.145352+09:30",
+  "total": 96
 }

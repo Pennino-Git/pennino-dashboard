@@ -3115,41 +3115,6 @@
         }
       ]
     },
-    "18483048": {
-      "total": 3,
-      "overdue": 2,
-      "due_today": 0,
-      "due_soon": 0,
-      "tasks": [
-        {
-          "task_id": 208202696,
-          "title": "Final plan signed off",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        },
-        {
-          "task_id": 208837565,
-          "title": "DPL Approval?",
-          "due_date": "2026-11-26",
-          "status": "NOT STARTED",
-          "overdue": true,
-          "due_today": false,
-          "due_soon": false
-        },
-        {
-          "task_id": 208837567,
-          "title": "Notify client that it's been lodged",
-          "due_date": "2026-11-21",
-          "status": "NOT STARTED",
-          "overdue": true,
-          "due_today": false,
-          "due_soon": false
-        }
-      ]
-    },
     "18505444": {
       "total": 5,
       "overdue": 0,
@@ -4545,28 +4510,6 @@
       "project_name": "M1069 Pederick Rd CD1-5"
     },
     {
-      "task_id": 208837565,
-      "title": "DPL Approval?",
-      "due_date": "2026-11-26",
-      "status": "NOT STARTED",
-      "overdue": true,
-      "due_today": false,
-      "due_soon": false,
-      "project_id": 18483048,
-      "project_name": "R1037 - Angle Vale Lease Plan"
-    },
-    {
-      "task_id": 208837567,
-      "title": "Notify client that it's been lodged",
-      "due_date": "2026-11-21",
-      "status": "NOT STARTED",
-      "overdue": true,
-      "due_today": false,
-      "due_soon": false,
-      "project_id": 18483048,
-      "project_name": "R1037 - Angle Vale Lease Plan"
-    },
-    {
       "task_id": 208917204,
       "title": "SA Water responded?",
       "due_date": "2026-11-27",
@@ -4634,10 +4577,10 @@
     }
   ],
   "summary": {
-    "total_open": 387,
-    "total_overdue": 38,
+    "total_open": 384,
+    "total_overdue": 36,
     "total_due_today": 0,
-    "projects_with_tasks": 91
+    "projects_with_tasks": 90
   },
-  "last_updated": "2026-12-15T13:15:34.778802+09:30"
+  "last_updated": "2026-12-15T13:30:53.145352+09:30"
 }
