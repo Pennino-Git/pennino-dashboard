@@ -1230,7 +1230,7 @@
       "address": "57 Oakridge Rise, Huntfield Heights SA 5163",
       "client": "Jake Ferraro",
       "link": "https://crm.na1.insightly.com/details/project/18377245",
-      "responsibility": "Authorities",
+      "responsibility": "Client",
       "action_by": "AR (Alex)",
       "waiting_on": "Client",
       "days_in_stage": 65,
@@ -2265,6 +2265,6 @@
       "lng": 138.5369999
     }
   ],
-  "last_updated": "2026-12-16T12:45:33.018776+09:30",
+  "last_updated": "2026-12-16T13:00:42.661725+09:30",
   "total": 95
 }
