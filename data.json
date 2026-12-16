@@ -275,8 +275,8 @@
       "address": "151 Angle Vale Road, Angle Vale SA 5117",
       "client": "Dave Stockbridge",
       "link": "https://crm.na1.insightly.com/details/project/18227807",
-      "responsibility": "Drafting",
-      "action_by": "TR (Tristan)",
+      "responsibility": "Handover/QA",
+      "action_by": "DP (Damiano)",
       "waiting_on": "P&A",
       "days_in_stage": 22,
       "stage_name": "Prepare Plan",
@@ -2265,6 +2265,6 @@
       "lng": 138.5369999
     }
   ],
-  "last_updated": "2026-12-16T10:15:31.165122+09:30",
+  "last_updated": "2026-12-16T10:30:51.850045+09:30",
   "total": 95
 }
