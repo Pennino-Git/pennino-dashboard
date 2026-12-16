@@ -369,21 +369,9 @@
       "id": "692e5b4696fafb5a3e465256",
       "name": "T1313 Kinkaid Ave DETAIL SURVEY"
     },
-    "T1314": {
-      "id": "696ebe6b5dd6c5510b8c08f4",
-      "name": "T1314 Horricks Hwy TIER3"
-    },
-    "T1315": {
-      "id": "6972f4736f9fa26892f52a49",
-      "name": "T1315 Blyth Pot Holing TIER3"
-    },
     "T1318": {
       "id": "6993fd5279ebd2663deb2058",
       "name": "T1318 Innovation Dr CD1-4"
-    },
-    "T1341": {
-      "id": "6aec214566eae7bf7c1719a8",
-      "name": "T1341 BLOCK E NORTH TCE POTS"
     },
     "T1343": {
       "id": "6b1f4b46a2f2408a473d2895",
@@ -392,6 +380,10 @@
     "T1344": {
       "id": "6b1f4c60a2f2408a47408290",
       "name": "T1344 Rushworth Ave Brooklyn Park Pot Pickup"
+    },
+    "T1345": {
+      "id": "6b22150c29260374615ee82d",
+      "name": "T1345 ATHOL PARK HDD"
     },
     "V1019": {
       "id": "6a87ecb3edaf82b700649cfa",
@@ -438,6 +430,6 @@
       "name": "Z1072 Frederick St IDENT"
     }
   },
-  "total": 109,
-  "last_updated": "2026-12-16T14:00:48.023612+09:30"
+  "total": 107,
+  "last_updated": "2026-12-16T14:15:36.568822+09:30"
 }

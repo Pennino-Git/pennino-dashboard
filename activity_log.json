@@ -1,6 +1,33 @@
 {
   "changes": [
     {
+      "type": "stage_change",
+      "project_id": 18273554,
+      "project_name": "S1148 Elizabeth Rd TD1-3",
+      "tier": "T2",
+      "from": "9. LTO Lodgement",
+      "to": "10. LTO Approval",
+      "timestamp": "2026-12-16T14:15:36.568822+09:30"
+    },
+    {
+      "type": "stage_change",
+      "project_id": 18550249,
+      "project_name": "B1145 - 23 Persic Street Largs North Ident and Contour",
+      "tier": "T1",
+      "from": "Prepare Project",
+      "to": "Field Work Scheduled",
+      "timestamp": "2026-12-16T14:15:36.568822+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18550249,
+      "project_name": "B1145 - 23 Persic Street Largs North Ident and Contour",
+      "tier": "T1",
+      "from": "Prepare",
+      "to": "DP (Damiano)",
+      "timestamp": "2026-12-16T14:15:36.568822+09:30"
+    },
+    {
       "type": "responsibility_change",
       "project_id": 17278348,
       "project_name": "A1309 Fife St CD1-8",
@@ -1772,34 +1799,7 @@
       "from": "Client",
       "to": "Council/Authority",
       "timestamp": "2026-12-02T15:15:38.008373+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18505750,
-      "project_name": "L1049 - Womma Elec Easement",
-      "tier": "T1",
-      "from": "Field Work Scheduled",
-      "to": "Prepare Plan",
-      "timestamp": "2026-12-02T15:15:38.008373+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18540152,
-      "project_name": "A1364 - Port Adelaide Reece As Constructed Survey",
-      "tier": "T3",
-      "from": "Search & DBYD",
-      "to": "Field Work Scheduled",
-      "timestamp": "2026-12-02T15:15:38.008373+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18540152,
-      "project_name": "A1364 - Port Adelaide Reece As Constructed Survey",
-      "tier": "T3",
-      "from": "AR (Alex)",
-      "to": "DP (Damiano)",
-      "timestamp": "2026-12-02T15:15:38.008373+09:30"
     }
   ],
-  "last_updated": "2026-12-16T14:00:48.023612+09:30"
+  "last_updated": "2026-12-16T14:15:36.568822+09:30"
 }
