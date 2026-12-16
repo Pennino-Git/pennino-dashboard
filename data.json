@@ -446,7 +446,7 @@
       "address": "28 Fife Street, Klemzig SA 5087",
       "client": "Teegan  Bowley",
       "link": "https://crm.na1.insightly.com/details/project/17278348",
-      "responsibility": "Invoicing",
+      "responsibility": "SCAP/DAC",
       "action_by": "AR (Alex)",
       "waiting_on": "Client",
       "days_in_stage": 12,
@@ -2265,6 +2265,6 @@
       "lng": 138.5369999
     }
   ],
-  "last_updated": "2026-12-16T13:30:52.326456+09:30",
+  "last_updated": "2026-12-16T13:45:41.593964+09:30",
   "total": 95
 }
