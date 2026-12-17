@@ -2,6 +2,24 @@
   "changes": [
     {
       "type": "stage_change",
+      "project_id": 18530668,
+      "project_name": "R1038 - Mooringe Ave CONTOUR",
+      "tier": "T1",
+      "from": "Field Work Scheduled",
+      "to": "Invoice",
+      "timestamp": "2026-12-17T15:45:33.440703+09:30"
+    },
+    {
+      "type": "responsibility_change",
+      "project_id": 18530668,
+      "project_name": "R1038 - Mooringe Ave CONTOUR",
+      "tier": "T1",
+      "from": "Calcs",
+      "to": "AR (Alex)",
+      "timestamp": "2026-12-17T15:45:33.440703+09:30"
+    },
+    {
+      "type": "stage_change",
       "project_id": 18273554,
       "project_name": "S1148 Elizabeth Rd TD1-3",
       "tier": "T2",
@@ -1781,25 +1799,7 @@
       "from": "Contractor",
       "to": "AR (Alex)",
       "timestamp": "2026-12-02T15:15:38.008373+09:30"
-    },
-    {
-      "type": "stage_change",
-      "project_id": 18133721,
-      "project_name": "C1063 Innovation Dr CD1-5",
-      "tier": "T2",
-      "from": "2. PlanSA Lodgement",
-      "to": "3. Authority Assessment",
-      "timestamp": "2026-12-02T15:15:38.008373+09:30"
-    },
-    {
-      "type": "responsibility_change",
-      "project_id": 18133721,
-      "project_name": "C1063 Innovation Dr CD1-5",
-      "tier": "T2",
-      "from": "Client",
-      "to": "Council/Authority",
-      "timestamp": "2026-12-02T15:15:38.008373+09:30"
     }
   ],
-  "last_updated": "2026-12-17T15:30:54.574934+09:30"
+  "last_updated": "2026-12-17T15:45:33.440703+09:30"
 }
