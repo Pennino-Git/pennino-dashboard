@@ -3731,23 +3731,6 @@
         }
       ]
     },
-    "18540152": {
-      "total": 1,
-      "overdue": 0,
-      "due_today": 0,
-      "due_soon": 0,
-      "tasks": [
-        {
-          "task_id": 208996121,
-          "title": "Physical Docket Prepared",
-          "due_date": null,
-          "status": "NOT STARTED",
-          "overdue": "",
-          "due_today": false,
-          "due_soon": ""
-        }
-      ]
-    },
     "17900271": {
       "total": 2,
       "overdue": 0,
@@ -4553,10 +4536,10 @@
     }
   ],
   "summary": {
-    "total_open": 381,
+    "total_open": 380,
     "total_overdue": 37,
     "total_due_today": 0,
-    "projects_with_tasks": 89
+    "projects_with_tasks": 88
   },
-  "last_updated": "2026-12-18T11:45:30.994241+09:30"
+  "last_updated": "2026-12-18T12:00:46.980942+09:30"
 }

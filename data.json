@@ -2095,8 +2095,8 @@
       "address": "51 Langham Pl, Port Adelaide SA 5015, Australia",
       "client": "Ashley Matthews",
       "link": "https://crm.na1.insightly.com/details/project/18540152",
-      "responsibility": "Drafting",
-      "action_by": "DP (Damiano)",
+      "responsibility": "Invoicing",
+      "action_by": "AR (Alex)",
       "waiting_on": "P&A",
       "days_in_stage": 16,
       "stage_name": "Field Work Scheduled",
@@ -2265,6 +2265,6 @@
       "lng": 138.5449285
     }
   ],
-  "last_updated": "2026-12-18T11:45:30.994241+09:30",
+  "last_updated": "2026-12-18T12:00:46.980942+09:30",
   "total": 95
 }
