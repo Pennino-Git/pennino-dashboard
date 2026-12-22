@@ -24,7 +24,7 @@
       "due_date": null,
       "status": "authority_hold",
       "type": "RFI",
-      "description": "Current portal confirms assessment on applicant-requested hold; historical17Jun2026 RFI remains Pending Applicant Response. Dated24Nov interpretation: client/dwelling information prerequisite and Jake’s scope; not a new overdue escalation. Expired11Nov suppression was not renewed.",
+      "description": "Two correspondence PDFs uploaded21Dec, actual source chains27Nov/18Dec inspected. Council10Dec advises built-form/streetscape concerns; dwellings likely need one coordinated application, ideally with division. Owner says redesigned plans supplied and asks Council to confirm version assessed;18Dec requests meeting. No Council acceptance/agreed meeting/formal new division RFI or deadline evidenced. Live division remains held.",
       "historical_due_date": "2026-06-17",
       "due_date_iso": null
     },
@@ -108,6 +108,6 @@
       "due_date_iso": "2027-03-12"
     }
   ],
-  "last_updated": "2026-12-20T19:45:47.944Z",
+  "last_updated": "2026-12-22T19:39:17.179Z",
   "total": 8
 }
